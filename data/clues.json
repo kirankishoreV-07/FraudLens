@@ -1,0 +1,2827 @@
+{
+ "R0001": {
+  "report_id": "R0001",
+  "phones": [],
+  "upis": [
+   "solo.1300@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0002": {
+  "report_id": "R0002",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Electricity bill due, pay via official app"
+ },
+ "R0003": {
+  "report_id": "R0003",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Package held, customs fee, redelivery"
+ },
+ "R0004": {
+  "report_id": "R0004",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "cybercrime.gov.in"
+  ],
+  "keyword_type": "not_scam",
+  "llm_type": "not_scam",
+  "llm_reason": "genuine bank/OTP message"
+ },
+ "R0005": {
+  "report_id": "R0005",
+  "phones": [
+   "+917326655137"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home, videos, registration fee"
+ },
+ "R0006": {
+  "report_id": "R0006",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "not_scam",
+  "llm_reason": "Genuine bank OTP message"
+ },
+ "R0007": {
+  "report_id": "R0007",
+  "phones": [],
+  "upis": [
+   "loan8.2763@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "loan_app",
+  "llm_type": "loan_app",
+  "llm_reason": "Instant loan with processing fee"
+ },
+ "R0008": {
+  "report_id": "R0008",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "package held, customs fee, redelivery"
+ },
+ "R0009": {
+  "report_id": "R0009",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "package held, customs fee, redelivery"
+ },
+ "R0010": {
+  "report_id": "R0010",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "customs redelivery fee scam"
+ },
+ "R0011": {
+  "report_id": "R0011",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://loan8-80.example/claim"
+  ],
+  "keyword_type": "loan_app",
+  "llm_type": "loan_app",
+  "llm_reason": "Pre-approved loan with fake file charge"
+ },
+ "R0012": {
+  "report_id": "R0012",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Parcel stuck in customs, fee required"
+ },
+ "R0013": {
+  "report_id": "R0013",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Parcel stuck in customs, fee required"
+ },
+ "R0014": {
+  "report_id": "R0014",
+  "phones": [
+   "+918164388317"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0015": {
+  "report_id": "R0015",
+  "phones": [
+   "+918180578891"
+  ],
+  "upis": [
+   "lotter9.3083@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "You won a lottery, pay tax to fake account"
+ },
+ "R0016": {
+  "report_id": "R0016",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Official app delivery notification"
+ },
+ "R0017": {
+  "report_id": "R0017",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://lotter9-96.test/claim"
+  ],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay delivery charge"
+ },
+ "R0018": {
+  "report_id": "R0018",
+  "phones": [],
+  "upis": [
+   "electr3.8525@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Power disconnection threat with fake payment link"
+ },
+ "R0019": {
+  "report_id": "R0019",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0020": {
+  "report_id": "R0020",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://lotter9-96.test/claim"
+  ],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay delivery charge"
+ },
+ "R0021": {
+  "report_id": "R0021",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "trai_impersonation",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "TRAI blocks SIMs without verification"
+ },
+ "R0022": {
+  "report_id": "R0022",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "trai_impersonation",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "DoT impersonating TRAI to block SIM"
+ },
+ "R0023": {
+  "report_id": "R0023",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0024": {
+  "report_id": "R0024",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0025": {
+  "report_id": "R0025",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "TRAI impersonating to block SIM"
+ },
+ "R0026": {
+  "report_id": "R0026",
+  "phones": [],
+  "upis": [
+   "sextor11.6674@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0027": {
+  "report_id": "R0027",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "package held, customs fee, redelivery"
+ },
+ "R0028": {
+  "report_id": "R0028",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://lotter9-96.test/claim"
+  ],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay delivery charge"
+ },
+ "R0029": {
+  "report_id": "R0029",
+  "phones": [],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police threat to pay money for Aadhaar"
+ },
+ "R0030": {
+  "report_id": "R0030",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Bank KYC update threat with fake link"
+ },
+ "R0031": {
+  "report_id": "R0031",
+  "phones": [
+   "+918164388317"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home, videos, registration fee"
+ },
+ "R0032": {
+  "report_id": "R0032",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "bank KYC expired, account suspension threat"
+ },
+ "R0033": {
+  "report_id": "R0033",
+  "phones": [],
+  "upis": [
+   "sextor11.6674@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0034": {
+  "report_id": "R0034",
+  "phones": [],
+  "upis": [
+   "invest5.6649@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "Guaranteed returns, fake investment platform"
+ },
+ "R0035": {
+  "report_id": "R0035",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Bank KYC update threat to block account"
+ },
+ "R0036": {
+  "report_id": "R0036",
+  "phones": [],
+  "upis": [
+   "sextor11.1511@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0037": {
+  "report_id": "R0037",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake2-98.test/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Fake KYC link to verify PAN, account suspension"
+ },
+ "R0038": {
+  "report_id": "R0038",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "electricity_bill",
+  "llm_reason": "power disconnection threat"
+ },
+ "R0039": {
+  "report_id": "R0039",
+  "phones": [],
+  "upis": [
+   "sextor11.1511@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0040": {
+  "report_id": "R0040",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0041": {
+  "report_id": "R0041",
+  "phones": [
+   "+918164388317"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0042": {
+  "report_id": "R0042",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Fake courier link for address update"
+ },
+ "R0043": {
+  "report_id": "R0043",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Bank KYC/PAN update threat, fake link"
+ },
+ "R0044": {
+  "report_id": "R0044",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake2-98.test/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0045": {
+  "report_id": "R0045",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "Threat to leak recorded video call"
+ },
+ "R0046": {
+  "report_id": "R0046",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Parcel stuck in customs, fee required"
+ },
+ "R0047": {
+  "report_id": "R0047",
+  "phones": [
+   "+919843353265"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "electricity disconnection threat"
+ },
+ "R0048": {
+  "report_id": "R0048",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "electricity_bill",
+  "llm_reason": "power disconnection threat"
+ },
+ "R0049": {
+  "report_id": "R0049",
+  "phones": [
+   "+918164388317"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0050": {
+  "report_id": "R0050",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0051": {
+  "report_id": "R0051",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "cybercrime.gov.in"
+  ],
+  "keyword_type": "not_scam",
+  "llm_type": "not_scam",
+  "llm_reason": "genuine bank/OTP/utility message"
+ },
+ "R0052": {
+  "report_id": "R0052",
+  "phones": [
+   "+918180578891"
+  ],
+  "upis": [
+   "mule.5573@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay tax to mule"
+ },
+ "R0053": {
+  "report_id": "R0053",
+  "phones": [
+   "+918164388317"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0054": {
+  "report_id": "R0054",
+  "phones": [
+   "+918291703423"
+  ],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police FIR threat, call and pay fake bank"
+ },
+ "R0055": {
+  "report_id": "R0055",
+  "phones": [],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police threat to pay money for Aadhaar"
+ },
+ "R0056": {
+  "report_id": "R0056",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "loan_app",
+  "llm_type": "loan_app",
+  "llm_reason": "Instant loan with processing fee first"
+ },
+ "R0057": {
+  "report_id": "R0057",
+  "phones": [],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police threat to pay money for Aadhaar"
+ },
+ "R0058": {
+  "report_id": "R0058",
+  "phones": [],
+  "upis": [
+   "sextor11.6674@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0059": {
+  "report_id": "R0059",
+  "phones": [],
+  "upis": [
+   "part6.5534@demoupi"
+  ],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Registration fee Rs 49999 to part6.5534@demoupi"
+ },
+ "R0060": {
+  "report_id": "R0060",
+  "phones": [],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police threat to pay security deposit"
+ },
+ "R0061": {
+  "report_id": "R0061",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://loan8-80.example/claim"
+  ],
+  "keyword_type": "loan_app",
+  "llm_type": "loan_app",
+  "llm_reason": "Pre-approved loan with fake file charge"
+ },
+ "R0062": {
+  "report_id": "R0062",
+  "phones": [
+   "+917823923917"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Electricity disconnection threat, fake bill"
+ },
+ "R0063": {
+  "report_id": "R0063",
+  "phones": [],
+  "upis": [
+   "invest5.6649@ybldemo"
+  ],
+  "urls": [
+   "https://invest5-26.example/claim"
+  ],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "guaranteed returns, fake investment link"
+ },
+ "R0064": {
+  "report_id": "R0064",
+  "phones": [],
+  "upis": [
+   "invest5.6649@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "Guaranteed returns, fake investment platform"
+ },
+ "R0065": {
+  "report_id": "R0065",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police arrest threat, pay money"
+ },
+ "R0066": {
+  "report_id": "R0066",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "TRAI impersonating to block SIM"
+ },
+ "R0067": {
+  "report_id": "R0067",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "trai_impersonation",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "DoT impersonating TRAI to block SIM"
+ },
+ "R0068": {
+  "report_id": "R0068",
+  "phones": [
+   "+918180578891"
+  ],
+  "upis": [
+   "mule.5573@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay tax to claim"
+ },
+ "R0069": {
+  "report_id": "R0069",
+  "phones": [],
+  "upis": [
+   "electr3.8525@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Fake bill payment link for power disconnection"
+ },
+ "R0070": {
+  "report_id": "R0070",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://loan8-80.example/claim"
+  ],
+  "keyword_type": "loan_app",
+  "llm_type": "loan_app",
+  "llm_reason": "Pre-approved loan with fake app link"
+ },
+ "R0071": {
+  "report_id": "R0071",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "trai_impersonation",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "DoT impersonating TRAI to block SIM"
+ },
+ "R0072": {
+  "report_id": "R0072",
+  "phones": [],
+  "upis": [
+   "loan8.2763@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "loan_app",
+  "llm_type": "loan_app",
+  "llm_reason": "Instant loan without CIBIL, processing fee"
+ },
+ "R0073": {
+  "report_id": "R0073",
+  "phones": [],
+  "upis": [
+   "invest5.6649@ybldemo"
+  ],
+  "urls": [
+   "https://invest5-26.example/claim"
+  ],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "guaranteed returns, pay to invest"
+ },
+ "R0074": {
+  "report_id": "R0074",
+  "phones": [
+   "+918164388317"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0075": {
+  "report_id": "R0075",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Parcel stuck in customs, fee required"
+ },
+ "R0076": {
+  "report_id": "R0076",
+  "phones": [
+   "+916917037647"
+  ],
+  "upis": [
+   "solo.525@demoupi"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake CBI arrest threat, transfer money"
+ },
+ "R0077": {
+  "report_id": "R0077",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Power disconnection threat"
+ },
+ "R0078": {
+  "report_id": "R0078",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://lotter9-96.test/claim"
+  ],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay delivery charge"
+ },
+ "R0079": {
+  "report_id": "R0079",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "loan_app",
+  "llm_type": "loan_app",
+  "llm_reason": "Instant loan with processing fee first"
+ },
+ "R0080": {
+  "report_id": "R0080",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery, pay tax to claim"
+ },
+ "R0081": {
+  "report_id": "R0081",
+  "phones": [],
+  "upis": [
+   "part6.5534@demoupi"
+  ],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Registration fee Rs 5000 to part6.5534 at demoupi"
+ },
+ "R0082": {
+  "report_id": "R0082",
+  "phones": [
+   "+918180578891"
+  ],
+  "upis": [
+   "lotter9.3083@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "You won a lottery, pay tax to claim prize"
+ },
+ "R0083": {
+  "report_id": "R0083",
+  "phones": [],
+  "upis": [
+   "invest5.6649@ybldemo"
+  ],
+  "urls": [
+   "https://invest5-65.test/verify"
+  ],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "guaranteed returns, fake investment link"
+ },
+ "R0084": {
+  "report_id": "R0084",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake2-98.test/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0085": {
+  "report_id": "R0085",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Bank KYC update threat to block account"
+ },
+ "R0086": {
+  "report_id": "R0086",
+  "phones": [],
+  "upis": [
+   "mule.5573@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Power disconnection threat with fake payment link"
+ },
+ "R0087": {
+  "report_id": "R0087",
+  "phones": [],
+  "upis": [
+   "loan8.2763@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "loan_app",
+  "llm_type": "loan_app",
+  "llm_reason": "Instant loan with processing fee"
+ },
+ "R0088": {
+  "report_id": "R0088",
+  "phones": [
+   "+918618365461"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0089": {
+  "report_id": "R0089",
+  "phones": [
+   "+919843353265"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "electricity disconnection threat"
+ },
+ "R0090": {
+  "report_id": "R0090",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://lotter9-30.invalid/kyc"
+  ],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Pay delivery charge to win iPhone"
+ },
+ "R0091": {
+  "report_id": "R0091",
+  "phones": [
+   "+918164388317"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0092": {
+  "report_id": "R0092",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "Threat to leak recorded video call"
+ },
+ "R0093": {
+  "report_id": "R0093",
+  "phones": [
+   "+918180578891"
+  ],
+  "upis": [
+   "lotter9.3083@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "You won a lottery, pay tax to fake account"
+ },
+ "R0094": {
+  "report_id": "R0094",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "sancharsaathi.gov.in"
+  ],
+  "keyword_type": "not_scam",
+  "llm_type": "not_scam",
+  "llm_reason": "Genuine DoT warning, don't share PIN"
+ },
+ "R0095": {
+  "report_id": "R0095",
+  "phones": [],
+  "upis": [
+   "invest5.6649@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "Guaranteed returns, fake investment link"
+ },
+ "R0096": {
+  "report_id": "R0096",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0097": {
+  "report_id": "R0097",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Bank KYC update threat to block account"
+ },
+ "R0098": {
+  "report_id": "R0098",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake2-98.test/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0099": {
+  "report_id": "R0099",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "bank KYC expired, a/c suspended, fake link"
+ },
+ "R0100": {
+  "report_id": "R0100",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://lotter9-30.invalid/kyc"
+  ],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay delivery charge"
+ },
+ "R0101": {
+  "report_id": "R0101",
+  "phones": [
+   "+918587239802"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0102": {
+  "report_id": "R0102",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "not_scam",
+  "llm_reason": "Genuine bank OTP message"
+ },
+ "R0103": {
+  "report_id": "R0103",
+  "phones": [],
+  "upis": [
+   "electr3.8525@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Power disconnection threat with fake payment link"
+ },
+ "R0104": {
+  "report_id": "R0104",
+  "phones": [],
+  "upis": [
+   "sextor11.1511@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0105": {
+  "report_id": "R0105",
+  "phones": [
+   "+918618365461"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0106": {
+  "report_id": "R0106",
+  "phones": [],
+  "upis": [
+   "sextor11.6674@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0107": {
+  "report_id": "R0107",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "electricity_bill",
+  "llm_reason": "power disconnection threat"
+ },
+ "R0108": {
+  "report_id": "R0108",
+  "phones": [],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police threat to pay money for Aadhaar"
+ },
+ "R0109": {
+  "report_id": "R0109",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0110": {
+  "report_id": "R0110",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "trai_impersonation",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "DoT impersonating TRAI to block SIM"
+ },
+ "R0111": {
+  "report_id": "R0111",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "TRAI impersonating to block SIM"
+ },
+ "R0112": {
+  "report_id": "R0112",
+  "phones": [],
+  "upis": [
+   "part6.2873@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Registration fee Rs 5000 to part6.2873@ybldemo"
+ },
+ "R0113": {
+  "report_id": "R0113",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "TRAI impersonating to block SIM"
+ },
+ "R0114": {
+  "report_id": "R0114",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Bank KYC update threat with fake link"
+ },
+ "R0115": {
+  "report_id": "R0115",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake2-98.test/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0116": {
+  "report_id": "R0116",
+  "phones": [
+   "+918618365461"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0117": {
+  "report_id": "R0117",
+  "phones": [
+   "+918291703423"
+  ],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police FIR threat, call to pay money"
+ },
+ "R0118": {
+  "report_id": "R0118",
+  "phones": [
+   "+916201462016"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Electricity disconnection threat"
+ },
+ "R0119": {
+  "report_id": "R0119",
+  "phones": [
+   "+916201462016"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Electricity disconnection threat"
+ },
+ "R0120": {
+  "report_id": "R0120",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "cybercrime.gov.in"
+  ],
+  "keyword_type": "not_scam",
+  "llm_type": "not_scam",
+  "llm_reason": "genuine bank/OTP message"
+ },
+ "R0121": {
+  "report_id": "R0121",
+  "phones": [],
+  "upis": [
+   "part6.2873@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "work from home, registration fee"
+ },
+ "R0122": {
+  "report_id": "R0122",
+  "phones": [],
+  "upis": [
+   "part6.2873@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Registration fee Rs 15000 to part6.2873@ybldemo"
+ },
+ "R0123": {
+  "report_id": "R0123",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Electricity bill due, pay via official app"
+ },
+ "R0124": {
+  "report_id": "R0124",
+  "phones": [],
+  "upis": [
+   "sextor11.1511@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0125": {
+  "report_id": "R0125",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Bank KYC update threat to block account"
+ },
+ "R0126": {
+  "report_id": "R0126",
+  "phones": [
+   "+918180578891"
+  ],
+  "upis": [
+   "mule.5573@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay tax to mule"
+ },
+ "R0127": {
+  "report_id": "R0127",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://lotter9-96.test/claim"
+  ],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay delivery charge"
+ },
+ "R0128": {
+  "report_id": "R0128",
+  "phones": [
+   "+918164388317"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0129": {
+  "report_id": "R0129",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "TRAI impersonating to block SIM"
+ },
+ "R0130": {
+  "report_id": "R0130",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "trai_impersonation",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "DoT impersonating TRAI to block SIM"
+ },
+ "R0131": {
+  "report_id": "R0131",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "TRAI impersonating to block SIM"
+ },
+ "R0132": {
+  "report_id": "R0132",
+  "phones": [
+   "+918164388317"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0133": {
+  "report_id": "R0133",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://lotter9-96.test/claim"
+  ],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay delivery charge"
+ },
+ "R0134": {
+  "report_id": "R0134",
+  "phones": [],
+  "upis": [
+   "loan8.2763@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "loan_app",
+  "llm_type": "loan_app",
+  "llm_reason": "Instant loan without CIBIL requires payment of processing fee"
+ },
+ "R0135": {
+  "report_id": "R0135",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "trai_impersonation",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "DoT impersonating TRAI to block SIM"
+ },
+ "R0136": {
+  "report_id": "R0136",
+  "phones": [],
+  "upis": [
+   "invest5.6649@ybldemo"
+  ],
+  "urls": [
+   "https://invest5-26.example/claim"
+  ],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "guaranteed returns, pay to invest"
+ },
+ "R0137": {
+  "report_id": "R0137",
+  "phones": [
+   "+918180578891"
+  ],
+  "upis": [
+   "mule.5573@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay tax to mule"
+ },
+ "R0138": {
+  "report_id": "R0138",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "customs redelivery fee scam"
+ },
+ "R0139": {
+  "report_id": "R0139",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "trai_impersonation",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "DoT impersonating TRAI to block SIM"
+ },
+ "R0140": {
+  "report_id": "R0140",
+  "phones": [],
+  "upis": [
+   "invest5.6649@ybldemo"
+  ],
+  "urls": [
+   "https://invest5-26.example/claim"
+  ],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "guaranteed returns, fake investment link"
+ },
+ "R0141": {
+  "report_id": "R0141",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "trai_impersonation",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "TRAI impersonating to block SIM"
+ },
+ "R0142": {
+  "report_id": "R0142",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "Threat to leak recorded video call"
+ },
+ "R0143": {
+  "report_id": "R0143",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0144": {
+  "report_id": "R0144",
+  "phones": [
+   "+918180578891"
+  ],
+  "upis": [
+   "lotter9.3083@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "You won a lottery, pay tax to fake account"
+ },
+ "R0145": {
+  "report_id": "R0145",
+  "phones": [],
+  "upis": [
+   "solo.6293@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "loan_app",
+  "llm_type": "loan_app",
+  "llm_reason": "Instant loan without CIBIL, processing fee"
+ },
+ "R0146": {
+  "report_id": "R0146",
+  "phones": [
+   "+918291703423"
+  ],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police FIR threat, call and send money"
+ },
+ "R0147": {
+  "report_id": "R0147",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "cybercrime.gov.in"
+  ],
+  "keyword_type": "not_scam",
+  "llm_type": "not_scam",
+  "llm_reason": "genuine bank/OTP/utility message"
+ },
+ "R0148": {
+  "report_id": "R0148",
+  "phones": [
+   "+918180578891"
+  ],
+  "upis": [
+   "lotter9.3083@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "You won a lottery, pay tax to fake account"
+ },
+ "R0149": {
+  "report_id": "R0149",
+  "phones": [],
+  "upis": [
+   "part6.5534@demoupi"
+  ],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home tasks with registration fee"
+ },
+ "R0150": {
+  "report_id": "R0150",
+  "phones": [],
+  "upis": [
+   "solo.9101@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "Guaranteed returns, fake investment platform"
+ },
+ "R0151": {
+  "report_id": "R0151",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Parcel stuck in customs, fee required"
+ },
+ "R0152": {
+  "report_id": "R0152",
+  "phones": [
+   "+919671276842"
+  ],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police FIR, call and send money"
+ },
+ "R0153": {
+  "report_id": "R0153",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://loan8-80.example/claim"
+  ],
+  "keyword_type": "loan_app",
+  "llm_type": "loan_app",
+  "llm_reason": "Pre-approved loan with fake app link"
+ },
+ "R0154": {
+  "report_id": "R0154",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery, pay tax to claim"
+ },
+ "R0155": {
+  "report_id": "R0155",
+  "phones": [],
+  "upis": [
+   "invest5.6649@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "Guaranteed returns, fake investment platform"
+ },
+ "R0156": {
+  "report_id": "R0156",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "sancharsaathi.gov.in"
+  ],
+  "keyword_type": "not_scam",
+  "llm_type": "not_scam",
+  "llm_reason": "genuine government warning, don't share PIN"
+ },
+ "R0157": {
+  "report_id": "R0157",
+  "phones": [],
+  "upis": [
+   "sextor11.1511@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0158": {
+  "report_id": "R0158",
+  "phones": [],
+  "upis": [
+   "sextor11.1511@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0159": {
+  "report_id": "R0159",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake2-98.test/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Fake KYC link to update PAN, account suspension"
+ },
+ "R0160": {
+  "report_id": "R0160",
+  "phones": [],
+  "upis": [
+   "sextor11.1511@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0161": {
+  "report_id": "R0161",
+  "phones": [],
+  "upis": [
+   "sextor11.6674@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0162": {
+  "report_id": "R0162",
+  "phones": [
+   "+918180578891"
+  ],
+  "upis": [
+   "lotter9.3083@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "You won a lottery, pay tax to fake account"
+ },
+ "R0163": {
+  "report_id": "R0163",
+  "phones": [],
+  "upis": [
+   "invest5.6649@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "Guaranteed returns, fake investment link"
+ },
+ "R0164": {
+  "report_id": "R0164",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "customs redelivery fee scam"
+ },
+ "R0165": {
+  "report_id": "R0165",
+  "phones": [],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police threat to pay money for Aadhaar"
+ },
+ "R0166": {
+  "report_id": "R0166",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Official app delivery notification"
+ },
+ "R0167": {
+  "report_id": "R0167",
+  "phones": [],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police threat to send money for Aadhaar"
+ },
+ "R0168": {
+  "report_id": "R0168",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://solo-39.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Fake KYC link to verify PAN"
+ },
+ "R0169": {
+  "report_id": "R0169",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0170": {
+  "report_id": "R0170",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Official app delivery notification"
+ },
+ "R0171": {
+  "report_id": "R0171",
+  "phones": [
+   "+918291703423"
+  ],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police FIR threat, call and pay fake bank"
+ },
+ "R0172": {
+  "report_id": "R0172",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Parcel stuck in customs, fee required"
+ },
+ "R0173": {
+  "report_id": "R0173",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0174": {
+  "report_id": "R0174",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://solo-88.test/kyc"
+  ],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay delivery fee"
+ },
+ "R0175": {
+  "report_id": "R0175",
+  "phones": [],
+  "upis": [
+   "part6.5534@demoupi"
+  ],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Registration fee Rs 49999 to part6.5534@demoupi"
+ },
+ "R0176": {
+  "report_id": "R0176",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "bank KYC expired, account suspension threat"
+ },
+ "R0177": {
+  "report_id": "R0177",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake2-98.test/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0178": {
+  "report_id": "R0178",
+  "phones": [],
+  "upis": [
+   "part6.5534@demoupi"
+  ],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Registration fee Rs 499 to part6.5534@demoupi"
+ },
+ "R0179": {
+  "report_id": "R0179",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "package held, customs fee, redelivery"
+ },
+ "R0180": {
+  "report_id": "R0180",
+  "phones": [
+   "+919671276842"
+  ],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police FIR, call and send money"
+ },
+ "R0181": {
+  "report_id": "R0181",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0182": {
+  "report_id": "R0182",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Parcel stuck in customs, fee required"
+ },
+ "R0183": {
+  "report_id": "R0183",
+  "phones": [],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police threat to send money for Aadhaar"
+ },
+ "R0184": {
+  "report_id": "R0184",
+  "phones": [
+   "+919843353265"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "electricity disconnection threat"
+ },
+ "R0185": {
+  "report_id": "R0185",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "customs redelivery fee scam"
+ },
+ "R0186": {
+  "report_id": "R0186",
+  "phones": [],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police threat to pay money for Aadhaar"
+ },
+ "R0187": {
+  "report_id": "R0187",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Parcel stuck in customs, fee required"
+ },
+ "R0188": {
+  "report_id": "R0188",
+  "phones": [],
+  "upis": [
+   "invest5.6649@ybldemo"
+  ],
+  "urls": [
+   "https://invest5-65.test/verify"
+  ],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "guaranteed returns, pay to invest"
+ },
+ "R0189": {
+  "report_id": "R0189",
+  "phones": [],
+  "upis": [
+   "mule.5573@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Power disconnection threat with fake payment link"
+ },
+ "R0190": {
+  "report_id": "R0190",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "package held, customs fee, redelivery"
+ },
+ "R0191": {
+  "report_id": "R0191",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "package held, customs fee, redelivery"
+ },
+ "R0192": {
+  "report_id": "R0192",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "bank KYC expired, account suspension threat"
+ },
+ "R0193": {
+  "report_id": "R0193",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "sancharsaathi.gov.in"
+  ],
+  "keyword_type": "not_scam",
+  "llm_type": "not_scam",
+  "llm_reason": "genuine government warning, don't share PIN"
+ },
+ "R0194": {
+  "report_id": "R0194",
+  "phones": [
+   "+918618365461"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0195": {
+  "report_id": "R0195",
+  "phones": [
+   "+916201462016"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Electricity disconnection threat"
+ },
+ "R0196": {
+  "report_id": "R0196",
+  "phones": [
+   "+918618365461"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0197": {
+  "report_id": "R0197",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Official app delivery notification"
+ },
+ "R0198": {
+  "report_id": "R0198",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Bank KYC update threat to block account"
+ },
+ "R0199": {
+  "report_id": "R0199",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "bank KYC expired, account suspension threat"
+ },
+ "R0200": {
+  "report_id": "R0200",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "not_scam",
+  "llm_reason": "genuine bank OTP message"
+ },
+ "R0201": {
+  "report_id": "R0201",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "package held, customs fee, redelivery"
+ },
+ "R0202": {
+  "report_id": "R0202",
+  "phones": [
+   "+918164388317"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home, videos, registration fee"
+ },
+ "R0203": {
+  "report_id": "R0203",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "customs redelivery fee scam"
+ },
+ "R0204": {
+  "report_id": "R0204",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0205": {
+  "report_id": "R0205",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "promising high returns on stocks"
+ },
+ "R0206": {
+  "report_id": "R0206",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "customs redelivery fee scam"
+ },
+ "R0207": {
+  "report_id": "R0207",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "customs redelivery fee scam"
+ },
+ "R0208": {
+  "report_id": "R0208",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "customs redelivery fee scam"
+ },
+ "R0209": {
+  "report_id": "R0209",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Official app tracking message"
+ },
+ "R0210": {
+  "report_id": "R0210",
+  "phones": [],
+  "upis": [
+   "part6.5534@demoupi"
+  ],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Registration fee for fake work from home"
+ },
+ "R0211": {
+  "report_id": "R0211",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "customs redelivery fee scam"
+ },
+ "R0212": {
+  "report_id": "R0212",
+  "phones": [
+   "+918164388317"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0213": {
+  "report_id": "R0213",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "sancharsaathi.gov.in"
+  ],
+  "keyword_type": "not_scam",
+  "llm_type": "not_scam",
+  "llm_reason": "Genuine DoT warning, don't share PIN"
+ },
+ "R0214": {
+  "report_id": "R0214",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0215": {
+  "report_id": "R0215",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://solo-78.test/kyc"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Bank KYC update scam with fake link"
+ },
+ "R0216": {
+  "report_id": "R0216",
+  "phones": [
+   "+917223703518"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Power disconnection threat, urgent call"
+ },
+ "R0217": {
+  "report_id": "R0217",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Bank KYC/PAN update threat, fake link"
+ },
+ "R0218": {
+  "report_id": "R0218",
+  "phones": [],
+  "upis": [
+   "invest5.6649@ybldemo"
+  ],
+  "urls": [
+   "https://invest5-65.test/verify"
+  ],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "guaranteed returns, pay to invest"
+ },
+ "R0219": {
+  "report_id": "R0219",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "customs redelivery fee scam"
+ },
+ "R0220": {
+  "report_id": "R0220",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Bank KYC expired, account blocked, fake link"
+ },
+ "R0221": {
+  "report_id": "R0221",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "customs redelivery fee scam"
+ },
+ "R0222": {
+  "report_id": "R0222",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0223": {
+  "report_id": "R0223",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "customs redelivery fee scam"
+ },
+ "R0224": {
+  "report_id": "R0224",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "customs redelivery fee scam"
+ },
+ "R0225": {
+  "report_id": "R0225",
+  "phones": [],
+  "upis": [
+   "part6.5534@demoupi"
+  ],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Registration fee Rs 5000 to part6.5534@demoupi"
+ },
+ "R0226": {
+  "report_id": "R0226",
+  "phones": [
+   "+919843353265"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Electricity disconnection threat"
+ },
+ "R0227": {
+  "report_id": "R0227",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "sancharsaathi.gov.in"
+  ],
+  "keyword_type": "not_scam",
+  "llm_type": "not_scam",
+  "llm_reason": "Genuine DoT warning, don't share PIN"
+ },
+ "R0228": {
+  "report_id": "R0228",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Offers part-time job via video tasks"
+ },
+ "R0229": {
+  "report_id": "R0229",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "trai_impersonation",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "TRAI says SIM suspended, fake warning"
+ },
+ "R0230": {
+  "report_id": "R0230",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://solo-84.example/verify"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "bank KYC expired, a/c suspended, fake link"
+ },
+ "R0231": {
+  "report_id": "R0231",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Parcel stuck in customs, fee required"
+ },
+ "R0232": {
+  "report_id": "R0232",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://courie4-70.example/kyc"
+  ],
+  "keyword_type": "courier_parcel",
+  "llm_type": "courier_parcel",
+  "llm_reason": "customs redelivery fee scam"
+ },
+ "R0233": {
+  "report_id": "R0233",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "bank KYC expired, a/c suspended, fake link"
+ },
+ "R0234": {
+  "report_id": "R0234",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "bank KYC update threat"
+ },
+ "R0235": {
+  "report_id": "R0235",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://solo-90.invalid/verify"
+  ],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay delivery charge"
+ },
+ "R0236": {
+  "report_id": "R0236",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "Threat to leak recorded video call"
+ },
+ "R0237": {
+  "report_id": "R0237",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Bank KYC expired, update link fake"
+ },
+ "R0238": {
+  "report_id": "R0238",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Bank KYC update threat to block account"
+ },
+ "R0239": {
+  "report_id": "R0239",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "bank KYC expired, account suspension threat"
+ },
+ "R0240": {
+  "report_id": "R0240",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "TRAI impersonating to block SIM"
+ },
+ "R0241": {
+  "report_id": "R0241",
+  "phones": [
+   "+916540486844"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "trai_impersonation",
+  "llm_type": "trai_impersonation",
+  "llm_reason": "TRAI impersonating to block SIM"
+ },
+ "R0242": {
+  "report_id": "R0242",
+  "phones": [],
+  "upis": [
+   "sextor11.1511@ybldemo"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0243": {
+  "report_id": "R0243",
+  "phones": [],
+  "upis": [
+   "digita0.5172@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "digital_arrest",
+  "llm_type": "digital_arrest",
+  "llm_reason": "Fake police threat to send money for Aadhaar"
+ },
+ "R0244": {
+  "report_id": "R0244",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://solo-14.test/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "Fake KYC link to verify PAN"
+ },
+ "R0245": {
+  "report_id": "R0245",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://fake1-94.example/claim"
+  ],
+  "keyword_type": "fake_kyc",
+  "llm_type": "fake_kyc",
+  "llm_reason": "KYC update not done, account blocked"
+ },
+ "R0246": {
+  "report_id": "R0246",
+  "phones": [],
+  "upis": [
+   "sextor11.6674@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0247": {
+  "report_id": "R0247",
+  "phones": [],
+  "upis": [
+   "mule.5573@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "electricity_bill",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Power disconnection threat, fake bill payment"
+ },
+ "R0248": {
+  "report_id": "R0248",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "not_scam",
+  "llm_reason": "Genuine bank OTP message"
+ },
+ "R0249": {
+  "report_id": "R0249",
+  "phones": [],
+  "upis": [
+   "solo.2908@okfakebank"
+  ],
+  "urls": [
+   "https://solo-29.test/kyc"
+  ],
+  "keyword_type": "investment_trading",
+  "llm_type": "investment_trading",
+  "llm_reason": "guaranteed returns, pay to solo"
+ },
+ "R0250": {
+  "report_id": "R0250",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Electricity bill due, pay via official app"
+ },
+ "R0251": {
+  "report_id": "R0251",
+  "phones": [],
+  "upis": [
+   "sextor11.6674@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0252": {
+  "report_id": "R0252",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "not_scam",
+  "llm_reason": "genuine bank OTP message"
+ },
+ "R0253": {
+  "report_id": "R0253",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "electricity_bill",
+  "llm_reason": "Electricity bill due, pay via official app"
+ },
+ "R0254": {
+  "report_id": "R0254",
+  "phones": [],
+  "upis": [
+   "sextor11.6674@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0255": {
+  "report_id": "R0255",
+  "phones": [
+   "+918180578891"
+  ],
+  "upis": [
+   "mule.5573@fakepay"
+  ],
+  "urls": [],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay tax to mule"
+ },
+ "R0256": {
+  "report_id": "R0256",
+  "phones": [
+   "+918164388317"
+  ],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "part_time_job",
+  "llm_type": "part_time_job",
+  "llm_reason": "Work from home job with registration fee"
+ },
+ "R0257": {
+  "report_id": "R0257",
+  "phones": [],
+  "upis": [
+   "sextor11.6674@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0258": {
+  "report_id": "R0258",
+  "phones": [],
+  "upis": [],
+  "urls": [
+   "https://lotter9-96.test/claim"
+  ],
+  "keyword_type": "lottery_prize",
+  "llm_type": "lottery_prize",
+  "llm_reason": "Won lottery prize, pay delivery charge"
+ },
+ "R0259": {
+  "report_id": "R0259",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Official app delivery notification"
+ },
+ "R0260": {
+  "report_id": "R0260",
+  "phones": [],
+  "upis": [
+   "sextor11.6674@okfakebank"
+  ],
+  "urls": [],
+  "keyword_type": "sextortion_video_call",
+  "llm_type": "sextortion_video_call",
+  "llm_reason": "threat to leak recorded video call"
+ },
+ "R0261": {
+  "report_id": "R0261",
+  "phones": [],
+  "upis": [],
+  "urls": [],
+  "keyword_type": "not_scam",
+  "llm_type": "courier_parcel",
+  "llm_reason": "Official app delivery notification"
+ }
+}

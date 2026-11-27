@@ -1,0 +1,13 @@
+{
+ "mode": "rules_no_memory",
+ "scam_numbers": 88,
+ "scam_recall": 0.943,
+ "first_report_catch": 0.92,
+ "mean_reports_to_flag": 1.02,
+ "innocent_numbers": 35,
+ "false_block_rate": 0.057,
+ "spoof_identified": 0.7,
+ "court_share": 0.0,
+ "human_review_cases": 0,
+ "seconds": 0.0
+}

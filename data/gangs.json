@@ -1,0 +1,809 @@
+{
+ "gangs": [
+  {
+   "gang_id": "G00",
+   "scam_type": "digital_arrest",
+   "upis": [
+    "digita0.5172@okfakebank"
+   ],
+   "urls": [
+    "https://digita0-46.invalid/claim",
+    "https://digita0-95.test/verify"
+   ],
+   "callbacks": [
+    "+918291703423",
+    "+919671276842"
+   ],
+   "imeis": [
+    "356018159083016"
+   ],
+   "sims": [
+    {
+     "number": "+919091390996",
+     "imei": "356018159083016",
+     "active_from": 5.02,
+     "active_to": 11.92
+    },
+    {
+     "number": "+917462819482",
+     "imei": "356018159083016",
+     "active_from": 8.16,
+     "active_to": 13.48
+    },
+    {
+     "number": "+918181909378",
+     "imei": "356018159083016",
+     "active_from": 14.85,
+     "active_to": 20.96
+    },
+    {
+     "number": "+919543231948",
+     "imei": "356018159083016",
+     "active_from": 18.21,
+     "active_to": 24.71
+    },
+    {
+     "number": "+918911862527",
+     "imei": "356018159083016",
+     "active_from": 25.77,
+     "active_to": 28.93
+    },
+    {
+     "number": "+918559797114",
+     "imei": "356018159083016",
+     "active_from": 30.04,
+     "active_to": 35.83
+    }
+   ],
+   "template_ids": [
+    1,
+    2
+   ]
+  },
+  {
+   "gang_id": "G01",
+   "scam_type": "fake_kyc",
+   "upis": [
+    "fake1.5736@ybldemo"
+   ],
+   "urls": [
+    "https://fake1-94.example/claim"
+   ],
+   "callbacks": [
+    "+919265167612"
+   ],
+   "imeis": [
+    "356321223307924",
+    "354026859952890"
+   ],
+   "sims": [
+    {
+     "number": "+919666176031",
+     "imei": "356321223307924",
+     "active_from": 5.48,
+     "active_to": 10.24
+    },
+    {
+     "number": "+916109281590",
+     "imei": "356321223307924",
+     "active_from": 8.81,
+     "active_to": 15.31
+    },
+    {
+     "number": "+917459571177",
+     "imei": "354026859952890",
+     "active_from": 15.16,
+     "active_to": 20.1
+    },
+    {
+     "number": "+916547280385",
+     "imei": "356321223307924",
+     "active_from": 15.25,
+     "active_to": 21.01
+    },
+    {
+     "number": "+918148525388",
+     "imei": "354026859952890",
+     "active_from": 28.45,
+     "active_to": 34.0
+    },
+    {
+     "number": "+917363387500",
+     "imei": "354026859952890",
+     "active_from": 29.68,
+     "active_to": 34.57
+    },
+    {
+     "number": "+918755131373",
+     "imei": "354026859952890",
+     "active_from": 26.97,
+     "active_to": 30.78
+    }
+   ],
+   "template_ids": [
+    0,
+    2
+   ]
+  },
+  {
+   "gang_id": "G02",
+   "scam_type": "fake_kyc",
+   "upis": [
+    "fake2.5434@ybldemo"
+   ],
+   "urls": [
+    "https://fake2-98.test/claim"
+   ],
+   "callbacks": [
+    "+917848372616",
+    "+919513613412"
+   ],
+   "imeis": [
+    "359729975288200"
+   ],
+   "sims": [
+    {
+     "number": "+916826330434",
+     "imei": "359729975288200",
+     "active_from": 9.59,
+     "active_to": 15.65
+    },
+    {
+     "number": "+919205798682",
+     "imei": "359729975288200",
+     "active_from": 13.57,
+     "active_to": 18.66
+    },
+    {
+     "number": "+919290222791",
+     "imei": "359729975288200",
+     "active_from": 15.7,
+     "active_to": 20.01
+    },
+    {
+     "number": "+919180334018",
+     "imei": "359729975288200",
+     "active_from": 23.26,
+     "active_to": 28.5
+    }
+   ],
+   "template_ids": [
+    2,
+    1
+   ]
+  },
+  {
+   "gang_id": "G03",
+   "scam_type": "electricity_bill",
+   "upis": [
+    "electr3.8525@fakepay",
+    "mule.5573@fakepay"
+   ],
+   "urls": [
+    "https://electr3-41.test/verify",
+    "https://electr3-94.invalid/claim"
+   ],
+   "callbacks": [
+    "+919843353265",
+    "+916201462016"
+   ],
+   "imeis": [
+    "352731672326865",
+    "356355150587706"
+   ],
+   "sims": [
+    {
+     "number": "+916131144024",
+     "imei": "352731672326865",
+     "active_from": 3.98,
+     "active_to": 10.26
+    },
+    {
+     "number": "+918628897514",
+     "imei": "352731672326865",
+     "active_from": 9.53,
+     "active_to": 15.73
+    },
+    {
+     "number": "+916401419314",
+     "imei": "352731672326865",
+     "active_from": 11.08,
+     "active_to": 15.89
+    },
+    {
+     "number": "+919492083124",
+     "imei": "352731672326865",
+     "active_from": 16.03,
+     "active_to": 19.75
+    },
+    {
+     "number": "+918834782450",
+     "imei": "356355150587706",
+     "active_from": 27.16,
+     "active_to": 30.31
+    }
+   ],
+   "template_ids": [
+    2,
+    1
+   ]
+  },
+  {
+   "gang_id": "G04",
+   "scam_type": "courier_parcel",
+   "upis": [
+    "courie4.5206@fakepay"
+   ],
+   "urls": [
+    "https://courie4-70.example/kyc"
+   ],
+   "callbacks": [
+    "+916874633191",
+    "+917845298415"
+   ],
+   "imeis": [
+    "354072247045585"
+   ],
+   "sims": [
+    {
+     "number": "+918352056174",
+     "imei": "354072247045585",
+     "active_from": 2.93,
+     "active_to": 6.93
+    },
+    {
+     "number": "+916412690604",
+     "imei": "354072247045585",
+     "active_from": 8.26,
+     "active_to": 13.78
+    },
+    {
+     "number": "+917965724920",
+     "imei": "354072247045585",
+     "active_from": 9.44,
+     "active_to": 15.38
+    },
+    {
+     "number": "+917889093100",
+     "imei": "354072247045585",
+     "active_from": 19.24,
+     "active_to": 24.79
+    },
+    {
+     "number": "+919780083740",
+     "imei": "354072247045585",
+     "active_from": 26.45,
+     "active_to": 32.64
+    },
+    {
+     "number": "+916817414333",
+     "imei": "354072247045585",
+     "active_from": 29.16,
+     "active_to": 34.13
+    },
+    {
+     "number": "+919409319254",
+     "imei": "354072247045585",
+     "active_from": 27.82,
+     "active_to": 33.3
+    },
+    {
+     "number": "+919074137484",
+     "imei": "354072247045585",
+     "active_from": 26.74,
+     "active_to": 31.6
+    }
+   ],
+   "template_ids": [
+    0,
+    1
+   ]
+  },
+  {
+   "gang_id": "G05",
+   "scam_type": "investment_trading",
+   "upis": [
+    "invest5.6649@ybldemo"
+   ],
+   "urls": [
+    "https://invest5-65.test/verify",
+    "https://invest5-26.example/claim"
+   ],
+   "callbacks": [
+    "+919016877313",
+    "+917281718002"
+   ],
+   "imeis": [
+    "350207764265651",
+    "355055613044516"
+   ],
+   "sims": [
+    {
+     "number": "+916564041042",
+     "imei": "350207764265651",
+     "active_from": 4.68,
+     "active_to": 11.57
+    },
+    {
+     "number": "+918356068831",
+     "imei": "350207764265651",
+     "active_from": 8.99,
+     "active_to": 15.72
+    },
+    {
+     "number": "+917470822765",
+     "imei": "355055613044516",
+     "active_from": 13.15,
+     "active_to": 17.34
+    },
+    {
+     "number": "+918634786122",
+     "imei": "350207764265651",
+     "active_from": 20.33,
+     "active_to": 24.16
+    },
+    {
+     "number": "+919837576283",
+     "imei": "350207764265651",
+     "active_from": 27.55,
+     "active_to": 30.92
+    },
+    {
+     "number": "+916535493066",
+     "imei": "355055613044516",
+     "active_from": 24.81,
+     "active_to": 30.79
+    },
+    {
+     "number": "+918507495288",
+     "imei": "350207764265651",
+     "active_from": 26.46,
+     "active_to": 29.83
+    }
+   ],
+   "template_ids": [
+    0,
+    1
+   ]
+  },
+  {
+   "gang_id": "G06",
+   "scam_type": "part_time_job",
+   "upis": [
+    "part6.5534@demoupi",
+    "part6.2873@ybldemo"
+   ],
+   "urls": [
+    "https://part6-10.example/kyc"
+   ],
+   "callbacks": [
+    "+918618365461"
+   ],
+   "imeis": [
+    "354861114893643"
+   ],
+   "sims": [
+    {
+     "number": "+918745378383",
+     "imei": "354861114893643",
+     "active_from": 9.49,
+     "active_to": 16.33
+    },
+    {
+     "number": "+918003761436",
+     "imei": "354861114893643",
+     "active_from": 14.6,
+     "active_to": 18.51
+    },
+    {
+     "number": "+918656304813",
+     "imei": "354861114893643",
+     "active_from": 15.69,
+     "active_to": 22.57
+    },
+    {
+     "number": "+917373441979",
+     "imei": "354861114893643",
+     "active_from": 21.29,
+     "active_to": 27.88
+    },
+    {
+     "number": "+916926030926",
+     "imei": "354861114893643",
+     "active_from": 27.31,
+     "active_to": 33.15
+    },
+    {
+     "number": "+919511253287",
+     "imei": "354861114893643",
+     "active_from": 27.25,
+     "active_to": 31.49
+    }
+   ],
+   "template_ids": [
+    0,
+    1
+   ]
+  },
+  {
+   "gang_id": "G07",
+   "scam_type": "part_time_job",
+   "upis": [
+    "part7.4262@demoupi",
+    "part7.3363@demoupi"
+   ],
+   "urls": [
+    "https://part7-41.example/pay",
+    "https://part7-40.example/kyc"
+   ],
+   "callbacks": [
+    "+918164388317"
+   ],
+   "imeis": [
+    "358735570636060",
+    "357104319554590"
+   ],
+   "sims": [
+    {
+     "number": "+918440910317",
+     "imei": "357104319554590",
+     "active_from": 3.15,
+     "active_to": 9.96
+    },
+    {
+     "number": "+918672720429",
+     "imei": "358735570636060",
+     "active_from": 7.31,
+     "active_to": 11.62
+    },
+    {
+     "number": "+918918362361",
+     "imei": "358735570636060",
+     "active_from": 11.06,
+     "active_to": 15.99
+    },
+    {
+     "number": "+917611491316",
+     "imei": "357104319554590",
+     "active_from": 17.05,
+     "active_to": 24.0
+    },
+    {
+     "number": "+917326793814",
+     "imei": "357104319554590",
+     "active_from": 26.81,
+     "active_to": 30.93
+    }
+   ],
+   "template_ids": [
+    0,
+    2
+   ]
+  },
+  {
+   "gang_id": "G08",
+   "scam_type": "loan_app",
+   "upis": [
+    "loan8.2763@ybldemo",
+    "loan8.343@fakepay"
+   ],
+   "urls": [
+    "https://loan8-80.example/claim"
+   ],
+   "callbacks": [
+    "+918822542821"
+   ],
+   "imeis": [
+    "353750431039931",
+    "355827940199530"
+   ],
+   "sims": [
+    {
+     "number": "+917409305652",
+     "imei": "355827940199530",
+     "active_from": 4.42,
+     "active_to": 7.74
+    },
+    {
+     "number": "+919871616828",
+     "imei": "353750431039931",
+     "active_from": 7.52,
+     "active_to": 13.13
+    },
+    {
+     "number": "+918644604956",
+     "imei": "355827940199530",
+     "active_from": 12.81,
+     "active_to": 15.88
+    },
+    {
+     "number": "+918366306261",
+     "imei": "353750431039931",
+     "active_from": 20.32,
+     "active_to": 24.95
+    }
+   ],
+   "template_ids": [
+    0,
+    1
+   ]
+  },
+  {
+   "gang_id": "G09",
+   "scam_type": "lottery_prize",
+   "upis": [
+    "lotter9.3083@fakepay",
+    "mule.5573@fakepay"
+   ],
+   "urls": [
+    "https://lotter9-30.invalid/kyc",
+    "https://lotter9-96.test/claim"
+   ],
+   "callbacks": [
+    "+918180578891"
+   ],
+   "imeis": [
+    "354207509619239"
+   ],
+   "sims": [
+    {
+     "number": "+919293068265",
+     "imei": "354207509619239",
+     "active_from": 4.85,
+     "active_to": 8.45
+    },
+    {
+     "number": "+917080516978",
+     "imei": "354207509619239",
+     "active_from": 10.77,
+     "active_to": 16.36
+    },
+    {
+     "number": "+917665787200",
+     "imei": "354207509619239",
+     "active_from": 12.7,
+     "active_to": 17.56
+    },
+    {
+     "number": "+919276112565",
+     "imei": "354207509619239",
+     "active_from": 17.88,
+     "active_to": 24.08
+    },
+    {
+     "number": "+916021581086",
+     "imei": "354207509619239",
+     "active_from": 22.91,
+     "active_to": 26.01
+    },
+    {
+     "number": "+916327423159",
+     "imei": "354207509619239",
+     "active_from": 20.85,
+     "active_to": 24.48
+    },
+    {
+     "number": "+918724873949",
+     "imei": "354207509619239",
+     "active_from": 38.99,
+     "active_to": 43.27
+    }
+   ],
+   "template_ids": [
+    1,
+    0
+   ]
+  },
+  {
+   "gang_id": "G10",
+   "scam_type": "trai_impersonation",
+   "upis": [
+    "trai10.1418@ybldemo",
+    "trai10.2973@ybldemo"
+   ],
+   "urls": [
+    "https://trai10-23.test/pay"
+   ],
+   "callbacks": [
+    "+916540486844"
+   ],
+   "imeis": [
+    "356592551732904",
+    "358449500324966"
+   ],
+   "sims": [
+    {
+     "number": "+917739000095",
+     "imei": "358449500324966",
+     "active_from": 6.15,
+     "active_to": 9.58
+    },
+    {
+     "number": "+917694923597",
+     "imei": "356592551732904",
+     "active_from": 10.22,
+     "active_to": 13.76
+    },
+    {
+     "number": "+917271124640",
+     "imei": "356592551732904",
+     "active_from": 17.77,
+     "active_to": 23.35
+    },
+    {
+     "number": "+918997987320",
+     "imei": "356592551732904",
+     "active_from": 20.21,
+     "active_to": 23.46
+    },
+    {
+     "number": "+917320109832",
+     "imei": "358449500324966",
+     "active_from": 18.45,
+     "active_to": 22.25
+    },
+    {
+     "number": "+919928414078",
+     "imei": "356592551732904",
+     "active_from": 30.27,
+     "active_to": 34.77
+    }
+   ],
+   "template_ids": [
+    0,
+    1
+   ]
+  },
+  {
+   "gang_id": "G11",
+   "scam_type": "sextortion_video_call",
+   "upis": [
+    "sextor11.6674@okfakebank",
+    "sextor11.1511@ybldemo"
+   ],
+   "urls": [
+    "https://sextor11-92.example/kyc",
+    "https://sextor11-36.test/kyc"
+   ],
+   "callbacks": [
+    "+917637289905",
+    "+918827852774"
+   ],
+   "imeis": [
+    "352433253659368"
+   ],
+   "sims": [
+    {
+     "number": "+916063943699",
+     "imei": "352433253659368",
+     "active_from": 5.63,
+     "active_to": 10.89
+    },
+    {
+     "number": "+916011925200",
+     "imei": "352433253659368",
+     "active_from": 9.15,
+     "active_to": 12.7
+    },
+    {
+     "number": "+916101953816",
+     "imei": "352433253659368",
+     "active_from": 15.5,
+     "active_to": 19.48
+    },
+    {
+     "number": "+916014712134",
+     "imei": "352433253659368",
+     "active_from": 16.46,
+     "active_to": 20.81
+    },
+    {
+     "number": "+918440559874",
+     "imei": "352433253659368",
+     "active_from": 20.77,
+     "active_to": 26.92
+    },
+    {
+     "number": "+916570893194",
+     "imei": "352433253659368",
+     "active_from": 21.1,
+     "active_to": 25.85
+    },
+    {
+     "number": "+918005717279",
+     "imei": "352433253659368",
+     "active_from": 33.06,
+     "active_to": 39.89
+    },
+    {
+     "number": "+917433721178",
+     "imei": "352433253659368",
+     "active_from": 37.45,
+     "active_to": 42.96
+    }
+   ],
+   "template_ids": [
+    0
+   ]
+  }
+ ],
+ "spoofed": [
+  {
+   "number": "+918081153072",
+   "gang_id": "G01"
+  },
+  {
+   "number": "+916320846514",
+   "gang_id": "G09"
+  },
+  {
+   "number": "+917343840901",
+   "gang_id": "G07"
+  },
+  {
+   "number": "+917577155721",
+   "gang_id": "G01"
+  },
+  {
+   "number": "+918598773033",
+   "gang_id": "G01"
+  },
+  {
+   "number": "+919133069303",
+   "gang_id": "G07"
+  },
+  {
+   "number": "+919402707112",
+   "gang_id": "G10"
+  },
+  {
+   "number": "+916894760830",
+   "gang_id": "G11"
+  },
+  {
+   "number": "+916154444279",
+   "gang_id": "G03"
+  },
+  {
+   "number": "+918430680538",
+   "gang_id": "G09"
+  }
+ ],
+ "innocents": [
+  "+919813340461",
+  "+919354013499",
+  "+916801512817",
+  "+919271755306",
+  "+918490311294",
+  "+918199301404",
+  "+917813246033",
+  "+916653407771",
+  "+917367013145",
+  "+919106803828",
+  "+917175134511",
+  "+916708379252",
+  "+917309717304",
+  "+919020573175",
+  "+918743506256",
+  "+918977886243",
+  "+918023621976",
+  "+916610414226",
+  "+917789588361",
+  "+917658410973",
+  "+918361386623",
+  "+917341082696",
+  "+918652702651",
+  "+918421979030",
+  "+917023243001"
+ ],
+ "official_numbers": [
+  "1930",
+  "+911800112211",
+  "+911800425380"
+ ],
+ "official_domains": [
+  "sancharsaathi.gov.in",
+  "cybercrime.gov.in",
+  "onlinesbi.sbi"
+ ]
+}

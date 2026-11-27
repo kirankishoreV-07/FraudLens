@@ -1,0 +1,11 @@
+{
+ "keyword_type": {
+  "macro_f1": 0.932,
+  "accuracy": 0.943
+ },
+ "llm_type": {
+  "macro_f1": 0.957,
+  "accuracy": 0.958
+ },
+ "upi_recall_incl_retyped": 1.0
+}

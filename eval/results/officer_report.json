@@ -1,0 +1,722 @@
+[
+ {
+  "gang": "C-R0015",
+  "scam_types": [
+   "electricity_bill",
+   "lottery_prize"
+  ],
+  "reports": 37,
+  "citizens": 37,
+  "block_numbers": [
+   {
+    "number": "+916154444279",
+    "tier": "VERY_HIGH",
+    "imei": "356683698908087"
+   },
+   {
+    "number": "+916320846514",
+    "tier": "VERY_HIGH",
+    "imei": "357612504992464"
+   },
+   {
+    "number": "+916327423159",
+    "tier": "VERY_HIGH",
+    "imei": "354207509619239"
+   },
+   {
+    "number": "+916401419314",
+    "tier": "VERY_HIGH",
+    "imei": "352731672326865"
+   },
+   {
+    "number": "+917080516978",
+    "tier": "VERY_HIGH",
+    "imei": "354207509619239"
+   },
+   {
+    "number": "+917665787200",
+    "tier": "VERY_HIGH",
+    "imei": "354207509619239"
+   },
+   {
+    "number": "+918628897514",
+    "tier": "VERY_HIGH",
+    "imei": "352731672326865"
+   },
+   {
+    "number": "+918724873949",
+    "tier": "VERY_HIGH",
+    "imei": "354207509619239"
+   },
+   {
+    "number": "+918834782450",
+    "tier": "VERY_HIGH",
+    "imei": "356355150587706"
+   },
+   {
+    "number": "+919276112565",
+    "tier": "VERY_HIGH",
+    "imei": "354207509619239"
+   },
+   {
+    "number": "+919492083124",
+    "tier": "VERY_HIGH",
+    "imei": "352731672326865"
+   },
+   {
+    "number": "+919293068265",
+    "tier": "HIGH",
+    "imei": "354207509619239"
+   }
+  ],
+  "callback_numbers_to_block": [
+   "+916201462016",
+   "+918180578891",
+   "+919843353265"
+  ],
+  "share_with_banks": [
+   "electr3.8525@fakepay",
+   "lotter9.3083@fakepay",
+   "mule.5573@fakepay",
+   "https://lotter9-30.invalid/kyc",
+   "https://lotter9-96.test/claim"
+  ],
+  "protect_spoofed_victims": [
+   "+918430680538"
+  ],
+  "watch_list": [],
+  "phones_imei": [
+   "352731672326865",
+   "354207509619239",
+   "356355150587706",
+   "356683698908087",
+   "357612504992464"
+  ],
+  "evidence_reports": [
+   "R0015",
+   "R0017",
+   "R0018",
+   "R0020",
+   "R0028",
+   "R0047",
+   "R0048",
+   "R0052"
+  ]
+ },
+ {
+  "gang": "C-R0019",
+  "scam_types": [
+   "fake_kyc"
+  ],
+  "reports": 35,
+  "citizens": 35,
+  "block_numbers": [
+   {
+    "number": "+916109281590",
+    "tier": "VERY_HIGH",
+    "imei": "356321223307924"
+   },
+   {
+    "number": "+916547280385",
+    "tier": "VERY_HIGH",
+    "imei": "356321223307924"
+   },
+   {
+    "number": "+917363387500",
+    "tier": "VERY_HIGH",
+    "imei": "354026859952890"
+   },
+   {
+    "number": "+917459571177",
+    "tier": "VERY_HIGH",
+    "imei": "354026859952890"
+   },
+   {
+    "number": "+918148525388",
+    "tier": "VERY_HIGH",
+    "imei": "354026859952890"
+   },
+   {
+    "number": "+918755131373",
+    "tier": "VERY_HIGH",
+    "imei": "354026859952890"
+   },
+   {
+    "number": "+919666176031",
+    "tier": "VERY_HIGH",
+    "imei": "356321223307924"
+   }
+  ],
+  "callback_numbers_to_block": [],
+  "share_with_banks": [
+   "https://fake1-94.example/claim"
+  ],
+  "protect_spoofed_victims": [
+   "+917577155721",
+   "+918081153072",
+   "+918598773033"
+  ],
+  "watch_list": [],
+  "phones_imei": [
+   "354026859952890",
+   "356321223307924"
+  ],
+  "evidence_reports": [
+   "R0019",
+   "R0023",
+   "R0024",
+   "R0030",
+   "R0032",
+   "R0035",
+   "R0040",
+   "R0043"
+  ]
+ },
+ {
+  "gang": "C-R0003",
+  "scam_types": [
+   "courier_parcel"
+  ],
+  "reports": 31,
+  "citizens": 31,
+  "block_numbers": [
+   {
+    "number": "+916412690604",
+    "tier": "VERY_HIGH",
+    "imei": "354072247045585"
+   },
+   {
+    "number": "+916817414333",
+    "tier": "VERY_HIGH",
+    "imei": "354072247045585"
+   },
+   {
+    "number": "+917889093100",
+    "tier": "VERY_HIGH",
+    "imei": "354072247045585"
+   },
+   {
+    "number": "+919074137484",
+    "tier": "VERY_HIGH",
+    "imei": "354072247045585"
+   },
+   {
+    "number": "+919409319254",
+    "tier": "VERY_HIGH",
+    "imei": "354072247045585"
+   },
+   {
+    "number": "+919780083740",
+    "tier": "VERY_HIGH",
+    "imei": "354072247045585"
+   },
+   {
+    "number": "+918352056174",
+    "tier": "HIGH",
+    "imei": "354072247045585"
+   }
+  ],
+  "callback_numbers_to_block": [],
+  "share_with_banks": [
+   "https://courie4-70.example/kyc"
+  ],
+  "protect_spoofed_victims": [],
+  "watch_list": [],
+  "phones_imei": [
+   "354072247045585"
+  ],
+  "evidence_reports": [
+   "R0003",
+   "R0008",
+   "R0009",
+   "R0010",
+   "R0012",
+   "R0013",
+   "R0027",
+   "R0042"
+  ]
+ },
+ {
+  "gang": "C-R0026",
+  "scam_types": [
+   "sextortion_video_call"
+  ],
+  "reports": 22,
+  "citizens": 22,
+  "block_numbers": [
+   {
+    "number": "+916011925200",
+    "tier": "VERY_HIGH",
+    "imei": "352433253659368"
+   },
+   {
+    "number": "+916014712134",
+    "tier": "VERY_HIGH",
+    "imei": "352433253659368"
+   },
+   {
+    "number": "+916063943699",
+    "tier": "VERY_HIGH",
+    "imei": "352433253659368"
+   },
+   {
+    "number": "+916101953816",
+    "tier": "VERY_HIGH",
+    "imei": "352433253659368"
+   },
+   {
+    "number": "+916570893194",
+    "tier": "VERY_HIGH",
+    "imei": "352433253659368"
+   },
+   {
+    "number": "+917433721178",
+    "tier": "VERY_HIGH",
+    "imei": "352433253659368"
+   },
+   {
+    "number": "+918005717279",
+    "tier": "VERY_HIGH",
+    "imei": "352433253659368"
+   },
+   {
+    "number": "+918440559874",
+    "tier": "VERY_HIGH",
+    "imei": "352433253659368"
+   }
+  ],
+  "callback_numbers_to_block": [],
+  "share_with_banks": [
+   "sextor11.1511@ybldemo",
+   "sextor11.6674@okfakebank"
+  ],
+  "protect_spoofed_victims": [
+   "+916894760830"
+  ],
+  "watch_list": [],
+  "phones_imei": [
+   "352433253659368"
+  ],
+  "evidence_reports": [
+   "R0026",
+   "R0033",
+   "R0036",
+   "R0039",
+   "R0045",
+   "R0058",
+   "R0092",
+   "R0104"
+  ]
+ },
+ {
+  "gang": "C-R0021",
+  "scam_types": [
+   "trai_impersonation"
+  ],
+  "reports": 18,
+  "citizens": 18,
+  "block_numbers": [
+   {
+    "number": "+917271124640",
+    "tier": "HIGH",
+    "imei": "356592551732904"
+   },
+   {
+    "number": "+917320109832",
+    "tier": "HIGH",
+    "imei": "358449500324966"
+   },
+   {
+    "number": "+917694923597",
+    "tier": "HIGH",
+    "imei": "356592551732904"
+   },
+   {
+    "number": "+917739000095",
+    "tier": "HIGH",
+    "imei": "358449500324966"
+   },
+   {
+    "number": "+918997987320",
+    "tier": "HIGH",
+    "imei": "356592551732904"
+   },
+   {
+    "number": "+919928414078",
+    "tier": "HIGH",
+    "imei": "356592551732904"
+   }
+  ],
+  "callback_numbers_to_block": [
+   "+916540486844"
+  ],
+  "share_with_banks": [],
+  "protect_spoofed_victims": [
+   "+919402707112"
+  ],
+  "watch_list": [],
+  "phones_imei": [
+   "356592551732904",
+   "358449500324966"
+  ],
+  "evidence_reports": [
+   "R0021",
+   "R0022",
+   "R0025",
+   "R0066",
+   "R0067",
+   "R0071",
+   "R0110",
+   "R0111"
+  ]
+ },
+ {
+  "gang": "C-R0029",
+  "scam_types": [
+   "digital_arrest"
+  ],
+  "reports": 17,
+  "citizens": 17,
+  "block_numbers": [
+   {
+    "number": "+917462819482",
+    "tier": "VERY_HIGH",
+    "imei": "356018159083016"
+   },
+   {
+    "number": "+918181909378",
+    "tier": "VERY_HIGH",
+    "imei": "356018159083016"
+   },
+   {
+    "number": "+918559797114",
+    "tier": "VERY_HIGH",
+    "imei": "356018159083016"
+   },
+   {
+    "number": "+918911862527",
+    "tier": "VERY_HIGH",
+    "imei": "356018159083016"
+   },
+   {
+    "number": "+919091390996",
+    "tier": "VERY_HIGH",
+    "imei": "356018159083016"
+   },
+   {
+    "number": "+919543231948",
+    "tier": "VERY_HIGH",
+    "imei": "356018159083016"
+   }
+  ],
+  "callback_numbers_to_block": [
+   "+918291703423",
+   "+919671276842"
+  ],
+  "share_with_banks": [
+   "digita0.5172@okfakebank"
+  ],
+  "protect_spoofed_victims": [],
+  "watch_list": [],
+  "phones_imei": [
+   "356018159083016"
+  ],
+  "evidence_reports": [
+   "R0029",
+   "R0054",
+   "R0055",
+   "R0057",
+   "R0060",
+   "R0065",
+   "R0108",
+   "R0117"
+  ]
+ },
+ {
+  "gang": "C-R0059",
+  "scam_types": [
+   "part_time_job"
+  ],
+  "reports": 16,
+  "citizens": 16,
+  "block_numbers": [
+   {
+    "number": "+916926030926",
+    "tier": "VERY_HIGH",
+    "imei": "354861114893643"
+   },
+   {
+    "number": "+917373441979",
+    "tier": "VERY_HIGH",
+    "imei": "354861114893643"
+   },
+   {
+    "number": "+918003761436",
+    "tier": "VERY_HIGH",
+    "imei": "354861114893643"
+   },
+   {
+    "number": "+918656304813",
+    "tier": "VERY_HIGH",
+    "imei": "354861114893643"
+   },
+   {
+    "number": "+918745378383",
+    "tier": "VERY_HIGH",
+    "imei": "354861114893643"
+   },
+   {
+    "number": "+919511253287",
+    "tier": "VERY_HIGH",
+    "imei": "354861114893643"
+   }
+  ],
+  "callback_numbers_to_block": [
+   "+918618365461"
+  ],
+  "share_with_banks": [
+   "part6.2873@ybldemo",
+   "part6.5534@demoupi"
+  ],
+  "protect_spoofed_victims": [],
+  "watch_list": [],
+  "phones_imei": [
+   "354861114893643"
+  ],
+  "evidence_reports": [
+   "R0059",
+   "R0081",
+   "R0088",
+   "R0105",
+   "R0112",
+   "R0116",
+   "R0121",
+   "R0122"
+  ]
+ },
+ {
+  "gang": "C-R0034",
+  "scam_types": [
+   "investment_trading"
+  ],
+  "reports": 13,
+  "citizens": 13,
+  "block_numbers": [
+   {
+    "number": "+916535493066",
+    "tier": "VERY_HIGH",
+    "imei": "355055613044516"
+   },
+   {
+    "number": "+918356068831",
+    "tier": "VERY_HIGH",
+    "imei": "350207764265651"
+   },
+   {
+    "number": "+918507495288",
+    "tier": "VERY_HIGH",
+    "imei": "350207764265651"
+   },
+   {
+    "number": "+918634786122",
+    "tier": "VERY_HIGH",
+    "imei": "350207764265651"
+   },
+   {
+    "number": "+919837576283",
+    "tier": "VERY_HIGH",
+    "imei": "350207764265651"
+   },
+   {
+    "number": "+916564041042",
+    "tier": "HIGH",
+    "imei": "350207764265651"
+   },
+   {
+    "number": "+917470822765",
+    "tier": "HIGH",
+    "imei": "355055613044516"
+   }
+  ],
+  "callback_numbers_to_block": [],
+  "share_with_banks": [
+   "invest5.6649@ybldemo",
+   "https://invest5-26.example/claim",
+   "https://invest5-65.test/verify"
+  ],
+  "protect_spoofed_victims": [],
+  "watch_list": [],
+  "phones_imei": [
+   "350207764265651",
+   "355055613044516"
+  ],
+  "evidence_reports": [
+   "R0034",
+   "R0063",
+   "R0064",
+   "R0073",
+   "R0083",
+   "R0095",
+   "R0136",
+   "R0140"
+  ]
+ },
+ {
+  "gang": "C-R0014",
+  "scam_types": [
+   "part_time_job"
+  ],
+  "reports": 12,
+  "citizens": 12,
+  "block_numbers": [
+   {
+    "number": "+917326793814",
+    "tier": "HIGH",
+    "imei": "357104319554590"
+   },
+   {
+    "number": "+917611491316",
+    "tier": "HIGH",
+    "imei": "357104319554590"
+   },
+   {
+    "number": "+918440910317",
+    "tier": "HIGH",
+    "imei": "357104319554590"
+   },
+   {
+    "number": "+918672720429",
+    "tier": "HIGH",
+    "imei": "358735570636060"
+   },
+   {
+    "number": "+918918362361",
+    "tier": "HIGH",
+    "imei": "358735570636060"
+   }
+  ],
+  "callback_numbers_to_block": [
+   "+918164388317"
+  ],
+  "share_with_banks": [],
+  "protect_spoofed_victims": [
+   "+917343840901"
+  ],
+  "watch_list": [
+   "+919133069303"
+  ],
+  "phones_imei": [
+   "357104319554590",
+   "358735570636060"
+  ],
+  "evidence_reports": [
+   "R0014",
+   "R0031",
+   "R0041",
+   "R0049",
+   "R0053",
+   "R0074",
+   "R0091",
+   "R0128"
+  ]
+ },
+ {
+  "gang": "C-R0007",
+  "scam_types": [
+   "loan_app"
+  ],
+  "reports": 10,
+  "citizens": 10,
+  "block_numbers": [
+   {
+    "number": "+918366306261",
+    "tier": "VERY_HIGH",
+    "imei": "353750431039931"
+   },
+   {
+    "number": "+918644604956",
+    "tier": "VERY_HIGH",
+    "imei": "355827940199530"
+   },
+   {
+    "number": "+917409305652",
+    "tier": "HIGH",
+    "imei": "355827940199530"
+   },
+   {
+    "number": "+919871616828",
+    "tier": "HIGH",
+    "imei": "353750431039931"
+   }
+  ],
+  "callback_numbers_to_block": [],
+  "share_with_banks": [
+   "loan8.2763@ybldemo",
+   "https://loan8-80.example/claim"
+  ],
+  "protect_spoofed_victims": [],
+  "watch_list": [],
+  "phones_imei": [
+   "353750431039931",
+   "355827940199530"
+  ],
+  "evidence_reports": [
+   "R0007",
+   "R0011",
+   "R0056",
+   "R0061",
+   "R0070",
+   "R0072",
+   "R0079",
+   "R0087"
+  ]
+ },
+ {
+  "gang": "C-R0037",
+  "scam_types": [
+   "fake_kyc"
+  ],
+  "reports": 7,
+  "citizens": 7,
+  "block_numbers": [
+   {
+    "number": "+919180334018",
+    "tier": "VERY_HIGH",
+    "imei": "359729975288200"
+   },
+   {
+    "number": "+919205798682",
+    "tier": "VERY_HIGH",
+    "imei": "359729975288200"
+   },
+   {
+    "number": "+919290222791",
+    "tier": "VERY_HIGH",
+    "imei": "359729975288200"
+   },
+   {
+    "number": "+916826330434",
+    "tier": "HIGH",
+    "imei": "359729975288200"
+   }
+  ],
+  "callback_numbers_to_block": [],
+  "share_with_banks": [
+   "https://fake2-98.test/claim"
+  ],
+  "protect_spoofed_victims": [],
+  "watch_list": [],
+  "phones_imei": [
+   "359729975288200"
+  ],
+  "evidence_reports": [
+   "R0037",
+   "R0044",
+   "R0084",
+   "R0098",
+   "R0115",
+   "R0159",
+   "R0177"
+  ]
+ }
+]

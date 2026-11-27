@@ -1,0 +1,1307 @@
+{
+ "R0001": {
+  "gang_id": null,
+  "scam_type": "sextortion_video_call",
+  "kind": "lone"
+ },
+ "R0002": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0003": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0004": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0005": {
+  "gang_id": null,
+  "scam_type": "part_time_job",
+  "kind": "lone"
+ },
+ "R0006": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0007": {
+  "gang_id": "G08",
+  "scam_type": "loan_app",
+  "kind": "gang"
+ },
+ "R0008": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0009": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0010": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0011": {
+  "gang_id": "G08",
+  "scam_type": "loan_app",
+  "kind": "gang"
+ },
+ "R0012": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0013": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0014": {
+  "gang_id": "G07",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0015": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0016": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0017": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0018": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "spoofed"
+ },
+ "R0019": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0020": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0021": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0022": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0023": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0024": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0025": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "spoofed"
+ },
+ "R0026": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0027": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0028": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0029": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0030": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0031": {
+  "gang_id": "G07",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0032": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0033": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0034": {
+  "gang_id": "G05",
+  "scam_type": "investment_trading",
+  "kind": "gang"
+ },
+ "R0035": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0036": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0037": {
+  "gang_id": "G02",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0038": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "gang"
+ },
+ "R0039": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0040": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0041": {
+  "gang_id": "G07",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0042": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0043": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "spoofed"
+ },
+ "R0044": {
+  "gang_id": "G02",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0045": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0046": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0047": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "gang"
+ },
+ "R0048": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "gang"
+ },
+ "R0049": {
+  "gang_id": "G07",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0050": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0051": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0052": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "spoofed"
+ },
+ "R0053": {
+  "gang_id": "G07",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0054": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0055": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0056": {
+  "gang_id": "G08",
+  "scam_type": "loan_app",
+  "kind": "gang"
+ },
+ "R0057": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0058": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0059": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0060": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0061": {
+  "gang_id": "G08",
+  "scam_type": "loan_app",
+  "kind": "gang"
+ },
+ "R0062": {
+  "gang_id": null,
+  "scam_type": "electricity_bill",
+  "kind": "lone"
+ },
+ "R0063": {
+  "gang_id": "G05",
+  "scam_type": "investment_trading",
+  "kind": "gang"
+ },
+ "R0064": {
+  "gang_id": "G05",
+  "scam_type": "investment_trading",
+  "kind": "gang"
+ },
+ "R0065": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0066": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0067": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0068": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0069": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "gang"
+ },
+ "R0070": {
+  "gang_id": "G08",
+  "scam_type": "loan_app",
+  "kind": "gang"
+ },
+ "R0071": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0072": {
+  "gang_id": "G08",
+  "scam_type": "loan_app",
+  "kind": "gang"
+ },
+ "R0073": {
+  "gang_id": "G05",
+  "scam_type": "investment_trading",
+  "kind": "gang"
+ },
+ "R0074": {
+  "gang_id": "G07",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0075": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0076": {
+  "gang_id": null,
+  "scam_type": "digital_arrest",
+  "kind": "lone"
+ },
+ "R0077": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "gang"
+ },
+ "R0078": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "spoofed"
+ },
+ "R0079": {
+  "gang_id": "G08",
+  "scam_type": "loan_app",
+  "kind": "gang"
+ },
+ "R0080": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0081": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0082": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0083": {
+  "gang_id": "G05",
+  "scam_type": "investment_trading",
+  "kind": "gang"
+ },
+ "R0084": {
+  "gang_id": "G02",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0085": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0086": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "gang"
+ },
+ "R0087": {
+  "gang_id": "G08",
+  "scam_type": "loan_app",
+  "kind": "gang"
+ },
+ "R0088": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0089": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "gang"
+ },
+ "R0090": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0091": {
+  "gang_id": "G07",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0092": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0093": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "spoofed"
+ },
+ "R0094": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0095": {
+  "gang_id": "G05",
+  "scam_type": "investment_trading",
+  "kind": "gang"
+ },
+ "R0096": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0097": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0098": {
+  "gang_id": "G02",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0099": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0100": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0101": {
+  "gang_id": null,
+  "scam_type": "part_time_job",
+  "kind": "lone"
+ },
+ "R0102": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0103": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "gang"
+ },
+ "R0104": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0105": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0106": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0107": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "gang"
+ },
+ "R0108": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0109": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0110": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0111": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0112": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0113": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0114": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0115": {
+  "gang_id": "G02",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0116": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0117": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0118": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "gang"
+ },
+ "R0119": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "gang"
+ },
+ "R0120": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0121": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0122": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0123": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0124": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0125": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0126": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0127": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0128": {
+  "gang_id": "G07",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0129": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0130": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0131": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0132": {
+  "gang_id": "G07",
+  "scam_type": "part_time_job",
+  "kind": "spoofed"
+ },
+ "R0133": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0134": {
+  "gang_id": "G08",
+  "scam_type": "loan_app",
+  "kind": "gang"
+ },
+ "R0135": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0136": {
+  "gang_id": "G05",
+  "scam_type": "investment_trading",
+  "kind": "gang"
+ },
+ "R0137": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0138": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0139": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0140": {
+  "gang_id": "G05",
+  "scam_type": "investment_trading",
+  "kind": "gang"
+ },
+ "R0141": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0142": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0143": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "spoofed"
+ },
+ "R0144": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0145": {
+  "gang_id": null,
+  "scam_type": "loan_app",
+  "kind": "lone"
+ },
+ "R0146": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0147": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0148": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "spoofed"
+ },
+ "R0149": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0150": {
+  "gang_id": null,
+  "scam_type": "investment_trading",
+  "kind": "lone"
+ },
+ "R0151": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0152": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0153": {
+  "gang_id": "G08",
+  "scam_type": "loan_app",
+  "kind": "gang"
+ },
+ "R0154": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0155": {
+  "gang_id": "G05",
+  "scam_type": "investment_trading",
+  "kind": "gang"
+ },
+ "R0156": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0157": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0158": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0159": {
+  "gang_id": "G02",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0160": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0161": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0162": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "spoofed"
+ },
+ "R0163": {
+  "gang_id": "G05",
+  "scam_type": "investment_trading",
+  "kind": "gang"
+ },
+ "R0164": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0165": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0166": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0167": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0168": {
+  "gang_id": null,
+  "scam_type": "fake_kyc",
+  "kind": "lone"
+ },
+ "R0169": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "spoofed"
+ },
+ "R0170": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0171": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0172": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0173": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "spoofed"
+ },
+ "R0174": {
+  "gang_id": null,
+  "scam_type": "lottery_prize",
+  "kind": "lone"
+ },
+ "R0175": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0176": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0177": {
+  "gang_id": "G02",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0178": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0179": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0180": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0181": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0182": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0183": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0184": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "gang"
+ },
+ "R0185": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0186": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0187": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0188": {
+  "gang_id": "G05",
+  "scam_type": "investment_trading",
+  "kind": "gang"
+ },
+ "R0189": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "gang"
+ },
+ "R0190": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0191": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0192": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0193": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0194": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0195": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "gang"
+ },
+ "R0196": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0197": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0198": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0199": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0200": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0201": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0202": {
+  "gang_id": "G07",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0203": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0204": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0205": {
+  "gang_id": "G05",
+  "scam_type": "investment_trading",
+  "kind": "gang"
+ },
+ "R0206": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0207": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0208": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0209": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0210": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0211": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0212": {
+  "gang_id": "G07",
+  "scam_type": "part_time_job",
+  "kind": "spoofed"
+ },
+ "R0213": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0214": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0215": {
+  "gang_id": null,
+  "scam_type": "fake_kyc",
+  "kind": "lone"
+ },
+ "R0216": {
+  "gang_id": null,
+  "scam_type": "electricity_bill",
+  "kind": "lone"
+ },
+ "R0217": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0218": {
+  "gang_id": "G05",
+  "scam_type": "investment_trading",
+  "kind": "gang"
+ },
+ "R0219": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0220": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "spoofed"
+ },
+ "R0221": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0222": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "spoofed"
+ },
+ "R0223": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0224": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0225": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0226": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "spoofed"
+ },
+ "R0227": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0228": {
+  "gang_id": "G06",
+  "scam_type": "part_time_job",
+  "kind": "gang"
+ },
+ "R0229": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0230": {
+  "gang_id": null,
+  "scam_type": "fake_kyc",
+  "kind": "lone"
+ },
+ "R0231": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0232": {
+  "gang_id": "G04",
+  "scam_type": "courier_parcel",
+  "kind": "gang"
+ },
+ "R0233": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0234": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0235": {
+  "gang_id": null,
+  "scam_type": "lottery_prize",
+  "kind": "lone"
+ },
+ "R0236": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0237": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0238": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0239": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "gang"
+ },
+ "R0240": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0241": {
+  "gang_id": "G10",
+  "scam_type": "trai_impersonation",
+  "kind": "gang"
+ },
+ "R0242": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0243": {
+  "gang_id": "G00",
+  "scam_type": "digital_arrest",
+  "kind": "gang"
+ },
+ "R0244": {
+  "gang_id": null,
+  "scam_type": "fake_kyc",
+  "kind": "lone"
+ },
+ "R0245": {
+  "gang_id": "G01",
+  "scam_type": "fake_kyc",
+  "kind": "spoofed"
+ },
+ "R0246": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0247": {
+  "gang_id": "G03",
+  "scam_type": "electricity_bill",
+  "kind": "spoofed"
+ },
+ "R0248": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0249": {
+  "gang_id": null,
+  "scam_type": "investment_trading",
+  "kind": "lone"
+ },
+ "R0250": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0251": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0252": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0253": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0254": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0255": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0256": {
+  "gang_id": "G07",
+  "scam_type": "part_time_job",
+  "kind": "spoofed"
+ },
+ "R0257": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "gang"
+ },
+ "R0258": {
+  "gang_id": "G09",
+  "scam_type": "lottery_prize",
+  "kind": "gang"
+ },
+ "R0259": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ },
+ "R0260": {
+  "gang_id": "G11",
+  "scam_type": "sextortion_video_call",
+  "kind": "spoofed"
+ },
+ "R0261": {
+  "gang_id": null,
+  "scam_type": "not_scam",
+  "kind": "mistaken"
+ }
+}
