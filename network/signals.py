@@ -5,6 +5,8 @@ import json
 from functools import lru_cache
 from pathlib import Path
 
+from network.sip_check import sip_evidence
+
 DATA = Path(__file__).resolve().parent.parent / "data"
 
 
@@ -13,7 +15,7 @@ def _table() -> dict:
     return json.load(open(DATA / "network.json"))
 
 
-def network_signals(number: str) -> dict:
+def network_signals(number: str, use_sip: bool = True) -> dict:
     s = _table().get(number)
     if s is None:
         return {"number": number, "available": False}
@@ -26,4 +28,8 @@ def network_signals(number: str) -> dict:
         "imei_farm": s["sims_on_same_imei"] >= 5,
         "cli_spoofed": s["reported_calls_intl_origin"] >= 0.5,
     }
-    return {"number": number, "available": True, **s, "in_out_ratio": round(ratio_in_out, 3), "flags": flags}
+    sip = sip_evidence(number) if use_sip else {"available": False}
+    if sip["available"]:                       # SIP headers are direct evidence: they decide the spoofing flag
+        flags["cli_spoofed"] = sip["spoofed_share"] >= 0.5
+    return {"number": number, "available": True, **s, "in_out_ratio": round(ratio_in_out, 3),
+            "sip": sip, "flags": flags}

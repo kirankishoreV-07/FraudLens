@@ -17,11 +17,11 @@ st.set_page_config(page_title="FraudLens", layout="wide")
 st.title("FraudLens: campaign-level intelligence from telecom fraud reports")
 st.caption("All data is synthetic. Phone numbers, UPI IDs, links and IMEIs are made up.")
 
-tab_res, tab_gangs, tab_court, tab_report = st.tabs(["Results", "Scam gangs", "Court cases", "Officer report"])
+tab_res, tab_gangs, tab_court, tab_report, tab_take = st.tabs(["Results", "Scam gangs", "Court cases", "Officer report", "Takedown packet"])
 
 with tab_res:
     rows = [json.load(open(RES / f"{m}.json")) for m in
-            ["baseline_k3", "rules_no_net", "rules_no_memory", "rules", "court_no_defender", "court"] if (RES / f"{m}.json").exists()]
+            ["baseline_k3", "rules_no_net", "rules_no_sip", "rules_no_memory", "rules", "court_no_defender", "court"] if (RES / f"{m}.json").exists()]
     if rows:
         df = pd.DataFrame(rows).set_index("mode")
         st.dataframe(df[["scam_recall", "first_report_catch", "mean_reports_to_flag", "false_block_rate",
@@ -78,3 +78,31 @@ with tab_report:
         st.markdown(md.read_text())
     else:
         st.info("Run `python report/briefing.py court` first.")
+
+with tab_take:
+    st.caption("DIP-style export with an audit trail per action (own format; synthetic data). "
+               "Regenerate with `python report/takedown.py [mode]`.")
+    tk = RES / "takedown"
+    if not (tk / "packet.json").exists():
+        st.info("Run `python report/takedown.py rules` first.")
+    else:
+        packet = json.load(open(tk / "packet.json"))
+        cols = st.columns(4)
+        for col, (k, v) in zip(cols, packet["summary"].items()):
+            col.metric(k.replace("_", " "), v)
+        st.download_button("Download full packet (JSON)", (tk / "packet.json").read_bytes(),
+                           file_name="fraudlens_takedown_packet.json", mime="application/json")
+        sections = [("sim_disconnection", "SIMs to disconnect (telecom operators)"),
+                    ("imei_block_ceir", "Phones to block on CEIR"),
+                    ("payment_ids_share", "UPI IDs and links to share with banks / NPCI"),
+                    ("do_not_block", "Do NOT block: spoofed victims")]
+        for key, title in sections:
+            st.subheader(title)
+            rows = packet[key]
+            if rows:
+                st.dataframe(pd.DataFrame([{k: "; ".join(map(str, v)) if isinstance(v, list) else v
+                                            for k, v in r.items()} for r in rows]), width="stretch")
+                st.download_button(f"Download {key}.csv", (tk / f"{key}.csv").read_bytes(),
+                                   file_name=f"{key}.csv", mime="text/csv", key=key)
+            else:
+                st.write("None.")

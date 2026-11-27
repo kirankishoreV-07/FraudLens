@@ -1,0 +1,2882 @@
+{
+ "final_tiers": {
+  "+919747837982": "HIGH",
+  "+916610414226": "MEDIUM",
+  "+918352056174": "HIGH",
+  "+917023243001": "NO_ACTION",
+  "+919812610042": "HIGH",
+  "+916653407771": "NO_ACTION",
+  "+917409305652": "HIGH",
+  "+918440910317": "HIGH",
+  "+919293068265": "HIGH",
+  "+919354013499": "MEDIUM",
+  "+916154444279": "VERY_HIGH",
+  "+919666176031": "VERY_HIGH",
+  "+917739000095": "HIGH",
+  "+919402707112": "SPOOFED_VICTIM",
+  "+916063943699": "VERY_HIGH",
+  "+916412690604": "VERY_HIGH",
+  "+917462819482": "VERY_HIGH",
+  "+918672720429": "HIGH",
+  "+916109281590": "VERY_HIGH",
+  "+916011925200": "VERY_HIGH",
+  "+916564041042": "HIGH",
+  "+916826330434": "HIGH",
+  "+916131144024": "HIGH",
+  "+917577155721": "SPOOFED_VICTIM",
+  "+918628897514": "VERY_HIGH",
+  "+918023621976": "NO_ACTION",
+  "+918430680538": "SPOOFED_VICTIM",
+  "+919091390996": "VERY_HIGH",
+  "+919871616828": "HIGH",
+  "+918745378383": "VERY_HIGH",
+  "+918943638701": "MEDIUM",
+  "+918356068831": "VERY_HIGH",
+  "+917694923597": "HIGH",
+  "+917080516978": "VERY_HIGH",
+  "+918644604956": "VERY_HIGH",
+  "+918918362361": "HIGH",
+  "+917965724920": "HIGH",
+  "+919577355311": "HIGH",
+  "+916401419314": "VERY_HIGH",
+  "+916320846514": "VERY_HIGH",
+  "+918003761436": "VERY_HIGH",
+  "+917665787200": "VERY_HIGH",
+  "+919205798682": "VERY_HIGH",
+  "+917459571177": "VERY_HIGH",
+  "+916101953816": "VERY_HIGH",
+  "+918361386623": "NO_ACTION",
+  "+917470822765": "HIGH",
+  "+916547280385": "VERY_HIGH",
+  "+919290222791": "VERY_HIGH",
+  "+918674501424": "HIGH",
+  "+916708379252": "NO_ACTION",
+  "+919492083124": "VERY_HIGH",
+  "+916014712134": "VERY_HIGH",
+  "+919543231948": "VERY_HIGH",
+  "+917271124640": "HIGH",
+  "+918656304813": "VERY_HIGH",
+  "+918181909378": "VERY_HIGH",
+  "+917309717304": "NO_ACTION",
+  "+917367013145": "MEDIUM",
+  "+919276112565": "VERY_HIGH",
+  "+917611491316": "HIGH",
+  "+917320109832": "HIGH",
+  "+919133069303": "MEDIUM",
+  "+918366306261": "VERY_HIGH",
+  "+918634786122": "VERY_HIGH",
+  "+917889093100": "VERY_HIGH",
+  "+918997987320": "HIGH",
+  "+916570893194": "VERY_HIGH",
+  "+918598773033": "SPOOFED_VICTIM",
+  "+916327423159": "VERY_HIGH",
+  "+916635458278": "HIGH",
+  "+919020573175": "NO_ACTION",
+  "+917373441979": "VERY_HIGH",
+  "+917802565993": "MEDIUM",
+  "+916021581086": "HIGH",
+  "+916535493066": "VERY_HIGH",
+  "+918977886243": "NO_ACTION",
+  "+918440559874": "VERY_HIGH",
+  "+919180334018": "VERY_HIGH",
+  "+918507495288": "VERY_HIGH",
+  "+919780083740": "VERY_HIGH",
+  "+918911862527": "VERY_HIGH",
+  "+917789588361": "MEDIUM",
+  "+916862572385": "HIGH",
+  "+918081153072": "SPOOFED_VICTIM",
+  "+918421979030": "MEDIUM",
+  "+919323718530": "HIGH",
+  "+918755131373": "VERY_HIGH",
+  "+919511253287": "VERY_HIGH",
+  "+919074137484": "VERY_HIGH",
+  "+918834782450": "VERY_HIGH",
+  "+919409319254": "VERY_HIGH",
+  "+918148525388": "VERY_HIGH",
+  "+916801512817": "NO_ACTION",
+  "+916926030926": "VERY_HIGH",
+  "+917341082696": "MEDIUM",
+  "+918490311294": "NO_ACTION",
+  "+916817414333": "VERY_HIGH",
+  "+917326793814": "HIGH",
+  "+918743506256": "MEDIUM",
+  "+917343840901": "SPOOFED_VICTIM",
+  "+917658410973": "NO_ACTION",
+  "+917363387500": "VERY_HIGH",
+  "+919671483757": "HIGH",
+  "+916375465840": "HIGH",
+  "+919837576283": "VERY_HIGH",
+  "+917175134511": "NO_ACTION",
+  "+919928414078": "HIGH",
+  "+917377391796": "HIGH",
+  "+916546999405": "HIGH",
+  "+918005717279": "VERY_HIGH",
+  "+918559797114": "VERY_HIGH",
+  "+916776033358": "MEDIUM",
+  "+919271755306": "NO_ACTION",
+  "+918956641306": "HIGH",
+  "+918199301404": "MEDIUM",
+  "+919106803828": "NO_ACTION",
+  "+917813246033": "MEDIUM",
+  "+917433721178": "VERY_HIGH",
+  "+918724873949": "VERY_HIGH",
+  "+918652702651": "MEDIUM",
+  "+916894760830": "SPOOFED_VICTIM",
+  "+919813340461": "MEDIUM"
+ },
+ "decisions": [
+  {
+   "report_id": "R0001",
+   "number": "+919747837982",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0001",
+   "payment_ids": [
+    "solo.1300@fakepay"
+   ],
+   "imei": "351482259147975"
+  },
+  {
+   "report_id": "R0002",
+   "number": "+916610414226",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0002",
+   "payment_ids": [],
+   "imei": "356918250939807"
+  },
+  {
+   "report_id": "R0003",
+   "number": "+918352056174",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0004",
+   "number": "+917023243001",
+   "tier": "NO_ACTION",
+   "decided_by": "fast_lane",
+   "gang": "solo-R0004",
+   "payment_ids": [],
+   "imei": "355028444482471"
+  },
+  {
+   "report_id": "R0005",
+   "number": "+919812610042",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0005",
+   "payment_ids": [],
+   "imei": "357999952182011"
+  },
+  {
+   "report_id": "R0006",
+   "number": "+916653407771",
+   "tier": "NO_ACTION",
+   "decided_by": "fast_lane",
+   "gang": "solo-R0006",
+   "payment_ids": [],
+   "imei": "359502715278579"
+  },
+  {
+   "report_id": "R0007",
+   "number": "+917409305652",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0007",
+   "payment_ids": [
+    "loan8.2763@ybldemo"
+   ],
+   "imei": "355827940199530"
+  },
+  {
+   "report_id": "R0008",
+   "number": "+918352056174",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0009",
+   "number": "+918352056174",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0010",
+   "number": "+918352056174",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0011",
+   "number": "+917409305652",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0007",
+   "payment_ids": [
+    "https://loan8-80.example/claim",
+    "loan8.2763@ybldemo"
+   ],
+   "imei": "355827940199530"
+  },
+  {
+   "report_id": "R0012",
+   "number": "+918352056174",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0013",
+   "number": "+918352056174",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0014",
+   "number": "+918440910317",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0014",
+   "payment_ids": [],
+   "imei": "357104319554590"
+  },
+  {
+   "report_id": "R0015",
+   "number": "+919293068265",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0015",
+   "payment_ids": [
+    "lotter9.3083@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0016",
+   "number": "+919354013499",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0016",
+   "payment_ids": [],
+   "imei": "352521505341629"
+  },
+  {
+   "report_id": "R0017",
+   "number": "+919293068265",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "https://lotter9-96.test/claim",
+    "lotter9.3083@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0018",
+   "number": "+916154444279",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0018",
+   "payment_ids": [
+    "electr3.8525@fakepay"
+   ],
+   "imei": "356683698908087"
+  },
+  {
+   "report_id": "R0019",
+   "number": "+919666176031",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "356321223307924"
+  },
+  {
+   "report_id": "R0020",
+   "number": "+919293068265",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "https://lotter9-96.test/claim",
+    "lotter9.3083@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0021",
+   "number": "+917739000095",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0021",
+   "payment_ids": [],
+   "imei": "358449500324966"
+  },
+  {
+   "report_id": "R0022",
+   "number": "+917739000095",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "358449500324966"
+  },
+  {
+   "report_id": "R0023",
+   "number": "+919666176031",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "356321223307924"
+  },
+  {
+   "report_id": "R0024",
+   "number": "+919666176031",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "356321223307924"
+  },
+  {
+   "report_id": "R0025",
+   "number": "+919402707112",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "350615830251919"
+  },
+  {
+   "report_id": "R0026",
+   "number": "+916063943699",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0026",
+   "payment_ids": [
+    "sextor11.6674@okfakebank"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0027",
+   "number": "+916412690604",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0028",
+   "number": "+919293068265",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "https://lotter9-96.test/claim",
+    "lotter9.3083@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0029",
+   "number": "+917462819482",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0030",
+   "number": "+919666176031",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "356321223307924"
+  },
+  {
+   "report_id": "R0031",
+   "number": "+918672720429",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0014",
+   "payment_ids": [],
+   "imei": "358735570636060"
+  },
+  {
+   "report_id": "R0032",
+   "number": "+916109281590",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "356321223307924"
+  },
+  {
+   "report_id": "R0033",
+   "number": "+916011925200",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.6674@okfakebank"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0034",
+   "number": "+916564041042",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0034",
+   "payment_ids": [
+    "invest5.6649@ybldemo"
+   ],
+   "imei": "350207764265651"
+  },
+  {
+   "report_id": "R0035",
+   "number": "+919666176031",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "356321223307924"
+  },
+  {
+   "report_id": "R0036",
+   "number": "+916063943699",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.1511@ybldemo",
+    "sextor11.6674@okfakebank"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0037",
+   "number": "+916826330434",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0037",
+   "payment_ids": [
+    "https://fake2-98.test/claim"
+   ],
+   "imei": "359729975288200"
+  },
+  {
+   "report_id": "R0038",
+   "number": "+916131144024",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0038",
+   "payment_ids": [],
+   "imei": "352731672326865"
+  },
+  {
+   "report_id": "R0039",
+   "number": "+916063943699",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.1511@ybldemo",
+    "sextor11.6674@okfakebank"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0040",
+   "number": "+919666176031",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "356321223307924"
+  },
+  {
+   "report_id": "R0041",
+   "number": "+918672720429",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0014",
+   "payment_ids": [],
+   "imei": "358735570636060"
+  },
+  {
+   "report_id": "R0042",
+   "number": "+916412690604",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0043",
+   "number": "+917577155721",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "352028114508418"
+  },
+  {
+   "report_id": "R0044",
+   "number": "+916826330434",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0037",
+   "payment_ids": [
+    "https://fake2-98.test/claim"
+   ],
+   "imei": "359729975288200"
+  },
+  {
+   "report_id": "R0045",
+   "number": "+916063943699",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.1511@ybldemo",
+    "sextor11.6674@okfakebank"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0046",
+   "number": "+916412690604",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0047",
+   "number": "+918628897514",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0047",
+   "payment_ids": [],
+   "imei": "352731672326865"
+  },
+  {
+   "report_id": "R0048",
+   "number": "+918628897514",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0047",
+   "payment_ids": [],
+   "imei": "352731672326865"
+  },
+  {
+   "report_id": "R0049",
+   "number": "+918672720429",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0014",
+   "payment_ids": [],
+   "imei": "358735570636060"
+  },
+  {
+   "report_id": "R0050",
+   "number": "+916109281590",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "356321223307924"
+  },
+  {
+   "report_id": "R0051",
+   "number": "+918023621976",
+   "tier": "NO_ACTION",
+   "decided_by": "fast_lane",
+   "gang": "solo-R0051",
+   "payment_ids": [],
+   "imei": "356561491163450"
+  },
+  {
+   "report_id": "R0052",
+   "number": "+918430680538",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "mule.5573@fakepay"
+   ],
+   "imei": "357860271322118"
+  },
+  {
+   "report_id": "R0053",
+   "number": "+918672720429",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0014",
+   "payment_ids": [],
+   "imei": "358735570636060"
+  },
+  {
+   "report_id": "R0054",
+   "number": "+917462819482",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0055",
+   "number": "+919091390996",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0056",
+   "number": "+919871616828",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0056",
+   "payment_ids": [],
+   "imei": "353750431039931"
+  },
+  {
+   "report_id": "R0057",
+   "number": "+919091390996",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0058",
+   "number": "+916011925200",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.6674@okfakebank"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0059",
+   "number": "+918745378383",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0059",
+   "payment_ids": [
+    "part6.5534@demoupi"
+   ],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0060",
+   "number": "+917462819482",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0061",
+   "number": "+919871616828",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0007",
+   "payment_ids": [
+    "https://loan8-80.example/claim"
+   ],
+   "imei": "353750431039931"
+  },
+  {
+   "report_id": "R0062",
+   "number": "+918943638701",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0062",
+   "payment_ids": [],
+   "imei": "355522250332375"
+  },
+  {
+   "report_id": "R0063",
+   "number": "+918356068831",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0034",
+   "payment_ids": [
+    "https://invest5-26.example/claim",
+    "invest5.6649@ybldemo"
+   ],
+   "imei": "350207764265651"
+  },
+  {
+   "report_id": "R0064",
+   "number": "+918356068831",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0034",
+   "payment_ids": [
+    "https://invest5-26.example/claim",
+    "invest5.6649@ybldemo"
+   ],
+   "imei": "350207764265651"
+  },
+  {
+   "report_id": "R0065",
+   "number": "+917462819482",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0066",
+   "number": "+917694923597",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "356592551732904"
+  },
+  {
+   "report_id": "R0067",
+   "number": "+917694923597",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "356592551732904"
+  },
+  {
+   "report_id": "R0068",
+   "number": "+917080516978",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "mule.5573@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0069",
+   "number": "+918628897514",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0018",
+   "payment_ids": [
+    "electr3.8525@fakepay"
+   ],
+   "imei": "352731672326865"
+  },
+  {
+   "report_id": "R0070",
+   "number": "+918644604956",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0007",
+   "payment_ids": [
+    "https://loan8-80.example/claim"
+   ],
+   "imei": "355827940199530"
+  },
+  {
+   "report_id": "R0071",
+   "number": "+917694923597",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "356592551732904"
+  },
+  {
+   "report_id": "R0072",
+   "number": "+918644604956",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0007",
+   "payment_ids": [
+    "https://loan8-80.example/claim",
+    "loan8.2763@ybldemo"
+   ],
+   "imei": "355827940199530"
+  },
+  {
+   "report_id": "R0073",
+   "number": "+918356068831",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0034",
+   "payment_ids": [
+    "https://invest5-26.example/claim",
+    "invest5.6649@ybldemo"
+   ],
+   "imei": "350207764265651"
+  },
+  {
+   "report_id": "R0074",
+   "number": "+918918362361",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0014",
+   "payment_ids": [],
+   "imei": "358735570636060"
+  },
+  {
+   "report_id": "R0075",
+   "number": "+917965724920",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0075",
+   "payment_ids": [],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0076",
+   "number": "+919577355311",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0076",
+   "payment_ids": [
+    "solo.525@demoupi"
+   ],
+   "imei": "359498949024314"
+  },
+  {
+   "report_id": "R0077",
+   "number": "+916401419314",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0077",
+   "payment_ids": [],
+   "imei": "352731672326865"
+  },
+  {
+   "report_id": "R0078",
+   "number": "+916320846514",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "https://lotter9-96.test/claim"
+   ],
+   "imei": "357612504992464"
+  },
+  {
+   "report_id": "R0079",
+   "number": "+918644604956",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0007",
+   "payment_ids": [
+    "https://loan8-80.example/claim",
+    "loan8.2763@ybldemo"
+   ],
+   "imei": "355827940199530"
+  },
+  {
+   "report_id": "R0080",
+   "number": "+917080516978",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "mule.5573@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0081",
+   "number": "+918003761436",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0059",
+   "payment_ids": [
+    "part6.5534@demoupi"
+   ],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0082",
+   "number": "+917665787200",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "lotter9.3083@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0083",
+   "number": "+918356068831",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0034",
+   "payment_ids": [
+    "https://invest5-26.example/claim",
+    "https://invest5-65.test/verify",
+    "invest5.6649@ybldemo"
+   ],
+   "imei": "350207764265651"
+  },
+  {
+   "report_id": "R0084",
+   "number": "+919205798682",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0037",
+   "payment_ids": [
+    "https://fake2-98.test/claim"
+   ],
+   "imei": "359729975288200"
+  },
+  {
+   "report_id": "R0085",
+   "number": "+917459571177",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0085",
+   "payment_ids": [],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0086",
+   "number": "+916401419314",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "mule.5573@fakepay"
+   ],
+   "imei": "352731672326865"
+  },
+  {
+   "report_id": "R0087",
+   "number": "+918644604956",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0007",
+   "payment_ids": [
+    "https://loan8-80.example/claim",
+    "loan8.2763@ybldemo"
+   ],
+   "imei": "355827940199530"
+  },
+  {
+   "report_id": "R0088",
+   "number": "+918745378383",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0059",
+   "payment_ids": [
+    "part6.5534@demoupi"
+   ],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0089",
+   "number": "+916401419314",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "mule.5573@fakepay"
+   ],
+   "imei": "352731672326865"
+  },
+  {
+   "report_id": "R0090",
+   "number": "+917665787200",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "https://lotter9-30.invalid/kyc",
+    "lotter9.3083@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0091",
+   "number": "+918918362361",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0014",
+   "payment_ids": [],
+   "imei": "358735570636060"
+  },
+  {
+   "report_id": "R0092",
+   "number": "+916101953816",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0092",
+   "payment_ids": [],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0093",
+   "number": "+916320846514",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "https://lotter9-96.test/claim",
+    "lotter9.3083@fakepay"
+   ],
+   "imei": "357612504992464"
+  },
+  {
+   "report_id": "R0094",
+   "number": "+918361386623",
+   "tier": "NO_ACTION",
+   "decided_by": "fast_lane",
+   "gang": "solo-R0094",
+   "payment_ids": [],
+   "imei": "353052569867997"
+  },
+  {
+   "report_id": "R0095",
+   "number": "+917470822765",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0034",
+   "payment_ids": [
+    "invest5.6649@ybldemo"
+   ],
+   "imei": "355055613044516"
+  },
+  {
+   "report_id": "R0096",
+   "number": "+916547280385",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "356321223307924"
+  },
+  {
+   "report_id": "R0097",
+   "number": "+917459571177",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0085",
+   "payment_ids": [],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0098",
+   "number": "+919290222791",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0037",
+   "payment_ids": [
+    "https://fake2-98.test/claim"
+   ],
+   "imei": "359729975288200"
+  },
+  {
+   "report_id": "R0099",
+   "number": "+916547280385",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "356321223307924"
+  },
+  {
+   "report_id": "R0100",
+   "number": "+917665787200",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "https://lotter9-30.invalid/kyc",
+    "lotter9.3083@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0101",
+   "number": "+918674501424",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0101",
+   "payment_ids": [],
+   "imei": "358291828944065"
+  },
+  {
+   "report_id": "R0102",
+   "number": "+916708379252",
+   "tier": "NO_ACTION",
+   "decided_by": "fast_lane",
+   "gang": "solo-R0102",
+   "payment_ids": [],
+   "imei": "352982699160321"
+  },
+  {
+   "report_id": "R0103",
+   "number": "+919492083124",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "electr3.8525@fakepay"
+   ],
+   "imei": "352731672326865"
+  },
+  {
+   "report_id": "R0104",
+   "number": "+916014712134",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.1511@ybldemo"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0105",
+   "number": "+918003761436",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0059",
+   "payment_ids": [
+    "part6.5534@demoupi"
+   ],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0106",
+   "number": "+916101953816",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.6674@okfakebank"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0107",
+   "number": "+919492083124",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "electr3.8525@fakepay"
+   ],
+   "imei": "352731672326865"
+  },
+  {
+   "report_id": "R0108",
+   "number": "+919543231948",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0109",
+   "number": "+917459571177",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0110",
+   "number": "+917271124640",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "356592551732904"
+  },
+  {
+   "report_id": "R0111",
+   "number": "+917271124640",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "356592551732904"
+  },
+  {
+   "report_id": "R0112",
+   "number": "+918656304813",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0112",
+   "payment_ids": [
+    "part6.2873@ybldemo"
+   ],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0113",
+   "number": "+917271124640",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "356592551732904"
+  },
+  {
+   "report_id": "R0114",
+   "number": "+916547280385",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "356321223307924"
+  },
+  {
+   "report_id": "R0115",
+   "number": "+919290222791",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0037",
+   "payment_ids": [
+    "https://fake2-98.test/claim"
+   ],
+   "imei": "359729975288200"
+  },
+  {
+   "report_id": "R0116",
+   "number": "+918656304813",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0059",
+   "payment_ids": [
+    "part6.2873@ybldemo"
+   ],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0117",
+   "number": "+918181909378",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0118",
+   "number": "+919492083124",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "electr3.8525@fakepay"
+   ],
+   "imei": "352731672326865"
+  },
+  {
+   "report_id": "R0119",
+   "number": "+919492083124",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "electr3.8525@fakepay"
+   ],
+   "imei": "352731672326865"
+  },
+  {
+   "report_id": "R0120",
+   "number": "+917309717304",
+   "tier": "NO_ACTION",
+   "decided_by": "fast_lane",
+   "gang": "solo-R0120",
+   "payment_ids": [],
+   "imei": "357480664134816"
+  },
+  {
+   "report_id": "R0121",
+   "number": "+918656304813",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0059",
+   "payment_ids": [
+    "part6.2873@ybldemo"
+   ],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0122",
+   "number": "+918656304813",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0059",
+   "payment_ids": [
+    "part6.2873@ybldemo"
+   ],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0123",
+   "number": "+917367013145",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0123",
+   "payment_ids": [],
+   "imei": "350176389375286"
+  },
+  {
+   "report_id": "R0124",
+   "number": "+916014712134",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.1511@ybldemo"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0125",
+   "number": "+916547280385",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "356321223307924"
+  },
+  {
+   "report_id": "R0126",
+   "number": "+919276112565",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "mule.5573@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0127",
+   "number": "+919276112565",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "https://lotter9-96.test/claim",
+    "mule.5573@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0128",
+   "number": "+917611491316",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0014",
+   "payment_ids": [],
+   "imei": "357104319554590"
+  },
+  {
+   "report_id": "R0129",
+   "number": "+917320109832",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "358449500324966"
+  },
+  {
+   "report_id": "R0130",
+   "number": "+917271124640",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "356592551732904"
+  },
+  {
+   "report_id": "R0131",
+   "number": "+917320109832",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "358449500324966"
+  },
+  {
+   "report_id": "R0132",
+   "number": "+919133069303",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "C-R0014",
+   "payment_ids": [],
+   "imei": "351591453230284"
+  },
+  {
+   "report_id": "R0133",
+   "number": "+919276112565",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "https://lotter9-96.test/claim",
+    "mule.5573@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0134",
+   "number": "+918366306261",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0007",
+   "payment_ids": [
+    "loan8.2763@ybldemo"
+   ],
+   "imei": "353750431039931"
+  },
+  {
+   "report_id": "R0135",
+   "number": "+917271124640",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "356592551732904"
+  },
+  {
+   "report_id": "R0136",
+   "number": "+918634786122",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0034",
+   "payment_ids": [
+    "https://invest5-26.example/claim",
+    "invest5.6649@ybldemo"
+   ],
+   "imei": "350207764265651"
+  },
+  {
+   "report_id": "R0137",
+   "number": "+919276112565",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "https://lotter9-96.test/claim",
+    "mule.5573@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0138",
+   "number": "+917889093100",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0139",
+   "number": "+918997987320",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "356592551732904"
+  },
+  {
+   "report_id": "R0140",
+   "number": "+918634786122",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0034",
+   "payment_ids": [
+    "https://invest5-26.example/claim",
+    "invest5.6649@ybldemo"
+   ],
+   "imei": "350207764265651"
+  },
+  {
+   "report_id": "R0141",
+   "number": "+917271124640",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "356592551732904"
+  },
+  {
+   "report_id": "R0142",
+   "number": "+916570893194",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0142",
+   "payment_ids": [],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0143",
+   "number": "+918598773033",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "358176649009235"
+  },
+  {
+   "report_id": "R0144",
+   "number": "+916327423159",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "lotter9.3083@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0145",
+   "number": "+916635458278",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0145",
+   "payment_ids": [
+    "solo.6293@fakepay"
+   ],
+   "imei": "353648917007061"
+  },
+  {
+   "report_id": "R0146",
+   "number": "+919543231948",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0147",
+   "number": "+919020573175",
+   "tier": "NO_ACTION",
+   "decided_by": "fast_lane",
+   "gang": "solo-R0147",
+   "payment_ids": [],
+   "imei": "356449435167656"
+  },
+  {
+   "report_id": "R0148",
+   "number": "+916320846514",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "https://lotter9-96.test/claim",
+    "lotter9.3083@fakepay"
+   ],
+   "imei": "357612504992464"
+  },
+  {
+   "report_id": "R0149",
+   "number": "+917373441979",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0059",
+   "payment_ids": [
+    "part6.5534@demoupi"
+   ],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0150",
+   "number": "+917802565993",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0150",
+   "payment_ids": [
+    "solo.9101@fakepay"
+   ],
+   "imei": "359680420263003"
+  },
+  {
+   "report_id": "R0151",
+   "number": "+917889093100",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0152",
+   "number": "+919543231948",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0153",
+   "number": "+918366306261",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0007",
+   "payment_ids": [
+    "https://loan8-80.example/claim",
+    "loan8.2763@ybldemo"
+   ],
+   "imei": "353750431039931"
+  },
+  {
+   "report_id": "R0154",
+   "number": "+916021581086",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0154",
+   "payment_ids": [],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0155",
+   "number": "+916535493066",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0034",
+   "payment_ids": [
+    "invest5.6649@ybldemo"
+   ],
+   "imei": "355055613044516"
+  },
+  {
+   "report_id": "R0156",
+   "number": "+918977886243",
+   "tier": "NO_ACTION",
+   "decided_by": "fast_lane",
+   "gang": "solo-R0156",
+   "payment_ids": [],
+   "imei": "353595439905271"
+  },
+  {
+   "report_id": "R0157",
+   "number": "+916570893194",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.1511@ybldemo"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0158",
+   "number": "+918440559874",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.1511@ybldemo"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0159",
+   "number": "+919180334018",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0037",
+   "payment_ids": [
+    "https://fake2-98.test/claim"
+   ],
+   "imei": "359729975288200"
+  },
+  {
+   "report_id": "R0160",
+   "number": "+918440559874",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.1511@ybldemo"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0161",
+   "number": "+918440559874",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.1511@ybldemo",
+    "sextor11.6674@okfakebank"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0162",
+   "number": "+918430680538",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "lotter9.3083@fakepay",
+    "mule.5573@fakepay"
+   ],
+   "imei": "357860271322118"
+  },
+  {
+   "report_id": "R0163",
+   "number": "+918507495288",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0034",
+   "payment_ids": [
+    "invest5.6649@ybldemo"
+   ],
+   "imei": "350207764265651"
+  },
+  {
+   "report_id": "R0164",
+   "number": "+919780083740",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0165",
+   "number": "+918911862527",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0166",
+   "number": "+917789588361",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0166",
+   "payment_ids": [],
+   "imei": "352676175115811"
+  },
+  {
+   "report_id": "R0167",
+   "number": "+918911862527",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0168",
+   "number": "+916862572385",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0168",
+   "payment_ids": [
+    "https://solo-39.example/claim"
+   ],
+   "imei": "355014529148889"
+  },
+  {
+   "report_id": "R0169",
+   "number": "+918081153072",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "358725147436962"
+  },
+  {
+   "report_id": "R0170",
+   "number": "+918421979030",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0170",
+   "payment_ids": [],
+   "imei": "353233895123925"
+  },
+  {
+   "report_id": "R0171",
+   "number": "+918911862527",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0172",
+   "number": "+919780083740",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0173",
+   "number": "+918081153072",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "358725147436962"
+  },
+  {
+   "report_id": "R0174",
+   "number": "+919323718530",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0174",
+   "payment_ids": [
+    "https://solo-88.test/kyc"
+   ],
+   "imei": "352989105136365"
+  },
+  {
+   "report_id": "R0175",
+   "number": "+917373441979",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0059",
+   "payment_ids": [
+    "part6.5534@demoupi"
+   ],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0176",
+   "number": "+918755131373",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0177",
+   "number": "+919180334018",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0037",
+   "payment_ids": [
+    "https://fake2-98.test/claim"
+   ],
+   "imei": "359729975288200"
+  },
+  {
+   "report_id": "R0178",
+   "number": "+919511253287",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0059",
+   "payment_ids": [
+    "part6.5534@demoupi"
+   ],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0179",
+   "number": "+919780083740",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0180",
+   "number": "+918911862527",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0181",
+   "number": "+918755131373",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0182",
+   "number": "+919074137484",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0182",
+   "payment_ids": [],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0183",
+   "number": "+918911862527",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0184",
+   "number": "+918834782450",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [],
+   "imei": "356355150587706"
+  },
+  {
+   "report_id": "R0185",
+   "number": "+919074137484",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0186",
+   "number": "+918911862527",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0187",
+   "number": "+919409319254",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0187",
+   "payment_ids": [],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0188",
+   "number": "+918507495288",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0034",
+   "payment_ids": [
+    "https://invest5-65.test/verify",
+    "invest5.6649@ybldemo"
+   ],
+   "imei": "350207764265651"
+  },
+  {
+   "report_id": "R0189",
+   "number": "+918834782450",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "mule.5573@fakepay"
+   ],
+   "imei": "356355150587706"
+  },
+  {
+   "report_id": "R0190",
+   "number": "+919780083740",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0191",
+   "number": "+919409319254",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0192",
+   "number": "+918148525388",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0193",
+   "number": "+916801512817",
+   "tier": "NO_ACTION",
+   "decided_by": "fast_lane",
+   "gang": "solo-R0193",
+   "payment_ids": [],
+   "imei": "358538660554933"
+  },
+  {
+   "report_id": "R0194",
+   "number": "+916926030926",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0059",
+   "payment_ids": [],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0195",
+   "number": "+918834782450",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "mule.5573@fakepay"
+   ],
+   "imei": "356355150587706"
+  },
+  {
+   "report_id": "R0196",
+   "number": "+916926030926",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0059",
+   "payment_ids": [],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0197",
+   "number": "+917341082696",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0197",
+   "payment_ids": [],
+   "imei": "353456904146336"
+  },
+  {
+   "report_id": "R0198",
+   "number": "+918755131373",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0199",
+   "number": "+918755131373",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0200",
+   "number": "+918490311294",
+   "tier": "NO_ACTION",
+   "decided_by": "fast_lane",
+   "gang": "solo-R0200",
+   "payment_ids": [],
+   "imei": "352811586379141"
+  },
+  {
+   "report_id": "R0201",
+   "number": "+916817414333",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0202",
+   "number": "+917326793814",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0014",
+   "payment_ids": [],
+   "imei": "357104319554590"
+  },
+  {
+   "report_id": "R0203",
+   "number": "+919409319254",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0204",
+   "number": "+918148525388",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0205",
+   "number": "+916535493066",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0034",
+   "payment_ids": [
+    "invest5.6649@ybldemo"
+   ],
+   "imei": "355055613044516"
+  },
+  {
+   "report_id": "R0206",
+   "number": "+916817414333",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0207",
+   "number": "+916817414333",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0208",
+   "number": "+916817414333",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0209",
+   "number": "+918743506256",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0209",
+   "payment_ids": [],
+   "imei": "358563150557388"
+  },
+  {
+   "report_id": "R0210",
+   "number": "+919511253287",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0059",
+   "payment_ids": [
+    "part6.5534@demoupi"
+   ],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0211",
+   "number": "+919780083740",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0212",
+   "number": "+917343840901",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
+   "gang": "C-R0014",
+   "payment_ids": [],
+   "imei": "350257236706586"
+  },
+  {
+   "report_id": "R0213",
+   "number": "+917658410973",
+   "tier": "NO_ACTION",
+   "decided_by": "fast_lane",
+   "gang": "solo-R0213",
+   "payment_ids": [],
+   "imei": "358212476066377"
+  },
+  {
+   "report_id": "R0214",
+   "number": "+917363387500",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0215",
+   "number": "+919671483757",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0215",
+   "payment_ids": [
+    "https://solo-78.test/kyc"
+   ],
+   "imei": "353170881244534"
+  },
+  {
+   "report_id": "R0216",
+   "number": "+916375465840",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0216",
+   "payment_ids": [],
+   "imei": "350692881682185"
+  },
+  {
+   "report_id": "R0217",
+   "number": "+917363387500",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0218",
+   "number": "+919837576283",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0034",
+   "payment_ids": [
+    "https://invest5-65.test/verify",
+    "invest5.6649@ybldemo"
+   ],
+   "imei": "350207764265651"
+  },
+  {
+   "report_id": "R0219",
+   "number": "+919074137484",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0220",
+   "number": "+918598773033",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "358176649009235"
+  },
+  {
+   "report_id": "R0221",
+   "number": "+919780083740",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0222",
+   "number": "+917577155721",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "352028114508418"
+  },
+  {
+   "report_id": "R0223",
+   "number": "+919074137484",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0224",
+   "number": "+919409319254",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0225",
+   "number": "+916926030926",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0059",
+   "payment_ids": [
+    "part6.5534@demoupi"
+   ],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0226",
+   "number": "+916154444279",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "electr3.8525@fakepay"
+   ],
+   "imei": "356683698908087"
+  },
+  {
+   "report_id": "R0227",
+   "number": "+917175134511",
+   "tier": "NO_ACTION",
+   "decided_by": "fast_lane",
+   "gang": "solo-R0227",
+   "payment_ids": [],
+   "imei": "352188445339670"
+  },
+  {
+   "report_id": "R0228",
+   "number": "+916926030926",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0059",
+   "payment_ids": [
+    "part6.5534@demoupi"
+   ],
+   "imei": "354861114893643"
+  },
+  {
+   "report_id": "R0229",
+   "number": "+919928414078",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0229",
+   "payment_ids": [],
+   "imei": "356592551732904"
+  },
+  {
+   "report_id": "R0230",
+   "number": "+917377391796",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0230",
+   "payment_ids": [
+    "https://solo-84.example/verify"
+   ],
+   "imei": "359531819140191"
+  },
+  {
+   "report_id": "R0231",
+   "number": "+916817414333",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0232",
+   "number": "+916817414333",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0003",
+   "payment_ids": [
+    "https://courie4-70.example/kyc"
+   ],
+   "imei": "354072247045585"
+  },
+  {
+   "report_id": "R0233",
+   "number": "+918148525388",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0234",
+   "number": "+918148525388",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0235",
+   "number": "+916546999405",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0235",
+   "payment_ids": [
+    "https://solo-90.invalid/verify"
+   ],
+   "imei": "352502405498574"
+  },
+  {
+   "report_id": "R0236",
+   "number": "+918005717279",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0236",
+   "payment_ids": [],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0237",
+   "number": "+918148525388",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0238",
+   "number": "+917363387500",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0239",
+   "number": "+918148525388",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "354026859952890"
+  },
+  {
+   "report_id": "R0240",
+   "number": "+919928414078",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "356592551732904"
+  },
+  {
+   "report_id": "R0241",
+   "number": "+919928414078",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0021",
+   "payment_ids": [],
+   "imei": "356592551732904"
+  },
+  {
+   "report_id": "R0242",
+   "number": "+918005717279",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.1511@ybldemo"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0243",
+   "number": "+918559797114",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0029",
+   "payment_ids": [
+    "digita0.5172@okfakebank"
+   ],
+   "imei": "356018159083016"
+  },
+  {
+   "report_id": "R0244",
+   "number": "+916776033358",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0244",
+   "payment_ids": [
+    "https://solo-14.test/claim"
+   ],
+   "imei": "351837306825511"
+  },
+  {
+   "report_id": "R0245",
+   "number": "+917577155721",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
+   "gang": "C-R0019",
+   "payment_ids": [
+    "https://fake1-94.example/claim"
+   ],
+   "imei": "352028114508418"
+  },
+  {
+   "report_id": "R0246",
+   "number": "+918005717279",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.1511@ybldemo",
+    "sextor11.6674@okfakebank"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0247",
+   "number": "+916154444279",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "electr3.8525@fakepay",
+    "mule.5573@fakepay"
+   ],
+   "imei": "356683698908087"
+  },
+  {
+   "report_id": "R0248",
+   "number": "+919271755306",
+   "tier": "NO_ACTION",
+   "decided_by": "fast_lane",
+   "gang": "solo-R0248",
+   "payment_ids": [],
+   "imei": "354599543013546"
+  },
+  {
+   "report_id": "R0249",
+   "number": "+918956641306",
+   "tier": "HIGH",
+   "decided_by": "rules",
+   "gang": "solo-R0249",
+   "payment_ids": [
+    "https://solo-29.test/kyc",
+    "solo.2908@okfakebank"
+   ],
+   "imei": "355858573623234"
+  },
+  {
+   "report_id": "R0250",
+   "number": "+918199301404",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0250",
+   "payment_ids": [],
+   "imei": "356369371565497"
+  },
+  {
+   "report_id": "R0251",
+   "number": "+918005717279",
+   "tier": "VERY_HIGH",
+   "decided_by": "fast_lane",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.1511@ybldemo",
+    "sextor11.6674@okfakebank"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0252",
+   "number": "+919106803828",
+   "tier": "NO_ACTION",
+   "decided_by": "fast_lane",
+   "gang": "solo-R0252",
+   "payment_ids": [],
+   "imei": "356720550156888"
+  },
+  {
+   "report_id": "R0253",
+   "number": "+917813246033",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0253",
+   "payment_ids": [],
+   "imei": "356529466451918"
+  },
+  {
+   "report_id": "R0254",
+   "number": "+917433721178",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.6674@okfakebank"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0255",
+   "number": "+918724873949",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "mule.5573@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0256",
+   "number": "+917343840901",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
+   "gang": "C-R0014",
+   "payment_ids": [],
+   "imei": "350257236706586"
+  },
+  {
+   "report_id": "R0257",
+   "number": "+917433721178",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.6674@okfakebank"
+   ],
+   "imei": "352433253659368"
+  },
+  {
+   "report_id": "R0258",
+   "number": "+918724873949",
+   "tier": "VERY_HIGH",
+   "decided_by": "rules",
+   "gang": "C-R0015",
+   "payment_ids": [
+    "https://lotter9-96.test/claim",
+    "mule.5573@fakepay"
+   ],
+   "imei": "354207509619239"
+  },
+  {
+   "report_id": "R0259",
+   "number": "+918652702651",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0259",
+   "payment_ids": [],
+   "imei": "351329148205928"
+  },
+  {
+   "report_id": "R0260",
+   "number": "+916894760830",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
+   "gang": "C-R0026",
+   "payment_ids": [
+    "sextor11.6674@okfakebank"
+   ],
+   "imei": "355258026039957"
+  },
+  {
+   "report_id": "R0261",
+   "number": "+919813340461",
+   "tier": "MEDIUM",
+   "decided_by": "rules",
+   "gang": "solo-R0261",
+   "payment_ids": [],
+   "imei": "357380637431187"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+payment_id,type,action,linked_numbers,gangs
+https://courie4-70.example/kyc,link,share with banks / NPCI,+918352056174; +916412690604; +917889093100; +919780083740; +919074137484; +919409319254; +916817414333,C-R0003
+https://fake1-94.example/claim,link,share with banks / NPCI,+919666176031; +916109281590; +917459571177; +916547280385; +918755131373; +918148525388; +917363387500,C-R0019
+invest5.6649@ybldemo,upi_id,share with banks / NPCI,+916564041042; +918356068831; +917470822765; +918634786122; +916535493066; +918507495288; +919837576283,C-R0034
+sextor11.6674@okfakebank,upi_id,share with banks / NPCI,+916063943699; +916011925200; +916101953816; +918440559874; +918005717279; +917433721178,C-R0026
+digita0.5172@okfakebank,upi_id,share with banks / NPCI,+917462819482; +919091390996; +919543231948; +918181909378; +918911862527; +918559797114,C-R0029
+sextor11.1511@ybldemo,upi_id,share with banks / NPCI,+916063943699; +916014712134; +916570893194; +918440559874; +918005717279,C-R0026
+part6.5534@demoupi,upi_id,share with banks / NPCI,+918745378383; +918003761436; +917373441979; +919511253287; +916926030926,C-R0059
+mule.5573@fakepay,upi_id,share with banks / NPCI,+917080516978; +916401419314; +919276112565; +918834782450; +918724873949,C-R0015
+https://loan8-80.example/claim,link,share with banks / NPCI,+917409305652; +919871616828; +918644604956; +918366306261,C-R0007
+https://fake2-98.test/claim,link,share with banks / NPCI,+916826330434; +919205798682; +919290222791; +919180334018,C-R0037
+loan8.2763@ybldemo,upi_id,share with banks / NPCI,+917409305652; +918644604956; +918366306261,C-R0007
+https://lotter9-96.test/claim,link,share with banks / NPCI,+919293068265; +919276112565; +918724873949,C-R0015
+lotter9.3083@fakepay,upi_id,share with banks / NPCI,+919293068265; +917665787200; +916327423159,C-R0015
+https://invest5-65.test/verify,link,share with banks / NPCI,+918356068831; +918507495288; +919837576283,C-R0034
+electr3.8525@fakepay,upi_id,share with banks / NPCI,+918628897514; +919492083124,C-R0015
+https://invest5-26.example/claim,link,share with banks / NPCI,+918356068831; +918634786122,C-R0034
+solo.1300@fakepay,upi_id,share with banks / NPCI,+919747837982,solo-R0001
+solo.525@demoupi,upi_id,share with banks / NPCI,+919577355311,solo-R0076
+https://lotter9-30.invalid/kyc,link,share with banks / NPCI,+917665787200,C-R0015
+part6.2873@ybldemo,upi_id,share with banks / NPCI,+918656304813,C-R0059
+solo.6293@fakepay,upi_id,share with banks / NPCI,+916635458278,solo-R0145
+https://solo-39.example/claim,link,share with banks / NPCI,+916862572385,solo-R0168
+https://solo-88.test/kyc,link,share with banks / NPCI,+919323718530,solo-R0174
+https://solo-78.test/kyc,link,share with banks / NPCI,+919671483757,solo-R0215
+https://solo-84.example/verify,link,share with banks / NPCI,+917377391796,solo-R0230
+https://solo-90.invalid/verify,link,share with banks / NPCI,+916546999405,solo-R0235
+https://solo-29.test/kyc,link,share with banks / NPCI,+918956641306,solo-R0249
+solo.2908@okfakebank,upi_id,share with banks / NPCI,+918956641306,solo-R0249

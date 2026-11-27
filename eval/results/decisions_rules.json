@@ -10,7 +10,7 @@
   "+918440910317": "HIGH",
   "+919293068265": "HIGH",
   "+919354013499": "MEDIUM",
-  "+916154444279": "VERY_HIGH",
+  "+916154444279": "SPOOFED_VICTIM",
   "+919666176031": "VERY_HIGH",
   "+917739000095": "HIGH",
   "+919402707112": "SPOOFED_VICTIM",
@@ -39,7 +39,7 @@
   "+917965724920": "HIGH",
   "+919577355311": "HIGH",
   "+916401419314": "VERY_HIGH",
-  "+916320846514": "VERY_HIGH",
+  "+916320846514": "SPOOFED_VICTIM",
   "+918003761436": "VERY_HIGH",
   "+917665787200": "VERY_HIGH",
   "+919205798682": "VERY_HIGH",
@@ -134,7 +134,13 @@
    "payment_ids": [
     "solo.1300@fakepay"
    ],
-   "imei": "351482259147975"
+   "imei": "351482259147975",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0001"
+   ]
   },
   {
    "report_id": "R0002",
@@ -143,7 +149,13 @@
    "decided_by": "rules",
    "gang": "solo-R0002",
    "payment_ids": [],
-   "imei": "356918250939807"
+   "imei": "356918250939807",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0002"
+   ]
   },
   {
    "report_id": "R0003",
@@ -154,7 +166,13 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)"
+   ],
+   "evidence_reports": [
+    "R0003"
+   ]
   },
   {
    "report_id": "R0004",
@@ -163,7 +181,13 @@
    "decided_by": "fast_lane",
    "gang": "solo-R0004",
    "payment_ids": [],
-   "imei": "355028444482471"
+   "imei": "355028444482471",
+   "reasons": [
+    "no scam indicators"
+   ],
+   "evidence_reports": [
+    "R0004"
+   ]
   },
   {
    "report_id": "R0005",
@@ -172,7 +196,13 @@
    "decided_by": "rules",
    "gang": "solo-R0005",
    "payment_ids": [],
-   "imei": "357999952182011"
+   "imei": "357999952182011",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0005"
+   ]
   },
   {
    "report_id": "R0006",
@@ -181,7 +211,13 @@
    "decided_by": "fast_lane",
    "gang": "solo-R0006",
    "payment_ids": [],
-   "imei": "359502715278579"
+   "imei": "359502715278579",
+   "reasons": [
+    "no scam indicators"
+   ],
+   "evidence_reports": [
+    "R0006"
+   ]
   },
   {
    "report_id": "R0007",
@@ -192,7 +228,13 @@
    "payment_ids": [
     "loan8.2763@ybldemo"
    ],
-   "imei": "355827940199530"
+   "imei": "355827940199530",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0007"
+   ]
   },
   {
    "report_id": "R0008",
@@ -203,7 +245,14 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)"
+   ],
+   "evidence_reports": [
+    "R0003",
+    "R0008"
+   ]
   },
   {
    "report_id": "R0009",
@@ -214,7 +263,16 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)"
+   ],
+   "evidence_reports": [
+    "R0003",
+    "R0008",
+    "R0009"
+   ]
   },
   {
    "report_id": "R0010",
@@ -225,7 +283,17 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)"
+   ],
+   "evidence_reports": [
+    "R0003",
+    "R0008",
+    "R0009",
+    "R0010"
+   ]
   },
   {
    "report_id": "R0011",
@@ -237,7 +305,14 @@
     "https://loan8-80.example/claim",
     "loan8.2763@ybldemo"
    ],
-   "imei": "355827940199530"
+   "imei": "355827940199530",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0007",
+    "R0011"
+   ]
   },
   {
    "report_id": "R0012",
@@ -248,7 +323,18 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "reported by 5 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)"
+   ],
+   "evidence_reports": [
+    "R0003",
+    "R0008",
+    "R0009",
+    "R0010",
+    "R0012"
+   ]
   },
   {
    "report_id": "R0013",
@@ -259,7 +345,19 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "reported by 6 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)"
+   ],
+   "evidence_reports": [
+    "R0003",
+    "R0008",
+    "R0009",
+    "R0010",
+    "R0012",
+    "R0013"
+   ]
   },
   {
    "report_id": "R0014",
@@ -268,7 +366,14 @@
    "decided_by": "rules",
    "gang": "solo-R0014",
    "payment_ids": [],
-   "imei": "357104319554590"
+   "imei": "357104319554590",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0014"
+   ]
   },
   {
    "report_id": "R0015",
@@ -279,7 +384,14 @@
    "payment_ids": [
     "lotter9.3083@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0015"
+   ]
   },
   {
    "report_id": "R0016",
@@ -288,7 +400,13 @@
    "decided_by": "rules",
    "gang": "solo-R0016",
    "payment_ids": [],
-   "imei": "352521505341629"
+   "imei": "352521505341629",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0016"
+   ]
   },
   {
    "report_id": "R0017",
@@ -300,18 +418,32 @@
     "https://lotter9-96.test/claim",
     "lotter9.3083@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0015",
+    "R0017"
+   ]
   },
   {
    "report_id": "R0018",
    "number": "+916154444279",
-   "tier": "MEDIUM",
-   "decided_by": "rules",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
    "gang": "solo-R0018",
    "payment_ids": [
     "electr3.8525@fakepay"
    ],
-   "imei": "356683698908087"
+   "imei": "356683698908087",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim"
+   ],
+   "evidence_reports": [
+    "R0018"
+   ]
   },
   {
    "report_id": "R0019",
@@ -322,7 +454,14 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "356321223307924"
+   "imei": "356321223307924",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0019"
+   ]
   },
   {
    "report_id": "R0020",
@@ -334,7 +473,17 @@
     "https://lotter9-96.test/claim",
     "lotter9.3083@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0015",
+    "R0017",
+    "R0020"
+   ]
   },
   {
    "report_id": "R0021",
@@ -343,7 +492,13 @@
    "decided_by": "rules",
    "gang": "solo-R0021",
    "payment_ids": [],
-   "imei": "358449500324966"
+   "imei": "358449500324966",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0021"
+   ]
   },
   {
    "report_id": "R0022",
@@ -352,7 +507,14 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "358449500324966"
+   "imei": "358449500324966",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0021",
+    "R0022"
+   ]
   },
   {
    "report_id": "R0023",
@@ -363,7 +525,15 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "356321223307924"
+   "imei": "356321223307924",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0019",
+    "R0023"
+   ]
   },
   {
    "report_id": "R0024",
@@ -374,7 +544,17 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "356321223307924"
+   "imei": "356321223307924",
+   "reasons": [
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0019",
+    "R0023",
+    "R0024"
+   ]
   },
   {
    "report_id": "R0025",
@@ -383,7 +563,13 @@
    "decided_by": "fast_lane",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "350615830251919"
+   "imei": "350615830251919",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim"
+   ],
+   "evidence_reports": [
+    "R0025"
+   ]
   },
   {
    "report_id": "R0026",
@@ -394,7 +580,14 @@
    "payment_ids": [
     "sextor11.6674@okfakebank"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0026"
+   ]
   },
   {
    "report_id": "R0027",
@@ -405,7 +598,17 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0027"
+   ]
   },
   {
    "report_id": "R0028",
@@ -417,7 +620,18 @@
     "https://lotter9-96.test/claim",
     "lotter9.3083@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0015",
+    "R0017",
+    "R0020",
+    "R0028"
+   ]
   },
   {
    "report_id": "R0029",
@@ -428,7 +642,14 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0029"
+   ]
   },
   {
    "report_id": "R0030",
@@ -439,7 +660,18 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "356321223307924"
+   "imei": "356321223307924",
+   "reasons": [
+    "reported by 4 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0019",
+    "R0023",
+    "R0024",
+    "R0030"
+   ]
   },
   {
    "report_id": "R0031",
@@ -448,7 +680,13 @@
    "decided_by": "rules",
    "gang": "C-R0014",
    "payment_ids": [],
-   "imei": "358735570636060"
+   "imei": "358735570636060",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0031"
+   ]
   },
   {
    "report_id": "R0032",
@@ -459,7 +697,17 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "356321223307924"
+   "imei": "356321223307924",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0032"
+   ]
   },
   {
    "report_id": "R0033",
@@ -470,7 +718,16 @@
    "payment_ids": [
     "sextor11.6674@okfakebank"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0033"
+   ]
   },
   {
    "report_id": "R0034",
@@ -481,7 +738,14 @@
    "payment_ids": [
     "invest5.6649@ybldemo"
    ],
-   "imei": "350207764265651"
+   "imei": "350207764265651",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0034"
+   ]
   },
   {
    "report_id": "R0035",
@@ -492,7 +756,21 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "356321223307924"
+   "imei": "356321223307924",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 5 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0019",
+    "R0023",
+    "R0024",
+    "R0030",
+    "R0035"
+   ]
   },
   {
    "report_id": "R0036",
@@ -504,7 +782,17 @@
     "sextor11.1511@ybldemo",
     "sextor11.6674@okfakebank"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0026",
+    "R0036"
+   ]
   },
   {
    "report_id": "R0037",
@@ -515,7 +803,14 @@
    "payment_ids": [
     "https://fake2-98.test/claim"
    ],
-   "imei": "359729975288200"
+   "imei": "359729975288200",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0037"
+   ]
   },
   {
    "report_id": "R0038",
@@ -524,7 +819,14 @@
    "decided_by": "rules",
    "gang": "solo-R0038",
    "payment_ids": [],
-   "imei": "352731672326865"
+   "imei": "352731672326865",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0038"
+   ]
   },
   {
    "report_id": "R0039",
@@ -536,7 +838,19 @@
     "sextor11.1511@ybldemo",
     "sextor11.6674@okfakebank"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0026",
+    "R0036",
+    "R0039"
+   ]
   },
   {
    "report_id": "R0040",
@@ -547,7 +861,22 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "356321223307924"
+   "imei": "356321223307924",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 6 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0019",
+    "R0023",
+    "R0024",
+    "R0030",
+    "R0035",
+    "R0040"
+   ]
   },
   {
    "report_id": "R0041",
@@ -556,7 +885,14 @@
    "decided_by": "rules",
    "gang": "C-R0014",
    "payment_ids": [],
-   "imei": "358735570636060"
+   "imei": "358735570636060",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0031",
+    "R0041"
+   ]
   },
   {
    "report_id": "R0042",
@@ -567,7 +903,18 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0027",
+    "R0042"
+   ]
   },
   {
    "report_id": "R0043",
@@ -578,7 +925,15 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "352028114508418"
+   "imei": "352028114508418",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0043"
+   ]
   },
   {
    "report_id": "R0044",
@@ -589,7 +944,15 @@
    "payment_ids": [
     "https://fake2-98.test/claim"
    ],
-   "imei": "359729975288200"
+   "imei": "359729975288200",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0037",
+    "R0044"
+   ]
   },
   {
    "report_id": "R0045",
@@ -601,7 +964,20 @@
     "sextor11.1511@ybldemo",
     "sextor11.6674@okfakebank"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0026",
+    "R0036",
+    "R0039",
+    "R0045"
+   ]
   },
   {
    "report_id": "R0046",
@@ -612,7 +988,20 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0027",
+    "R0042",
+    "R0046"
+   ]
   },
   {
    "report_id": "R0047",
@@ -621,7 +1010,15 @@
    "decided_by": "rules",
    "gang": "solo-R0047",
    "payment_ids": [],
-   "imei": "352731672326865"
+   "imei": "352731672326865",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0047"
+   ]
   },
   {
    "report_id": "R0048",
@@ -630,7 +1027,16 @@
    "decided_by": "rules",
    "gang": "C-R0047",
    "payment_ids": [],
-   "imei": "352731672326865"
+   "imei": "352731672326865",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0047",
+    "R0048"
+   ]
   },
   {
    "report_id": "R0049",
@@ -639,7 +1045,16 @@
    "decided_by": "rules",
    "gang": "C-R0014",
    "payment_ids": [],
-   "imei": "358735570636060"
+   "imei": "358735570636060",
+   "reasons": [
+    "reported by 3 different citizens",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0031",
+    "R0041",
+    "R0049"
+   ]
   },
   {
    "report_id": "R0050",
@@ -650,7 +1065,18 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "356321223307924"
+   "imei": "356321223307924",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0032",
+    "R0050"
+   ]
   },
   {
    "report_id": "R0051",
@@ -659,7 +1085,13 @@
    "decided_by": "fast_lane",
    "gang": "solo-R0051",
    "payment_ids": [],
-   "imei": "356561491163450"
+   "imei": "356561491163450",
+   "reasons": [
+    "no scam indicators"
+   ],
+   "evidence_reports": [
+    "R0051"
+   ]
   },
   {
    "report_id": "R0052",
@@ -670,7 +1102,14 @@
    "payment_ids": [
     "mule.5573@fakepay"
    ],
-   "imei": "357860271322118"
+   "imei": "357860271322118",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang"
+   ],
+   "evidence_reports": [
+    "R0052"
+   ]
   },
   {
    "report_id": "R0053",
@@ -679,7 +1118,17 @@
    "decided_by": "rules",
    "gang": "C-R0014",
    "payment_ids": [],
-   "imei": "358735570636060"
+   "imei": "358735570636060",
+   "reasons": [
+    "reported by 4 different citizens",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0031",
+    "R0041",
+    "R0049",
+    "R0053"
+   ]
   },
   {
    "report_id": "R0054",
@@ -690,7 +1139,15 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0029",
+    "R0054"
+   ]
   },
   {
    "report_id": "R0055",
@@ -701,7 +1158,17 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0055"
+   ]
   },
   {
    "report_id": "R0056",
@@ -710,7 +1177,13 @@
    "decided_by": "rules",
    "gang": "solo-R0056",
    "payment_ids": [],
-   "imei": "353750431039931"
+   "imei": "353750431039931",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0056"
+   ]
   },
   {
    "report_id": "R0057",
@@ -721,7 +1194,18 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0055",
+    "R0057"
+   ]
   },
   {
    "report_id": "R0058",
@@ -732,7 +1216,17 @@
    "payment_ids": [
     "sextor11.6674@okfakebank"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0033",
+    "R0058"
+   ]
   },
   {
    "report_id": "R0059",
@@ -743,7 +1237,14 @@
    "payment_ids": [
     "part6.5534@demoupi"
    ],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0059"
+   ]
   },
   {
    "report_id": "R0060",
@@ -754,7 +1255,19 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0029",
+    "R0054",
+    "R0060"
+   ]
   },
   {
    "report_id": "R0061",
@@ -765,7 +1278,16 @@
    "payment_ids": [
     "https://loan8-80.example/claim"
    ],
-   "imei": "353750431039931"
+   "imei": "353750431039931",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "new SIM with a burst of outgoing calls",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0056",
+    "R0061"
+   ]
   },
   {
    "report_id": "R0062",
@@ -774,7 +1296,13 @@
    "decided_by": "rules",
    "gang": "solo-R0062",
    "payment_ids": [],
-   "imei": "355522250332375"
+   "imei": "355522250332375",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0062"
+   ]
   },
   {
    "report_id": "R0063",
@@ -786,7 +1314,17 @@
     "https://invest5-26.example/claim",
     "invest5.6649@ybldemo"
    ],
-   "imei": "350207764265651"
+   "imei": "350207764265651",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0063"
+   ]
   },
   {
    "report_id": "R0064",
@@ -798,7 +1336,18 @@
     "https://invest5-26.example/claim",
     "invest5.6649@ybldemo"
    ],
-   "imei": "350207764265651"
+   "imei": "350207764265651",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0063",
+    "R0064"
+   ]
   },
   {
    "report_id": "R0065",
@@ -809,7 +1358,20 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0029",
+    "R0054",
+    "R0060",
+    "R0065"
+   ]
   },
   {
    "report_id": "R0066",
@@ -818,7 +1380,14 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "356592551732904"
+   "imei": "356592551732904",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0066"
+   ]
   },
   {
    "report_id": "R0067",
@@ -827,7 +1396,15 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "356592551732904"
+   "imei": "356592551732904",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0066",
+    "R0067"
+   ]
   },
   {
    "report_id": "R0068",
@@ -838,7 +1415,16 @@
    "payment_ids": [
     "mule.5573@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0068"
+   ]
   },
   {
    "report_id": "R0069",
@@ -849,7 +1435,19 @@
    "payment_ids": [
     "electr3.8525@fakepay"
    ],
-   "imei": "352731672326865"
+   "imei": "352731672326865",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0047",
+    "R0048",
+    "R0069"
+   ]
   },
   {
    "report_id": "R0070",
@@ -860,7 +1458,16 @@
    "payment_ids": [
     "https://loan8-80.example/claim"
    ],
-   "imei": "355827940199530"
+   "imei": "355827940199530",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0070"
+   ]
   },
   {
    "report_id": "R0071",
@@ -869,7 +1476,17 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "356592551732904"
+   "imei": "356592551732904",
+   "reasons": [
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0066",
+    "R0067",
+    "R0071"
+   ]
   },
   {
    "report_id": "R0072",
@@ -881,7 +1498,17 @@
     "https://loan8-80.example/claim",
     "loan8.2763@ybldemo"
    ],
-   "imei": "355827940199530"
+   "imei": "355827940199530",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0070",
+    "R0072"
+   ]
   },
   {
    "report_id": "R0073",
@@ -893,7 +1520,20 @@
     "https://invest5-26.example/claim",
     "invest5.6649@ybldemo"
    ],
-   "imei": "350207764265651"
+   "imei": "350207764265651",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0063",
+    "R0064",
+    "R0073"
+   ]
   },
   {
    "report_id": "R0074",
@@ -902,7 +1542,14 @@
    "decided_by": "rules",
    "gang": "C-R0014",
    "payment_ids": [],
-   "imei": "358735570636060"
+   "imei": "358735570636060",
+   "reasons": [
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0074"
+   ]
   },
   {
    "report_id": "R0075",
@@ -911,7 +1558,14 @@
    "decided_by": "rules",
    "gang": "solo-R0075",
    "payment_ids": [],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0075"
+   ]
   },
   {
    "report_id": "R0076",
@@ -922,7 +1576,13 @@
    "payment_ids": [
     "solo.525@demoupi"
    ],
-   "imei": "359498949024314"
+   "imei": "359498949024314",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0076"
+   ]
   },
   {
    "report_id": "R0077",
@@ -931,18 +1591,33 @@
    "decided_by": "rules",
    "gang": "solo-R0077",
    "payment_ids": [],
-   "imei": "352731672326865"
+   "imei": "352731672326865",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0077"
+   ]
   },
   {
    "report_id": "R0078",
    "number": "+916320846514",
-   "tier": "HIGH",
-   "decided_by": "rules",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
    "gang": "C-R0015",
    "payment_ids": [
     "https://lotter9-96.test/claim"
    ],
-   "imei": "357612504992464"
+   "imei": "357612504992464",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0078"
+   ]
   },
   {
    "report_id": "R0079",
@@ -954,7 +1629,19 @@
     "https://loan8-80.example/claim",
     "loan8.2763@ybldemo"
    ],
-   "imei": "355827940199530"
+   "imei": "355827940199530",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0070",
+    "R0072",
+    "R0079"
+   ]
   },
   {
    "report_id": "R0080",
@@ -965,7 +1652,17 @@
    "payment_ids": [
     "mule.5573@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0068",
+    "R0080"
+   ]
   },
   {
    "report_id": "R0081",
@@ -976,7 +1673,16 @@
    "payment_ids": [
     "part6.5534@demoupi"
    ],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0081"
+   ]
   },
   {
    "report_id": "R0082",
@@ -987,7 +1693,17 @@
    "payment_ids": [
     "lotter9.3083@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0082"
+   ]
   },
   {
    "report_id": "R0083",
@@ -1000,7 +1716,21 @@
     "https://invest5-65.test/verify",
     "invest5.6649@ybldemo"
    ],
-   "imei": "350207764265651"
+   "imei": "350207764265651",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0063",
+    "R0064",
+    "R0073",
+    "R0083"
+   ]
   },
   {
    "report_id": "R0084",
@@ -1011,7 +1741,17 @@
    "payment_ids": [
     "https://fake2-98.test/claim"
    ],
-   "imei": "359729975288200"
+   "imei": "359729975288200",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0084"
+   ]
   },
   {
    "report_id": "R0085",
@@ -1020,7 +1760,14 @@
    "decided_by": "rules",
    "gang": "solo-R0085",
    "payment_ids": [],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0085"
+   ]
   },
   {
    "report_id": "R0086",
@@ -1031,7 +1778,17 @@
    "payment_ids": [
     "mule.5573@fakepay"
    ],
-   "imei": "352731672326865"
+   "imei": "352731672326865",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0077",
+    "R0086"
+   ]
   },
   {
    "report_id": "R0087",
@@ -1043,7 +1800,20 @@
     "https://loan8-80.example/claim",
     "loan8.2763@ybldemo"
    ],
-   "imei": "355827940199530"
+   "imei": "355827940199530",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0070",
+    "R0072",
+    "R0079",
+    "R0087"
+   ]
   },
   {
    "report_id": "R0088",
@@ -1054,7 +1824,17 @@
    "payment_ids": [
     "part6.5534@demoupi"
    ],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0059",
+    "R0088"
+   ]
   },
   {
    "report_id": "R0089",
@@ -1065,7 +1845,19 @@
    "payment_ids": [
     "mule.5573@fakepay"
    ],
-   "imei": "352731672326865"
+   "imei": "352731672326865",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0077",
+    "R0086",
+    "R0089"
+   ]
   },
   {
    "report_id": "R0090",
@@ -1077,7 +1869,18 @@
     "https://lotter9-30.invalid/kyc",
     "lotter9.3083@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0082",
+    "R0090"
+   ]
   },
   {
    "report_id": "R0091",
@@ -1086,7 +1889,15 @@
    "decided_by": "rules",
    "gang": "C-R0014",
    "payment_ids": [],
-   "imei": "358735570636060"
+   "imei": "358735570636060",
+   "reasons": [
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0074",
+    "R0091"
+   ]
   },
   {
    "report_id": "R0092",
@@ -1095,19 +1906,36 @@
    "decided_by": "rules",
    "gang": "solo-R0092",
    "payment_ids": [],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0092"
+   ]
   },
   {
    "report_id": "R0093",
    "number": "+916320846514",
-   "tier": "HIGH",
-   "decided_by": "rules",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
    "gang": "C-R0015",
    "payment_ids": [
     "https://lotter9-96.test/claim",
     "lotter9.3083@fakepay"
    ],
-   "imei": "357612504992464"
+   "imei": "357612504992464",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0078",
+    "R0093"
+   ]
   },
   {
    "report_id": "R0094",
@@ -1116,7 +1944,13 @@
    "decided_by": "fast_lane",
    "gang": "solo-R0094",
    "payment_ids": [],
-   "imei": "353052569867997"
+   "imei": "353052569867997",
+   "reasons": [
+    "no scam indicators"
+   ],
+   "evidence_reports": [
+    "R0094"
+   ]
   },
   {
    "report_id": "R0095",
@@ -1127,7 +1961,15 @@
    "payment_ids": [
     "invest5.6649@ybldemo"
    ],
-   "imei": "355055613044516"
+   "imei": "355055613044516",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "new SIM with a burst of outgoing calls",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0095"
+   ]
   },
   {
    "report_id": "R0096",
@@ -1138,7 +1980,16 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "356321223307924"
+   "imei": "356321223307924",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0096"
+   ]
   },
   {
    "report_id": "R0097",
@@ -1147,7 +1998,15 @@
    "decided_by": "rules",
    "gang": "C-R0085",
    "payment_ids": [],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0085",
+    "R0097"
+   ]
   },
   {
    "report_id": "R0098",
@@ -1158,7 +2017,17 @@
    "payment_ids": [
     "https://fake2-98.test/claim"
    ],
-   "imei": "359729975288200"
+   "imei": "359729975288200",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0098"
+   ]
   },
   {
    "report_id": "R0099",
@@ -1169,7 +2038,17 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "356321223307924"
+   "imei": "356321223307924",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0096",
+    "R0099"
+   ]
   },
   {
    "report_id": "R0100",
@@ -1181,7 +2060,20 @@
     "https://lotter9-30.invalid/kyc",
     "lotter9.3083@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0082",
+    "R0090",
+    "R0100"
+   ]
   },
   {
    "report_id": "R0101",
@@ -1190,7 +2082,13 @@
    "decided_by": "rules",
    "gang": "solo-R0101",
    "payment_ids": [],
-   "imei": "358291828944065"
+   "imei": "358291828944065",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0101"
+   ]
   },
   {
    "report_id": "R0102",
@@ -1199,7 +2097,13 @@
    "decided_by": "fast_lane",
    "gang": "solo-R0102",
    "payment_ids": [],
-   "imei": "352982699160321"
+   "imei": "352982699160321",
+   "reasons": [
+    "no scam indicators"
+   ],
+   "evidence_reports": [
+    "R0102"
+   ]
   },
   {
    "report_id": "R0103",
@@ -1210,7 +2114,17 @@
    "payment_ids": [
     "electr3.8525@fakepay"
    ],
-   "imei": "352731672326865"
+   "imei": "352731672326865",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0103"
+   ]
   },
   {
    "report_id": "R0104",
@@ -1221,7 +2135,17 @@
    "payment_ids": [
     "sextor11.1511@ybldemo"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0104"
+   ]
   },
   {
    "report_id": "R0105",
@@ -1232,7 +2156,17 @@
    "payment_ids": [
     "part6.5534@demoupi"
    ],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0081",
+    "R0105"
+   ]
   },
   {
    "report_id": "R0106",
@@ -1243,7 +2177,18 @@
    "payment_ids": [
     "sextor11.6674@okfakebank"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0092",
+    "R0106"
+   ]
   },
   {
    "report_id": "R0107",
@@ -1254,7 +2199,18 @@
    "payment_ids": [
     "electr3.8525@fakepay"
    ],
-   "imei": "352731672326865"
+   "imei": "352731672326865",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0103",
+    "R0107"
+   ]
   },
   {
    "report_id": "R0108",
@@ -1265,7 +2221,16 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0108"
+   ]
   },
   {
    "report_id": "R0109",
@@ -1276,7 +2241,19 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0085",
+    "R0097",
+    "R0109"
+   ]
   },
   {
    "report_id": "R0110",
@@ -1285,7 +2262,15 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "356592551732904"
+   "imei": "356592551732904",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0110"
+   ]
   },
   {
    "report_id": "R0111",
@@ -1294,7 +2279,16 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "356592551732904"
+   "imei": "356592551732904",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0110",
+    "R0111"
+   ]
   },
   {
    "report_id": "R0112",
@@ -1305,7 +2299,15 @@
    "payment_ids": [
     "part6.2873@ybldemo"
    ],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0112"
+   ]
   },
   {
    "report_id": "R0113",
@@ -1314,7 +2316,18 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "356592551732904"
+   "imei": "356592551732904",
+   "reasons": [
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0110",
+    "R0111",
+    "R0113"
+   ]
   },
   {
    "report_id": "R0114",
@@ -1325,7 +2338,19 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "356321223307924"
+   "imei": "356321223307924",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0096",
+    "R0099",
+    "R0114"
+   ]
   },
   {
    "report_id": "R0115",
@@ -1336,7 +2361,18 @@
    "payment_ids": [
     "https://fake2-98.test/claim"
    ],
-   "imei": "359729975288200"
+   "imei": "359729975288200",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0098",
+    "R0115"
+   ]
   },
   {
    "report_id": "R0116",
@@ -1347,7 +2383,17 @@
    "payment_ids": [
     "part6.2873@ybldemo"
    ],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0112",
+    "R0116"
+   ]
   },
   {
    "report_id": "R0117",
@@ -1358,7 +2404,17 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0117"
+   ]
   },
   {
    "report_id": "R0118",
@@ -1369,7 +2425,20 @@
    "payment_ids": [
     "electr3.8525@fakepay"
    ],
-   "imei": "352731672326865"
+   "imei": "352731672326865",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0103",
+    "R0107",
+    "R0118"
+   ]
   },
   {
    "report_id": "R0119",
@@ -1380,7 +2449,21 @@
    "payment_ids": [
     "electr3.8525@fakepay"
    ],
-   "imei": "352731672326865"
+   "imei": "352731672326865",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0103",
+    "R0107",
+    "R0118",
+    "R0119"
+   ]
   },
   {
    "report_id": "R0120",
@@ -1389,7 +2472,13 @@
    "decided_by": "fast_lane",
    "gang": "solo-R0120",
    "payment_ids": [],
-   "imei": "357480664134816"
+   "imei": "357480664134816",
+   "reasons": [
+    "no scam indicators"
+   ],
+   "evidence_reports": [
+    "R0120"
+   ]
   },
   {
    "report_id": "R0121",
@@ -1400,7 +2489,19 @@
    "payment_ids": [
     "part6.2873@ybldemo"
    ],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0112",
+    "R0116",
+    "R0121"
+   ]
   },
   {
    "report_id": "R0122",
@@ -1411,7 +2512,20 @@
    "payment_ids": [
     "part6.2873@ybldemo"
    ],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0112",
+    "R0116",
+    "R0121",
+    "R0122"
+   ]
   },
   {
    "report_id": "R0123",
@@ -1420,7 +2534,13 @@
    "decided_by": "rules",
    "gang": "solo-R0123",
    "payment_ids": [],
-   "imei": "350176389375286"
+   "imei": "350176389375286",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0123"
+   ]
   },
   {
    "report_id": "R0124",
@@ -1431,7 +2551,18 @@
    "payment_ids": [
     "sextor11.1511@ybldemo"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0104",
+    "R0124"
+   ]
   },
   {
    "report_id": "R0125",
@@ -1442,7 +2573,20 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "356321223307924"
+   "imei": "356321223307924",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0096",
+    "R0099",
+    "R0114",
+    "R0125"
+   ]
   },
   {
    "report_id": "R0126",
@@ -1453,7 +2597,17 @@
    "payment_ids": [
     "mule.5573@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0126"
+   ]
   },
   {
    "report_id": "R0127",
@@ -1465,7 +2619,18 @@
     "https://lotter9-96.test/claim",
     "mule.5573@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0126",
+    "R0127"
+   ]
   },
   {
    "report_id": "R0128",
@@ -1474,7 +2639,14 @@
    "decided_by": "rules",
    "gang": "C-R0014",
    "payment_ids": [],
-   "imei": "357104319554590"
+   "imei": "357104319554590",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0128"
+   ]
   },
   {
    "report_id": "R0129",
@@ -1483,7 +2655,14 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "358449500324966"
+   "imei": "358449500324966",
+   "reasons": [
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0129"
+   ]
   },
   {
    "report_id": "R0130",
@@ -1492,7 +2671,19 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "356592551732904"
+   "imei": "356592551732904",
+   "reasons": [
+    "reported by 4 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0110",
+    "R0111",
+    "R0113",
+    "R0130"
+   ]
   },
   {
    "report_id": "R0131",
@@ -1501,7 +2692,15 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "358449500324966"
+   "imei": "358449500324966",
+   "reasons": [
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0129",
+    "R0131"
+   ]
   },
   {
    "report_id": "R0132",
@@ -1510,7 +2709,13 @@
    "decided_by": "rules",
    "gang": "C-R0014",
    "payment_ids": [],
-   "imei": "351591453230284"
+   "imei": "351591453230284",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0132"
+   ]
   },
   {
    "report_id": "R0133",
@@ -1522,7 +2727,20 @@
     "https://lotter9-96.test/claim",
     "mule.5573@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0126",
+    "R0127",
+    "R0133"
+   ]
   },
   {
    "report_id": "R0134",
@@ -1533,7 +2751,16 @@
    "payment_ids": [
     "loan8.2763@ybldemo"
    ],
-   "imei": "353750431039931"
+   "imei": "353750431039931",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0134"
+   ]
   },
   {
    "report_id": "R0135",
@@ -1542,7 +2769,20 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "356592551732904"
+   "imei": "356592551732904",
+   "reasons": [
+    "reported by 5 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0110",
+    "R0111",
+    "R0113",
+    "R0130",
+    "R0135"
+   ]
   },
   {
    "report_id": "R0136",
@@ -1554,7 +2794,16 @@
     "https://invest5-26.example/claim",
     "invest5.6649@ybldemo"
    ],
-   "imei": "350207764265651"
+   "imei": "350207764265651",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0136"
+   ]
   },
   {
    "report_id": "R0137",
@@ -1566,7 +2815,21 @@
     "https://lotter9-96.test/claim",
     "mule.5573@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0126",
+    "R0127",
+    "R0133",
+    "R0137"
+   ]
   },
   {
    "report_id": "R0138",
@@ -1577,7 +2840,17 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0138"
+   ]
   },
   {
    "report_id": "R0139",
@@ -1586,7 +2859,15 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "356592551732904"
+   "imei": "356592551732904",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0139"
+   ]
   },
   {
    "report_id": "R0140",
@@ -1598,7 +2879,17 @@
     "https://invest5-26.example/claim",
     "invest5.6649@ybldemo"
    ],
-   "imei": "350207764265651"
+   "imei": "350207764265651",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0136",
+    "R0140"
+   ]
   },
   {
    "report_id": "R0141",
@@ -1607,7 +2898,21 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "356592551732904"
+   "imei": "356592551732904",
+   "reasons": [
+    "reported by 6 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0110",
+    "R0111",
+    "R0113",
+    "R0130",
+    "R0135",
+    "R0141"
+   ]
   },
   {
    "report_id": "R0142",
@@ -1616,7 +2921,15 @@
    "decided_by": "rules",
    "gang": "solo-R0142",
    "payment_ids": [],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0142"
+   ]
   },
   {
    "report_id": "R0143",
@@ -1627,7 +2940,15 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "358176649009235"
+   "imei": "358176649009235",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0143"
+   ]
   },
   {
    "report_id": "R0144",
@@ -1638,7 +2959,17 @@
    "payment_ids": [
     "lotter9.3083@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0144"
+   ]
   },
   {
    "report_id": "R0145",
@@ -1649,7 +2980,13 @@
    "payment_ids": [
     "solo.6293@fakepay"
    ],
-   "imei": "353648917007061"
+   "imei": "353648917007061",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0145"
+   ]
   },
   {
    "report_id": "R0146",
@@ -1660,7 +2997,17 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0108",
+    "R0146"
+   ]
   },
   {
    "report_id": "R0147",
@@ -1669,19 +3016,36 @@
    "decided_by": "fast_lane",
    "gang": "solo-R0147",
    "payment_ids": [],
-   "imei": "356449435167656"
+   "imei": "356449435167656",
+   "reasons": [
+    "no scam indicators"
+   ],
+   "evidence_reports": [
+    "R0147"
+   ]
   },
   {
    "report_id": "R0148",
    "number": "+916320846514",
-   "tier": "VERY_HIGH",
-   "decided_by": "rules",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
    "gang": "C-R0015",
    "payment_ids": [
     "https://lotter9-96.test/claim",
     "lotter9.3083@fakepay"
    ],
-   "imei": "357612504992464"
+   "imei": "357612504992464",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0078",
+    "R0093",
+    "R0148"
+   ]
   },
   {
    "report_id": "R0149",
@@ -1692,7 +3056,17 @@
    "payment_ids": [
     "part6.5534@demoupi"
    ],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0149"
+   ]
   },
   {
    "report_id": "R0150",
@@ -1703,7 +3077,13 @@
    "payment_ids": [
     "solo.9101@fakepay"
    ],
-   "imei": "359680420263003"
+   "imei": "359680420263003",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0150"
+   ]
   },
   {
    "report_id": "R0151",
@@ -1714,7 +3094,18 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0138",
+    "R0151"
+   ]
   },
   {
    "report_id": "R0152",
@@ -1725,7 +3116,19 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0108",
+    "R0146",
+    "R0152"
+   ]
   },
   {
    "report_id": "R0153",
@@ -1737,7 +3140,17 @@
     "https://loan8-80.example/claim",
     "loan8.2763@ybldemo"
    ],
-   "imei": "353750431039931"
+   "imei": "353750431039931",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0134",
+    "R0153"
+   ]
   },
   {
    "report_id": "R0154",
@@ -1746,7 +3159,15 @@
    "decided_by": "rules",
    "gang": "solo-R0154",
    "payment_ids": [],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0154"
+   ]
   },
   {
    "report_id": "R0155",
@@ -1757,7 +3178,16 @@
    "payment_ids": [
     "invest5.6649@ybldemo"
    ],
-   "imei": "355055613044516"
+   "imei": "355055613044516",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0155"
+   ]
   },
   {
    "report_id": "R0156",
@@ -1766,7 +3196,13 @@
    "decided_by": "fast_lane",
    "gang": "solo-R0156",
    "payment_ids": [],
-   "imei": "353595439905271"
+   "imei": "353595439905271",
+   "reasons": [
+    "no scam indicators"
+   ],
+   "evidence_reports": [
+    "R0156"
+   ]
   },
   {
    "report_id": "R0157",
@@ -1777,7 +3213,18 @@
    "payment_ids": [
     "sextor11.1511@ybldemo"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0142",
+    "R0157"
+   ]
   },
   {
    "report_id": "R0158",
@@ -1788,7 +3235,17 @@
    "payment_ids": [
     "sextor11.1511@ybldemo"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0158"
+   ]
   },
   {
    "report_id": "R0159",
@@ -1799,7 +3256,17 @@
    "payment_ids": [
     "https://fake2-98.test/claim"
    ],
-   "imei": "359729975288200"
+   "imei": "359729975288200",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0159"
+   ]
   },
   {
    "report_id": "R0160",
@@ -1810,7 +3277,18 @@
    "payment_ids": [
     "sextor11.1511@ybldemo"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0158",
+    "R0160"
+   ]
   },
   {
    "report_id": "R0161",
@@ -1822,7 +3300,20 @@
     "sextor11.1511@ybldemo",
     "sextor11.6674@okfakebank"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0158",
+    "R0160",
+    "R0161"
+   ]
   },
   {
    "report_id": "R0162",
@@ -1834,7 +3325,16 @@
     "lotter9.3083@fakepay",
     "mule.5573@fakepay"
    ],
-   "imei": "357860271322118"
+   "imei": "357860271322118",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0052",
+    "R0162"
+   ]
   },
   {
    "report_id": "R0163",
@@ -1845,7 +3345,16 @@
    "payment_ids": [
     "invest5.6649@ybldemo"
    ],
-   "imei": "350207764265651"
+   "imei": "350207764265651",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0163"
+   ]
   },
   {
    "report_id": "R0164",
@@ -1856,7 +3365,17 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0164"
+   ]
   },
   {
    "report_id": "R0165",
@@ -1867,7 +3386,17 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0165"
+   ]
   },
   {
    "report_id": "R0166",
@@ -1876,7 +3405,13 @@
    "decided_by": "rules",
    "gang": "solo-R0166",
    "payment_ids": [],
-   "imei": "352676175115811"
+   "imei": "352676175115811",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0166"
+   ]
   },
   {
    "report_id": "R0167",
@@ -1887,7 +3422,18 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0165",
+    "R0167"
+   ]
   },
   {
    "report_id": "R0168",
@@ -1898,7 +3444,13 @@
    "payment_ids": [
     "https://solo-39.example/claim"
    ],
-   "imei": "355014529148889"
+   "imei": "355014529148889",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0168"
+   ]
   },
   {
    "report_id": "R0169",
@@ -1909,7 +3461,15 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "358725147436962"
+   "imei": "358725147436962",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0169"
+   ]
   },
   {
    "report_id": "R0170",
@@ -1918,7 +3478,13 @@
    "decided_by": "rules",
    "gang": "solo-R0170",
    "payment_ids": [],
-   "imei": "353233895123925"
+   "imei": "353233895123925",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0170"
+   ]
   },
   {
    "report_id": "R0171",
@@ -1929,7 +3495,20 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0165",
+    "R0167",
+    "R0171"
+   ]
   },
   {
    "report_id": "R0172",
@@ -1940,7 +3519,18 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0164",
+    "R0172"
+   ]
   },
   {
    "report_id": "R0173",
@@ -1951,7 +3541,16 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "358725147436962"
+   "imei": "358725147436962",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0169",
+    "R0173"
+   ]
   },
   {
    "report_id": "R0174",
@@ -1962,7 +3561,13 @@
    "payment_ids": [
     "https://solo-88.test/kyc"
    ],
-   "imei": "352989105136365"
+   "imei": "352989105136365",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0174"
+   ]
   },
   {
    "report_id": "R0175",
@@ -1973,7 +3578,18 @@
    "payment_ids": [
     "part6.5534@demoupi"
    ],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0149",
+    "R0175"
+   ]
   },
   {
    "report_id": "R0176",
@@ -1984,7 +3600,16 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0176"
+   ]
   },
   {
    "report_id": "R0177",
@@ -1995,7 +3620,18 @@
    "payment_ids": [
     "https://fake2-98.test/claim"
    ],
-   "imei": "359729975288200"
+   "imei": "359729975288200",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0159",
+    "R0177"
+   ]
   },
   {
    "report_id": "R0178",
@@ -2006,7 +3642,17 @@
    "payment_ids": [
     "part6.5534@demoupi"
    ],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0178"
+   ]
   },
   {
    "report_id": "R0179",
@@ -2017,7 +3663,20 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0164",
+    "R0172",
+    "R0179"
+   ]
   },
   {
    "report_id": "R0180",
@@ -2028,7 +3687,21 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0165",
+    "R0167",
+    "R0171",
+    "R0180"
+   ]
   },
   {
    "report_id": "R0181",
@@ -2039,7 +3712,17 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0176",
+    "R0181"
+   ]
   },
   {
    "report_id": "R0182",
@@ -2048,7 +3731,15 @@
    "decided_by": "rules",
    "gang": "solo-R0182",
    "payment_ids": [],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0182"
+   ]
   },
   {
    "report_id": "R0183",
@@ -2059,7 +3750,22 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 5 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0165",
+    "R0167",
+    "R0171",
+    "R0180",
+    "R0183"
+   ]
   },
   {
    "report_id": "R0184",
@@ -2068,7 +3774,13 @@
    "decided_by": "rules",
    "gang": "C-R0015",
    "payment_ids": [],
-   "imei": "356355150587706"
+   "imei": "356355150587706",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0184"
+   ]
   },
   {
    "report_id": "R0185",
@@ -2079,7 +3791,18 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0182",
+    "R0185"
+   ]
   },
   {
    "report_id": "R0186",
@@ -2090,7 +3813,23 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 6 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0165",
+    "R0167",
+    "R0171",
+    "R0180",
+    "R0183",
+    "R0186"
+   ]
   },
   {
    "report_id": "R0187",
@@ -2099,7 +3838,15 @@
    "decided_by": "rules",
    "gang": "solo-R0187",
    "payment_ids": [],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0187"
+   ]
   },
   {
    "report_id": "R0188",
@@ -2111,7 +3858,17 @@
     "https://invest5-65.test/verify",
     "invest5.6649@ybldemo"
    ],
-   "imei": "350207764265651"
+   "imei": "350207764265651",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0163",
+    "R0188"
+   ]
   },
   {
    "report_id": "R0189",
@@ -2122,7 +3879,15 @@
    "payment_ids": [
     "mule.5573@fakepay"
    ],
-   "imei": "356355150587706"
+   "imei": "356355150587706",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0184",
+    "R0189"
+   ]
   },
   {
    "report_id": "R0190",
@@ -2133,7 +3898,21 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0164",
+    "R0172",
+    "R0179",
+    "R0190"
+   ]
   },
   {
    "report_id": "R0191",
@@ -2144,7 +3923,18 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0187",
+    "R0191"
+   ]
   },
   {
    "report_id": "R0192",
@@ -2155,7 +3945,17 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0192"
+   ]
   },
   {
    "report_id": "R0193",
@@ -2164,7 +3964,13 @@
    "decided_by": "fast_lane",
    "gang": "solo-R0193",
    "payment_ids": [],
-   "imei": "358538660554933"
+   "imei": "358538660554933",
+   "reasons": [
+    "no scam indicators"
+   ],
+   "evidence_reports": [
+    "R0193"
+   ]
   },
   {
    "report_id": "R0194",
@@ -2173,7 +3979,14 @@
    "decided_by": "rules",
    "gang": "C-R0059",
    "payment_ids": [],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0194"
+   ]
   },
   {
    "report_id": "R0195",
@@ -2184,7 +3997,17 @@
    "payment_ids": [
     "mule.5573@fakepay"
    ],
-   "imei": "356355150587706"
+   "imei": "356355150587706",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0184",
+    "R0189",
+    "R0195"
+   ]
   },
   {
    "report_id": "R0196",
@@ -2193,7 +4016,15 @@
    "decided_by": "rules",
    "gang": "C-R0059",
    "payment_ids": [],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0194",
+    "R0196"
+   ]
   },
   {
    "report_id": "R0197",
@@ -2202,7 +4033,13 @@
    "decided_by": "rules",
    "gang": "solo-R0197",
    "payment_ids": [],
-   "imei": "353456904146336"
+   "imei": "353456904146336",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0197"
+   ]
   },
   {
    "report_id": "R0198",
@@ -2213,7 +4050,19 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0176",
+    "R0181",
+    "R0198"
+   ]
   },
   {
    "report_id": "R0199",
@@ -2224,7 +4073,20 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0176",
+    "R0181",
+    "R0198",
+    "R0199"
+   ]
   },
   {
    "report_id": "R0200",
@@ -2233,7 +4095,13 @@
    "decided_by": "fast_lane",
    "gang": "solo-R0200",
    "payment_ids": [],
-   "imei": "352811586379141"
+   "imei": "352811586379141",
+   "reasons": [
+    "no scam indicators"
+   ],
+   "evidence_reports": [
+    "R0200"
+   ]
   },
   {
    "report_id": "R0201",
@@ -2244,7 +4112,17 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0201"
+   ]
   },
   {
    "report_id": "R0202",
@@ -2253,7 +4131,14 @@
    "decided_by": "rules",
    "gang": "C-R0014",
    "payment_ids": [],
-   "imei": "357104319554590"
+   "imei": "357104319554590",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0202"
+   ]
   },
   {
    "report_id": "R0203",
@@ -2264,7 +4149,20 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0187",
+    "R0191",
+    "R0203"
+   ]
   },
   {
    "report_id": "R0204",
@@ -2275,7 +4173,18 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0192",
+    "R0204"
+   ]
   },
   {
    "report_id": "R0205",
@@ -2286,7 +4195,17 @@
    "payment_ids": [
     "invest5.6649@ybldemo"
    ],
-   "imei": "355055613044516"
+   "imei": "355055613044516",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0155",
+    "R0205"
+   ]
   },
   {
    "report_id": "R0206",
@@ -2297,7 +4216,18 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0201",
+    "R0206"
+   ]
   },
   {
    "report_id": "R0207",
@@ -2308,7 +4238,20 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0201",
+    "R0206",
+    "R0207"
+   ]
   },
   {
    "report_id": "R0208",
@@ -2319,7 +4262,21 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0201",
+    "R0206",
+    "R0207",
+    "R0208"
+   ]
   },
   {
    "report_id": "R0209",
@@ -2328,7 +4285,13 @@
    "decided_by": "rules",
    "gang": "solo-R0209",
    "payment_ids": [],
-   "imei": "358563150557388"
+   "imei": "358563150557388",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0209"
+   ]
   },
   {
    "report_id": "R0210",
@@ -2339,7 +4302,18 @@
    "payment_ids": [
     "part6.5534@demoupi"
    ],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0178",
+    "R0210"
+   ]
   },
   {
    "report_id": "R0211",
@@ -2350,7 +4324,22 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 5 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0164",
+    "R0172",
+    "R0179",
+    "R0190",
+    "R0211"
+   ]
   },
   {
    "report_id": "R0212",
@@ -2359,7 +4348,13 @@
    "decided_by": "fast_lane",
    "gang": "C-R0014",
    "payment_ids": [],
-   "imei": "350257236706586"
+   "imei": "350257236706586",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim"
+   ],
+   "evidence_reports": [
+    "R0212"
+   ]
   },
   {
    "report_id": "R0213",
@@ -2368,7 +4363,13 @@
    "decided_by": "fast_lane",
    "gang": "solo-R0213",
    "payment_ids": [],
-   "imei": "358212476066377"
+   "imei": "358212476066377",
+   "reasons": [
+    "no scam indicators"
+   ],
+   "evidence_reports": [
+    "R0213"
+   ]
   },
   {
    "report_id": "R0214",
@@ -2379,7 +4380,16 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0214"
+   ]
   },
   {
    "report_id": "R0215",
@@ -2390,7 +4400,13 @@
    "payment_ids": [
     "https://solo-78.test/kyc"
    ],
-   "imei": "353170881244534"
+   "imei": "353170881244534",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0215"
+   ]
   },
   {
    "report_id": "R0216",
@@ -2399,7 +4415,13 @@
    "decided_by": "rules",
    "gang": "solo-R0216",
    "payment_ids": [],
-   "imei": "350692881682185"
+   "imei": "350692881682185",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0216"
+   ]
   },
   {
    "report_id": "R0217",
@@ -2410,7 +4432,17 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0214",
+    "R0217"
+   ]
   },
   {
    "report_id": "R0218",
@@ -2422,7 +4454,17 @@
     "https://invest5-65.test/verify",
     "invest5.6649@ybldemo"
    ],
-   "imei": "350207764265651"
+   "imei": "350207764265651",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0218"
+   ]
   },
   {
    "report_id": "R0219",
@@ -2433,7 +4475,20 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0182",
+    "R0185",
+    "R0219"
+   ]
   },
   {
    "report_id": "R0220",
@@ -2444,7 +4499,16 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "358176649009235"
+   "imei": "358176649009235",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0143",
+    "R0220"
+   ]
   },
   {
    "report_id": "R0221",
@@ -2455,7 +4519,23 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 6 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0164",
+    "R0172",
+    "R0179",
+    "R0190",
+    "R0211",
+    "R0221"
+   ]
   },
   {
    "report_id": "R0222",
@@ -2466,7 +4546,16 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "352028114508418"
+   "imei": "352028114508418",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0043",
+    "R0222"
+   ]
   },
   {
    "report_id": "R0223",
@@ -2477,7 +4566,21 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0182",
+    "R0185",
+    "R0219",
+    "R0223"
+   ]
   },
   {
    "report_id": "R0224",
@@ -2488,7 +4591,21 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0187",
+    "R0191",
+    "R0203",
+    "R0224"
+   ]
   },
   {
    "report_id": "R0225",
@@ -2499,18 +4616,39 @@
    "payment_ids": [
     "part6.5534@demoupi"
    ],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0194",
+    "R0196",
+    "R0225"
+   ]
   },
   {
    "report_id": "R0226",
    "number": "+916154444279",
-   "tier": "HIGH",
-   "decided_by": "rules",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
    "gang": "C-R0015",
    "payment_ids": [
     "electr3.8525@fakepay"
    ],
-   "imei": "356683698908087"
+   "imei": "356683698908087",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0018",
+    "R0226"
+   ]
   },
   {
    "report_id": "R0227",
@@ -2519,7 +4657,13 @@
    "decided_by": "fast_lane",
    "gang": "solo-R0227",
    "payment_ids": [],
-   "imei": "352188445339670"
+   "imei": "352188445339670",
+   "reasons": [
+    "no scam indicators"
+   ],
+   "evidence_reports": [
+    "R0227"
+   ]
   },
   {
    "report_id": "R0228",
@@ -2530,7 +4674,20 @@
    "payment_ids": [
     "part6.5534@demoupi"
    ],
-   "imei": "354861114893643"
+   "imei": "354861114893643",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0194",
+    "R0196",
+    "R0225",
+    "R0228"
+   ]
   },
   {
    "report_id": "R0229",
@@ -2539,7 +4696,15 @@
    "decided_by": "rules",
    "gang": "solo-R0229",
    "payment_ids": [],
-   "imei": "356592551732904"
+   "imei": "356592551732904",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0229"
+   ]
   },
   {
    "report_id": "R0230",
@@ -2550,7 +4715,13 @@
    "payment_ids": [
     "https://solo-84.example/verify"
    ],
-   "imei": "359531819140191"
+   "imei": "359531819140191",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0230"
+   ]
   },
   {
    "report_id": "R0231",
@@ -2561,7 +4732,22 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 5 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0201",
+    "R0206",
+    "R0207",
+    "R0208",
+    "R0231"
+   ]
   },
   {
    "report_id": "R0232",
@@ -2572,7 +4758,23 @@
    "payment_ids": [
     "https://courie4-70.example/kyc"
    ],
-   "imei": "354072247045585"
+   "imei": "354072247045585",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 6 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0201",
+    "R0206",
+    "R0207",
+    "R0208",
+    "R0231",
+    "R0232"
+   ]
   },
   {
    "report_id": "R0233",
@@ -2583,7 +4785,20 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0192",
+    "R0204",
+    "R0233"
+   ]
   },
   {
    "report_id": "R0234",
@@ -2594,7 +4809,21 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0192",
+    "R0204",
+    "R0233",
+    "R0234"
+   ]
   },
   {
    "report_id": "R0235",
@@ -2605,7 +4834,13 @@
    "payment_ids": [
     "https://solo-90.invalid/verify"
    ],
-   "imei": "352502405498574"
+   "imei": "352502405498574",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0235"
+   ]
   },
   {
    "report_id": "R0236",
@@ -2614,7 +4849,14 @@
    "decided_by": "rules",
    "gang": "solo-R0236",
    "payment_ids": [],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0236"
+   ]
   },
   {
    "report_id": "R0237",
@@ -2625,7 +4867,22 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 5 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0192",
+    "R0204",
+    "R0233",
+    "R0234",
+    "R0237"
+   ]
   },
   {
    "report_id": "R0238",
@@ -2636,7 +4893,19 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0214",
+    "R0217",
+    "R0238"
+   ]
   },
   {
    "report_id": "R0239",
@@ -2647,7 +4916,23 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "354026859952890"
+   "imei": "354026859952890",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 6 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0192",
+    "R0204",
+    "R0233",
+    "R0234",
+    "R0237",
+    "R0239"
+   ]
   },
   {
    "report_id": "R0240",
@@ -2656,7 +4941,16 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "356592551732904"
+   "imei": "356592551732904",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0229",
+    "R0240"
+   ]
   },
   {
    "report_id": "R0241",
@@ -2665,7 +4959,18 @@
    "decided_by": "rules",
    "gang": "C-R0021",
    "payment_ids": [],
-   "imei": "356592551732904"
+   "imei": "356592551732904",
+   "reasons": [
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0229",
+    "R0240",
+    "R0241"
+   ]
   },
   {
    "report_id": "R0242",
@@ -2676,7 +4981,17 @@
    "payment_ids": [
     "sextor11.1511@ybldemo"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0236",
+    "R0242"
+   ]
   },
   {
    "report_id": "R0243",
@@ -2687,7 +5002,17 @@
    "payment_ids": [
     "digita0.5172@okfakebank"
    ],
-   "imei": "356018159083016"
+   "imei": "356018159083016",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0243"
+   ]
   },
   {
    "report_id": "R0244",
@@ -2698,7 +5023,13 @@
    "payment_ids": [
     "https://solo-14.test/claim"
    ],
-   "imei": "351837306825511"
+   "imei": "351837306825511",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0244"
+   ]
   },
   {
    "report_id": "R0245",
@@ -2709,7 +5040,18 @@
    "payment_ids": [
     "https://fake1-94.example/claim"
    ],
-   "imei": "352028114508418"
+   "imei": "352028114508418",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0043",
+    "R0222",
+    "R0245"
+   ]
   },
   {
    "report_id": "R0246",
@@ -2721,19 +5063,42 @@
     "sextor11.1511@ybldemo",
     "sextor11.6674@okfakebank"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0236",
+    "R0242",
+    "R0246"
+   ]
   },
   {
    "report_id": "R0247",
    "number": "+916154444279",
-   "tier": "VERY_HIGH",
-   "decided_by": "rules",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
    "gang": "C-R0015",
    "payment_ids": [
     "electr3.8525@fakepay",
     "mule.5573@fakepay"
    ],
-   "imei": "356683698908087"
+   "imei": "356683698908087",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0018",
+    "R0226",
+    "R0247"
+   ]
   },
   {
    "report_id": "R0248",
@@ -2742,7 +5107,13 @@
    "decided_by": "fast_lane",
    "gang": "solo-R0248",
    "payment_ids": [],
-   "imei": "354599543013546"
+   "imei": "354599543013546",
+   "reasons": [
+    "no scam indicators"
+   ],
+   "evidence_reports": [
+    "R0248"
+   ]
   },
   {
    "report_id": "R0249",
@@ -2754,7 +5125,13 @@
     "https://solo-29.test/kyc",
     "solo.2908@okfakebank"
    ],
-   "imei": "355858573623234"
+   "imei": "355858573623234",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0249"
+   ]
   },
   {
    "report_id": "R0250",
@@ -2763,7 +5140,13 @@
    "decided_by": "rules",
    "gang": "solo-R0250",
    "payment_ids": [],
-   "imei": "356369371565497"
+   "imei": "356369371565497",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0250"
+   ]
   },
   {
    "report_id": "R0251",
@@ -2775,7 +5158,20 @@
     "sextor11.1511@ybldemo",
     "sextor11.6674@okfakebank"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0236",
+    "R0242",
+    "R0246",
+    "R0251"
+   ]
   },
   {
    "report_id": "R0252",
@@ -2784,7 +5180,13 @@
    "decided_by": "fast_lane",
    "gang": "solo-R0252",
    "payment_ids": [],
-   "imei": "356720550156888"
+   "imei": "356720550156888",
+   "reasons": [
+    "no scam indicators"
+   ],
+   "evidence_reports": [
+    "R0252"
+   ]
   },
   {
    "report_id": "R0253",
@@ -2793,7 +5195,13 @@
    "decided_by": "rules",
    "gang": "solo-R0253",
    "payment_ids": [],
-   "imei": "356529466451918"
+   "imei": "356529466451918",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0253"
+   ]
   },
   {
    "report_id": "R0254",
@@ -2804,7 +5212,17 @@
    "payment_ids": [
     "sextor11.6674@okfakebank"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0254"
+   ]
   },
   {
    "report_id": "R0255",
@@ -2815,7 +5233,16 @@
    "payment_ids": [
     "mule.5573@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0255"
+   ]
   },
   {
    "report_id": "R0256",
@@ -2824,7 +5251,14 @@
    "decided_by": "fast_lane",
    "gang": "C-R0014",
    "payment_ids": [],
-   "imei": "350257236706586"
+   "imei": "350257236706586",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim"
+   ],
+   "evidence_reports": [
+    "R0212",
+    "R0256"
+   ]
   },
   {
    "report_id": "R0257",
@@ -2835,7 +5269,18 @@
    "payment_ids": [
     "sextor11.6674@okfakebank"
    ],
-   "imei": "352433253659368"
+   "imei": "352433253659368",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0254",
+    "R0257"
+   ]
   },
   {
    "report_id": "R0258",
@@ -2847,7 +5292,17 @@
     "https://lotter9-96.test/claim",
     "mule.5573@fakepay"
    ],
-   "imei": "354207509619239"
+   "imei": "354207509619239",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0255",
+    "R0258"
+   ]
   },
   {
    "report_id": "R0259",
@@ -2856,7 +5311,13 @@
    "decided_by": "rules",
    "gang": "solo-R0259",
    "payment_ids": [],
-   "imei": "351329148205928"
+   "imei": "351329148205928",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0259"
+   ]
   },
   {
    "report_id": "R0260",
@@ -2867,7 +5328,15 @@
    "payment_ids": [
     "sextor11.6674@okfakebank"
    ],
-   "imei": "355258026039957"
+   "imei": "355258026039957",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0260"
+   ]
   },
   {
    "report_id": "R0261",
@@ -2876,7 +5345,13 @@
    "decided_by": "rules",
    "gang": "solo-R0261",
    "payment_ids": [],
-   "imei": "357380637431187"
+   "imei": "357380637431187",
+   "reasons": [
+    "report text describes a scam, but no corroborating evidence yet"
+   ],
+   "evidence_reports": [
+    "R0261"
+   ]
   }
  ]
 }

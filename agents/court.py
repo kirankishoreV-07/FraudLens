@@ -27,7 +27,7 @@ ToolName = Literal["network_signals", "similar_messages", "gang_summary", "numbe
 TOOL_HELP = {
     "number_history": "how often and by how many citizens this number was reported, and its payment IDs",
     "gang_summary": "the scam gang this report is linked to (reports, citizens, numbers, UPI IDs, links)",
-    "network_signals": "telecom evidence: SIM age, call pattern, SIMs per phone (IMEI), caller-ID spoofing check",
+    "network_signals": "telecom evidence: SIM age, call pattern, SIMs per phone (IMEI), caller-ID spoofing check (SIP headers + gateway route)",
     "allowlist_check": "whether the number is an official helpline",
     "similar_messages": "earlier reports with similar wording (weak evidence on its own)",
     "gang_memory": "whether this number's payment IDs or phone (IMEI) belong to an already-confirmed scam SIM",
@@ -132,7 +132,10 @@ class Court:
             return "network", (f"SIM age {n['sim_age_days']}d, {n['out_calls_7d']} outgoing vs {n['in_calls_7d']} incoming calls/7d, "
                                f"avg call {n['avg_call_sec']}s, {n['sims_on_same_imei']} SIM(s) used on this phone (IMEI), "
                                f"{int(n['reported_calls_intl_origin'] * 100)}% of reported calls came from an international gateway. "
-                               f"Red flags: {', '.join(on) or 'none'}")
+                               + (f"SIP signalling: {n['sip']['spoofed_calls']}/{n['sip']['calls']} reported calls spoofed"
+                                  f" ({'; '.join(n['sip']['reasons']) or 'From matches network-asserted identity'}). "
+                                  if n.get("sip", {}).get("available") else "")
+                               + f"Red flags: {', '.join(on) or 'none'}")
         if name == "similar_messages":
             sims = [s for s in self.fg.similar(self.vectors[rid], k=4, exclude=rid)]
             if not sims:

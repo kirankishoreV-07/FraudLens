@@ -10,7 +10,7 @@
   "+918440910317": "HIGH",
   "+919293068265": "HIGH",
   "+919354013499": "MEDIUM",
-  "+916154444279": "VERY_HIGH",
+  "+916154444279": "SPOOFED_VICTIM",
   "+919666176031": "VERY_HIGH",
   "+917739000095": "HIGH",
   "+919402707112": "SPOOFED_VICTIM",
@@ -39,7 +39,7 @@
   "+917965724920": "HIGH",
   "+919577355311": "HIGH",
   "+916401419314": "VERY_HIGH",
-  "+916320846514": "VERY_HIGH",
+  "+916320846514": "SPOOFED_VICTIM",
   "+918003761436": "VERY_HIGH",
   "+917665787200": "VERY_HIGH",
   "+919205798682": "HIGH",
@@ -305,8 +305,8 @@
   {
    "report_id": "R0018",
    "number": "+916154444279",
-   "tier": "MEDIUM",
-   "decided_by": "rules",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
    "gang": "solo-R0018",
    "payment_ids": [
     "electr3.8525@fakepay"
@@ -936,8 +936,8 @@
   {
    "report_id": "R0078",
    "number": "+916320846514",
-   "tier": "HIGH",
-   "decided_by": "rules",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
    "gang": "C-R0015",
    "payment_ids": [
     "https://lotter9-96.test/claim"
@@ -1100,8 +1100,8 @@
   {
    "report_id": "R0093",
    "number": "+916320846514",
-   "tier": "HIGH",
-   "decided_by": "rules",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
    "gang": "C-R0015",
    "payment_ids": [
     "https://lotter9-96.test/claim",
@@ -1674,8 +1674,8 @@
   {
    "report_id": "R0148",
    "number": "+916320846514",
-   "tier": "VERY_HIGH",
-   "decided_by": "rules",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
    "gang": "C-R0015",
    "payment_ids": [
     "https://lotter9-96.test/claim",
@@ -2504,8 +2504,8 @@
   {
    "report_id": "R0226",
    "number": "+916154444279",
-   "tier": "HIGH",
-   "decided_by": "rules",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
    "gang": "C-R0015",
    "payment_ids": [
     "electr3.8525@fakepay"
@@ -2726,8 +2726,8 @@
   {
    "report_id": "R0247",
    "number": "+916154444279",
-   "tier": "VERY_HIGH",
-   "decided_by": "rules",
+   "tier": "SPOOFED_VICTIM",
+   "decided_by": "fast_lane",
    "gang": "C-R0015",
    "payment_ids": [
     "electr3.8525@fakepay",

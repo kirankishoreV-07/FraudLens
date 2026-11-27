@@ -51,6 +51,32 @@ def cap(ft: dict, use_network: bool = True) -> str:
     return "NO_ACTION"
 
 
+def explain(ft: dict, use_network: bool = True) -> list[str]:
+    """Plain-English reasons behind the rule cap, for the audit trail."""
+    net, r = use_network, []
+    if ft["official"]:
+        r.append("number is an official helpline (allowlist)")
+    if net and ft["cli_spoofed"]:
+        r.append("caller-ID spoofing detected (SIP headers / international gateway): owner is a victim")
+    if ft["payment_link"]:
+        r.append("shares a payment ID or link with reports from other numbers in the same gang")
+    if ft["distinct_reporters"] >= 3:
+        r.append(f"reported by {ft['distinct_reporters']} different citizens")
+    if net and ft["imei_farm"]:
+        r.append("phone (IMEI) used by 5+ SIMs (SIM farm)")
+    elif net and ft["imei_shared"]:
+        r.append("phone (IMEI) shared by 3+ SIMs")
+    if net and ft["new_sim"] and ft["call_burst"]:
+        r.append("new SIM with a burst of outgoing calls")
+    if net and ft.get("memory_phone"):
+        r.append("same phone as an already-confirmed scam SIM (gang memory)")
+    if ft.get("memory_payment"):
+        r.append("payment ID belongs to an already-confirmed scam SIM (gang memory)")
+    if not r and ft["text_says_scam"]:
+        r.append("report text describes a scam, but no corroborating evidence yet")
+    return r or ["no scam indicators"]
+
+
 def fast_lane(ft: dict, use_network: bool = True) -> str | None:
     """Decide clear cases without the court. None means 'unclear, send to court'."""
     c = cap(ft, use_network)

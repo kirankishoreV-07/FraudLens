@@ -9,5 +9,6 @@
  "spoof_identified": 0.0,
  "court_share": 0.0,
  "human_review_cases": 0,
+ "llm_fallbacks": 0,
  "seconds": 0.0
 }

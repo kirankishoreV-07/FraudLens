@@ -5,11 +5,11 @@ _Synthetic data. All numbers, UPI IDs, links and IMEIs are made up._
 ## Gang C-R0015: electricity_bill, lottery_prize
 37 reports from 37 citizens.
 
-**Block now:** +916154444279 (VERY_HIGH), +916320846514 (VERY_HIGH), +916327423159 (VERY_HIGH), +916401419314 (VERY_HIGH), +917080516978 (VERY_HIGH), +917665787200 (VERY_HIGH), +918628897514 (VERY_HIGH), +918724873949 (VERY_HIGH), +918834782450 (VERY_HIGH), +919276112565 (VERY_HIGH), +919492083124 (VERY_HIGH), +919293068265 (HIGH)
+**Block now:** +916327423159 (VERY_HIGH), +916401419314 (VERY_HIGH), +917080516978 (VERY_HIGH), +917665787200 (VERY_HIGH), +918628897514 (VERY_HIGH), +918724873949 (VERY_HIGH), +918834782450 (VERY_HIGH), +919276112565 (VERY_HIGH), +919492083124 (VERY_HIGH), +919293068265 (HIGH)
 **Callback numbers in scam scripts:** +916201462016, +918180578891, +919843353265
 **Share with banks / payment platforms:** electr3.8525@fakepay, lotter9.3083@fakepay, mule.5573@fakepay, https://lotter9-30.invalid/kyc, https://lotter9-96.test/claim
-**Phones (IMEI) used by this gang:** 352731672326865, 354207509619239, 356355150587706, 356683698908087, 357612504992464
-**Do NOT block (caller-ID spoofed, owner is a victim):** +918430680538
+**Phones (IMEI) used by this gang:** 352731672326865, 354207509619239, 356355150587706
+**Do NOT block (caller-ID spoofed, owner is a victim):** +916154444279, +916320846514, +918430680538
 **Evidence:** R0015, R0017, R0018, R0020, R0028, R0047, R0048, R0052
 
 ## Gang C-R0019: fake_kyc

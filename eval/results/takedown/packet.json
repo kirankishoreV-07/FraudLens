@@ -1,0 +1,2406 @@
+{
+ "generated_at": "2026-11-27T12:49:57+00:00",
+ "source_run": "rules",
+ "note": "Synthetic data. All numbers, IMEIs, UPI IDs and links are made up. DIP-style format, not an official schema.",
+ "summary": {
+  "sims_to_disconnect": 85,
+  "imeis_to_block": 30,
+  "payment_ids_to_share": 28,
+  "numbers_to_protect": 9
+ },
+ "sim_disconnection": [
+  {
+   "number": "+916412690604",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0003",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0027",
+    "R0042",
+    "R0046"
+   ]
+  },
+  {
+   "number": "+916817414333",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0003",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 6 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0201",
+    "R0206",
+    "R0207",
+    "R0208",
+    "R0231",
+    "R0232"
+   ]
+  },
+  {
+   "number": "+917889093100",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0003",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0138",
+    "R0151"
+   ]
+  },
+  {
+   "number": "+919074137484",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0003",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0182",
+    "R0185",
+    "R0219",
+    "R0223"
+   ]
+  },
+  {
+   "number": "+919409319254",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0003",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0187",
+    "R0191",
+    "R0203",
+    "R0224"
+   ]
+  },
+  {
+   "number": "+919780083740",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0003",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 6 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0164",
+    "R0172",
+    "R0179",
+    "R0190",
+    "R0211",
+    "R0221"
+   ]
+  },
+  {
+   "number": "+918366306261",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0007",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0134",
+    "R0153"
+   ]
+  },
+  {
+   "number": "+918644604956",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0007",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0070",
+    "R0072",
+    "R0079",
+    "R0087"
+   ]
+  },
+  {
+   "number": "+916327423159",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0015",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0144"
+   ]
+  },
+  {
+   "number": "+916401419314",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0015",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0077",
+    "R0086",
+    "R0089"
+   ]
+  },
+  {
+   "number": "+917080516978",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0015",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0068",
+    "R0080"
+   ]
+  },
+  {
+   "number": "+917665787200",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0015",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0082",
+    "R0090",
+    "R0100"
+   ]
+  },
+  {
+   "number": "+918628897514",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0015",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0047",
+    "R0048",
+    "R0069"
+   ]
+  },
+  {
+   "number": "+918724873949",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0015",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0255",
+    "R0258"
+   ]
+  },
+  {
+   "number": "+918834782450",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0015",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0184",
+    "R0189",
+    "R0195"
+   ]
+  },
+  {
+   "number": "+919276112565",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0015",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0126",
+    "R0127",
+    "R0133",
+    "R0137"
+   ]
+  },
+  {
+   "number": "+919492083124",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0015",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0103",
+    "R0107",
+    "R0118",
+    "R0119"
+   ]
+  },
+  {
+   "number": "+916109281590",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0019",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0032",
+    "R0050"
+   ]
+  },
+  {
+   "number": "+916547280385",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0019",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0096",
+    "R0099",
+    "R0114",
+    "R0125"
+   ]
+  },
+  {
+   "number": "+917363387500",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0019",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0214",
+    "R0217",
+    "R0238"
+   ]
+  },
+  {
+   "number": "+917459571177",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0019",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0085",
+    "R0097",
+    "R0109"
+   ]
+  },
+  {
+   "number": "+918148525388",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0019",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 6 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0192",
+    "R0204",
+    "R0233",
+    "R0234",
+    "R0237",
+    "R0239"
+   ]
+  },
+  {
+   "number": "+918755131373",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0019",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0176",
+    "R0181",
+    "R0198",
+    "R0199"
+   ]
+  },
+  {
+   "number": "+919666176031",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0019",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 6 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0019",
+    "R0023",
+    "R0024",
+    "R0030",
+    "R0035",
+    "R0040"
+   ]
+  },
+  {
+   "number": "+916011925200",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0026",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0033",
+    "R0058"
+   ]
+  },
+  {
+   "number": "+916014712134",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0026",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0104",
+    "R0124"
+   ]
+  },
+  {
+   "number": "+916063943699",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0026",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0026",
+    "R0036",
+    "R0039",
+    "R0045"
+   ]
+  },
+  {
+   "number": "+916101953816",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0026",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0092",
+    "R0106"
+   ]
+  },
+  {
+   "number": "+916570893194",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0026",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0142",
+    "R0157"
+   ]
+  },
+  {
+   "number": "+917433721178",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0026",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0254",
+    "R0257"
+   ]
+  },
+  {
+   "number": "+918005717279",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0026",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0236",
+    "R0242",
+    "R0246",
+    "R0251"
+   ]
+  },
+  {
+   "number": "+918440559874",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0026",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0158",
+    "R0160",
+    "R0161"
+   ]
+  },
+  {
+   "number": "+917462819482",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0029",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0029",
+    "R0054",
+    "R0060",
+    "R0065"
+   ]
+  },
+  {
+   "number": "+918181909378",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0029",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0117"
+   ]
+  },
+  {
+   "number": "+918559797114",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0029",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0243"
+   ]
+  },
+  {
+   "number": "+918911862527",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0029",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 6 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0165",
+    "R0167",
+    "R0171",
+    "R0180",
+    "R0183",
+    "R0186"
+   ]
+  },
+  {
+   "number": "+919091390996",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0029",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0055",
+    "R0057"
+   ]
+  },
+  {
+   "number": "+919543231948",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0029",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0108",
+    "R0146",
+    "R0152"
+   ]
+  },
+  {
+   "number": "+916535493066",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0034",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0155",
+    "R0205"
+   ]
+  },
+  {
+   "number": "+918356068831",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0034",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0063",
+    "R0064",
+    "R0073",
+    "R0083"
+   ]
+  },
+  {
+   "number": "+918507495288",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0034",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0163",
+    "R0188"
+   ]
+  },
+  {
+   "number": "+918634786122",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0034",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0136",
+    "R0140"
+   ]
+  },
+  {
+   "number": "+919837576283",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0034",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0218"
+   ]
+  },
+  {
+   "number": "+919180334018",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0037",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0159",
+    "R0177"
+   ]
+  },
+  {
+   "number": "+919205798682",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0037",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0084"
+   ]
+  },
+  {
+   "number": "+919290222791",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0037",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0098",
+    "R0115"
+   ]
+  },
+  {
+   "number": "+916926030926",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0059",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0194",
+    "R0196",
+    "R0225",
+    "R0228"
+   ]
+  },
+  {
+   "number": "+917373441979",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0059",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0149",
+    "R0175"
+   ]
+  },
+  {
+   "number": "+918003761436",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0059",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0081",
+    "R0105"
+   ]
+  },
+  {
+   "number": "+918656304813",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0059",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "fast_lane",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0112",
+    "R0116",
+    "R0121",
+    "R0122"
+   ]
+  },
+  {
+   "number": "+918745378383",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0059",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0059",
+    "R0088"
+   ]
+  },
+  {
+   "number": "+919511253287",
+   "risk_tier": "VERY_HIGH",
+   "gang": "C-R0059",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0178",
+    "R0210"
+   ]
+  },
+  {
+   "number": "+918352056174",
+   "risk_tier": "HIGH",
+   "gang": "C-R0003",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "reported by 6 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)"
+   ],
+   "evidence_reports": [
+    "R0003",
+    "R0008",
+    "R0009",
+    "R0010",
+    "R0012",
+    "R0013"
+   ]
+  },
+  {
+   "number": "+917409305652",
+   "risk_tier": "HIGH",
+   "gang": "C-R0007",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0007",
+    "R0011"
+   ]
+  },
+  {
+   "number": "+919871616828",
+   "risk_tier": "HIGH",
+   "gang": "C-R0007",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "new SIM with a burst of outgoing calls",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0056",
+    "R0061"
+   ]
+  },
+  {
+   "number": "+917326793814",
+   "risk_tier": "HIGH",
+   "gang": "C-R0014",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0202"
+   ]
+  },
+  {
+   "number": "+917611491316",
+   "risk_tier": "HIGH",
+   "gang": "C-R0014",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0128"
+   ]
+  },
+  {
+   "number": "+918440910317",
+   "risk_tier": "HIGH",
+   "gang": "C-R0014",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0014"
+   ]
+  },
+  {
+   "number": "+918672720429",
+   "risk_tier": "HIGH",
+   "gang": "C-R0014",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "reported by 4 different citizens",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0031",
+    "R0041",
+    "R0049",
+    "R0053"
+   ]
+  },
+  {
+   "number": "+918918362361",
+   "risk_tier": "HIGH",
+   "gang": "C-R0014",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0074",
+    "R0091"
+   ]
+  },
+  {
+   "number": "+919293068265",
+   "risk_tier": "HIGH",
+   "gang": "C-R0015",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "reported by 4 different citizens",
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0015",
+    "R0017",
+    "R0020",
+    "R0028"
+   ]
+  },
+  {
+   "number": "+917271124640",
+   "risk_tier": "HIGH",
+   "gang": "C-R0021",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "reported by 6 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0110",
+    "R0111",
+    "R0113",
+    "R0130",
+    "R0135",
+    "R0141"
+   ]
+  },
+  {
+   "number": "+917320109832",
+   "risk_tier": "HIGH",
+   "gang": "C-R0021",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0129",
+    "R0131"
+   ]
+  },
+  {
+   "number": "+917694923597",
+   "risk_tier": "HIGH",
+   "gang": "C-R0021",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0066",
+    "R0067",
+    "R0071"
+   ]
+  },
+  {
+   "number": "+917739000095",
+   "risk_tier": "HIGH",
+   "gang": "C-R0021",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0021",
+    "R0022"
+   ]
+  },
+  {
+   "number": "+918997987320",
+   "risk_tier": "HIGH",
+   "gang": "C-R0021",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0139"
+   ]
+  },
+  {
+   "number": "+919928414078",
+   "risk_tier": "HIGH",
+   "gang": "C-R0021",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "reported by 3 different citizens",
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0229",
+    "R0240",
+    "R0241"
+   ]
+  },
+  {
+   "number": "+916564041042",
+   "risk_tier": "HIGH",
+   "gang": "C-R0034",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0034"
+   ]
+  },
+  {
+   "number": "+917470822765",
+   "risk_tier": "HIGH",
+   "gang": "C-R0034",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "new SIM with a burst of outgoing calls",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0095"
+   ]
+  },
+  {
+   "number": "+916826330434",
+   "risk_tier": "HIGH",
+   "gang": "C-R0037",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0037",
+    "R0044"
+   ]
+  },
+  {
+   "number": "+919747837982",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0001",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0001"
+   ]
+  },
+  {
+   "number": "+919812610042",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0005",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0005"
+   ]
+  },
+  {
+   "number": "+916131144024",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0038",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "phone (IMEI) shared by 3+ SIMs",
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0038"
+   ]
+  },
+  {
+   "number": "+917965724920",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0075",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0075"
+   ]
+  },
+  {
+   "number": "+919577355311",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0076",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0076"
+   ]
+  },
+  {
+   "number": "+918674501424",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0101",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0101"
+   ]
+  },
+  {
+   "number": "+916635458278",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0145",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0145"
+   ]
+  },
+  {
+   "number": "+916021581086",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0154",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "phone (IMEI) used by 5+ SIMs (SIM farm)",
+    "new SIM with a burst of outgoing calls",
+    "same phone as an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0154"
+   ]
+  },
+  {
+   "number": "+916862572385",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0168",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0168"
+   ]
+  },
+  {
+   "number": "+919323718530",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0174",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0174"
+   ]
+  },
+  {
+   "number": "+919671483757",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0215",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0215"
+   ]
+  },
+  {
+   "number": "+916375465840",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0216",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0216"
+   ]
+  },
+  {
+   "number": "+917377391796",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0230",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0230"
+   ]
+  },
+  {
+   "number": "+916546999405",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0235",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0235"
+   ]
+  },
+  {
+   "number": "+918956641306",
+   "risk_tier": "HIGH",
+   "gang": "solo-R0249",
+   "action": "disconnect / re-verify KYC",
+   "decided_by": "rules",
+   "reasons": [
+    "new SIM with a burst of outgoing calls"
+   ],
+   "evidence_reports": [
+    "R0249"
+   ]
+  }
+ ],
+ "imei_block_ceir": [
+  {
+   "imei": "354072247045585",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+918352056174",
+    "+916412690604",
+    "+917965724920",
+    "+917889093100",
+    "+919780083740",
+    "+919074137484",
+    "+919409319254",
+    "+916817414333"
+   ],
+   "gangs": [
+    "C-R0003",
+    "solo-R0075"
+   ],
+   "imei_sims": 8
+  },
+  {
+   "imei": "352433253659368",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+916063943699",
+    "+916011925200",
+    "+916101953816",
+    "+916014712134",
+    "+916570893194",
+    "+918440559874",
+    "+918005717279",
+    "+917433721178"
+   ],
+   "gangs": [
+    "C-R0026"
+   ],
+   "imei_sims": 8
+  },
+  {
+   "imei": "354207509619239",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+919293068265",
+    "+917080516978",
+    "+917665787200",
+    "+919276112565",
+    "+916327423159",
+    "+916021581086",
+    "+918724873949"
+   ],
+   "gangs": [
+    "C-R0015",
+    "solo-R0154"
+   ],
+   "imei_sims": 7
+  },
+  {
+   "imei": "356018159083016",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+917462819482",
+    "+919091390996",
+    "+919543231948",
+    "+918181909378",
+    "+918911862527",
+    "+918559797114"
+   ],
+   "gangs": [
+    "C-R0029"
+   ],
+   "imei_sims": 6
+  },
+  {
+   "imei": "354861114893643",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+918745378383",
+    "+918003761436",
+    "+918656304813",
+    "+917373441979",
+    "+919511253287",
+    "+916926030926"
+   ],
+   "gangs": [
+    "C-R0059"
+   ],
+   "imei_sims": 6
+  },
+  {
+   "imei": "350207764265651",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+916564041042",
+    "+918356068831",
+    "+918634786122",
+    "+918507495288",
+    "+919837576283"
+   ],
+   "gangs": [
+    "C-R0034"
+   ],
+   "imei_sims": 5
+  },
+  {
+   "imei": "359729975288200",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+916826330434",
+    "+919205798682",
+    "+919290222791",
+    "+919180334018"
+   ],
+   "gangs": [
+    "C-R0037"
+   ],
+   "imei_sims": 4
+  },
+  {
+   "imei": "352731672326865",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+916131144024",
+    "+918628897514",
+    "+916401419314",
+    "+919492083124"
+   ],
+   "gangs": [
+    "C-R0015",
+    "solo-R0038"
+   ],
+   "imei_sims": 4
+  },
+  {
+   "imei": "356592551732904",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+917694923597",
+    "+917271124640",
+    "+918997987320",
+    "+919928414078"
+   ],
+   "gangs": [
+    "C-R0021"
+   ],
+   "imei_sims": 4
+  },
+  {
+   "imei": "354026859952890",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+917459571177",
+    "+918755131373",
+    "+918148525388",
+    "+917363387500"
+   ],
+   "gangs": [
+    "C-R0019"
+   ],
+   "imei_sims": 4
+  },
+  {
+   "imei": "357104319554590",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+918440910317",
+    "+917611491316",
+    "+917326793814"
+   ],
+   "gangs": [
+    "C-R0014"
+   ],
+   "imei_sims": 3
+  },
+  {
+   "imei": "356321223307924",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+919666176031",
+    "+916109281590",
+    "+916547280385"
+   ],
+   "gangs": [
+    "C-R0019"
+   ],
+   "imei_sims": 3
+  },
+  {
+   "imei": "355827940199530",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+917409305652",
+    "+918644604956"
+   ],
+   "gangs": [
+    "C-R0007"
+   ],
+   "imei_sims": 2
+  },
+  {
+   "imei": "358449500324966",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+917739000095",
+    "+917320109832"
+   ],
+   "gangs": [
+    "C-R0021"
+   ],
+   "imei_sims": 2
+  },
+  {
+   "imei": "358735570636060",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+918672720429",
+    "+918918362361"
+   ],
+   "gangs": [
+    "C-R0014"
+   ],
+   "imei_sims": 2
+  },
+  {
+   "imei": "353750431039931",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+919871616828",
+    "+918366306261"
+   ],
+   "gangs": [
+    "C-R0007"
+   ],
+   "imei_sims": 2
+  },
+  {
+   "imei": "355055613044516",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+917470822765",
+    "+916535493066"
+   ],
+   "gangs": [
+    "C-R0034"
+   ],
+   "imei_sims": 2
+  },
+  {
+   "imei": "351482259147975",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+919747837982"
+   ],
+   "gangs": [
+    "solo-R0001"
+   ],
+   "imei_sims": 1
+  },
+  {
+   "imei": "357999952182011",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+919812610042"
+   ],
+   "gangs": [
+    "solo-R0005"
+   ],
+   "imei_sims": 1
+  },
+  {
+   "imei": "359498949024314",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+919577355311"
+   ],
+   "gangs": [
+    "solo-R0076"
+   ],
+   "imei_sims": 1
+  },
+  {
+   "imei": "358291828944065",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+918674501424"
+   ],
+   "gangs": [
+    "solo-R0101"
+   ],
+   "imei_sims": 1
+  },
+  {
+   "imei": "353648917007061",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+916635458278"
+   ],
+   "gangs": [
+    "solo-R0145"
+   ],
+   "imei_sims": 1
+  },
+  {
+   "imei": "355014529148889",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+916862572385"
+   ],
+   "gangs": [
+    "solo-R0168"
+   ],
+   "imei_sims": 1
+  },
+  {
+   "imei": "352989105136365",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+919323718530"
+   ],
+   "gangs": [
+    "solo-R0174"
+   ],
+   "imei_sims": 1
+  },
+  {
+   "imei": "356355150587706",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+918834782450"
+   ],
+   "gangs": [
+    "C-R0015"
+   ],
+   "imei_sims": 1
+  },
+  {
+   "imei": "353170881244534",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+919671483757"
+   ],
+   "gangs": [
+    "solo-R0215"
+   ],
+   "imei_sims": 1
+  },
+  {
+   "imei": "350692881682185",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+916375465840"
+   ],
+   "gangs": [
+    "solo-R0216"
+   ],
+   "imei_sims": 1
+  },
+  {
+   "imei": "359531819140191",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+917377391796"
+   ],
+   "gangs": [
+    "solo-R0230"
+   ],
+   "imei_sims": 1
+  },
+  {
+   "imei": "352502405498574",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+916546999405"
+   ],
+   "gangs": [
+    "solo-R0235"
+   ],
+   "imei_sims": 1
+  },
+  {
+   "imei": "355858573623234",
+   "action": "block on CEIR",
+   "linked_numbers": [
+    "+918956641306"
+   ],
+   "gangs": [
+    "solo-R0249"
+   ],
+   "imei_sims": 1
+  }
+ ],
+ "payment_ids_share": [
+  {
+   "payment_id": "https://courie4-70.example/kyc",
+   "type": "link",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+918352056174",
+    "+916412690604",
+    "+917889093100",
+    "+919780083740",
+    "+919074137484",
+    "+919409319254",
+    "+916817414333"
+   ],
+   "gangs": [
+    "C-R0003"
+   ]
+  },
+  {
+   "payment_id": "https://fake1-94.example/claim",
+   "type": "link",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+919666176031",
+    "+916109281590",
+    "+917459571177",
+    "+916547280385",
+    "+918755131373",
+    "+918148525388",
+    "+917363387500"
+   ],
+   "gangs": [
+    "C-R0019"
+   ]
+  },
+  {
+   "payment_id": "invest5.6649@ybldemo",
+   "type": "upi_id",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+916564041042",
+    "+918356068831",
+    "+917470822765",
+    "+918634786122",
+    "+916535493066",
+    "+918507495288",
+    "+919837576283"
+   ],
+   "gangs": [
+    "C-R0034"
+   ]
+  },
+  {
+   "payment_id": "sextor11.6674@okfakebank",
+   "type": "upi_id",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+916063943699",
+    "+916011925200",
+    "+916101953816",
+    "+918440559874",
+    "+918005717279",
+    "+917433721178"
+   ],
+   "gangs": [
+    "C-R0026"
+   ]
+  },
+  {
+   "payment_id": "digita0.5172@okfakebank",
+   "type": "upi_id",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+917462819482",
+    "+919091390996",
+    "+919543231948",
+    "+918181909378",
+    "+918911862527",
+    "+918559797114"
+   ],
+   "gangs": [
+    "C-R0029"
+   ]
+  },
+  {
+   "payment_id": "sextor11.1511@ybldemo",
+   "type": "upi_id",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+916063943699",
+    "+916014712134",
+    "+916570893194",
+    "+918440559874",
+    "+918005717279"
+   ],
+   "gangs": [
+    "C-R0026"
+   ]
+  },
+  {
+   "payment_id": "part6.5534@demoupi",
+   "type": "upi_id",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+918745378383",
+    "+918003761436",
+    "+917373441979",
+    "+919511253287",
+    "+916926030926"
+   ],
+   "gangs": [
+    "C-R0059"
+   ]
+  },
+  {
+   "payment_id": "mule.5573@fakepay",
+   "type": "upi_id",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+917080516978",
+    "+916401419314",
+    "+919276112565",
+    "+918834782450",
+    "+918724873949"
+   ],
+   "gangs": [
+    "C-R0015"
+   ]
+  },
+  {
+   "payment_id": "https://loan8-80.example/claim",
+   "type": "link",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+917409305652",
+    "+919871616828",
+    "+918644604956",
+    "+918366306261"
+   ],
+   "gangs": [
+    "C-R0007"
+   ]
+  },
+  {
+   "payment_id": "https://fake2-98.test/claim",
+   "type": "link",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+916826330434",
+    "+919205798682",
+    "+919290222791",
+    "+919180334018"
+   ],
+   "gangs": [
+    "C-R0037"
+   ]
+  },
+  {
+   "payment_id": "loan8.2763@ybldemo",
+   "type": "upi_id",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+917409305652",
+    "+918644604956",
+    "+918366306261"
+   ],
+   "gangs": [
+    "C-R0007"
+   ]
+  },
+  {
+   "payment_id": "https://lotter9-96.test/claim",
+   "type": "link",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+919293068265",
+    "+919276112565",
+    "+918724873949"
+   ],
+   "gangs": [
+    "C-R0015"
+   ]
+  },
+  {
+   "payment_id": "lotter9.3083@fakepay",
+   "type": "upi_id",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+919293068265",
+    "+917665787200",
+    "+916327423159"
+   ],
+   "gangs": [
+    "C-R0015"
+   ]
+  },
+  {
+   "payment_id": "https://invest5-65.test/verify",
+   "type": "link",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+918356068831",
+    "+918507495288",
+    "+919837576283"
+   ],
+   "gangs": [
+    "C-R0034"
+   ]
+  },
+  {
+   "payment_id": "electr3.8525@fakepay",
+   "type": "upi_id",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+918628897514",
+    "+919492083124"
+   ],
+   "gangs": [
+    "C-R0015"
+   ]
+  },
+  {
+   "payment_id": "https://invest5-26.example/claim",
+   "type": "link",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+918356068831",
+    "+918634786122"
+   ],
+   "gangs": [
+    "C-R0034"
+   ]
+  },
+  {
+   "payment_id": "solo.1300@fakepay",
+   "type": "upi_id",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+919747837982"
+   ],
+   "gangs": [
+    "solo-R0001"
+   ]
+  },
+  {
+   "payment_id": "solo.525@demoupi",
+   "type": "upi_id",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+919577355311"
+   ],
+   "gangs": [
+    "solo-R0076"
+   ]
+  },
+  {
+   "payment_id": "https://lotter9-30.invalid/kyc",
+   "type": "link",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+917665787200"
+   ],
+   "gangs": [
+    "C-R0015"
+   ]
+  },
+  {
+   "payment_id": "part6.2873@ybldemo",
+   "type": "upi_id",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+918656304813"
+   ],
+   "gangs": [
+    "C-R0059"
+   ]
+  },
+  {
+   "payment_id": "solo.6293@fakepay",
+   "type": "upi_id",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+916635458278"
+   ],
+   "gangs": [
+    "solo-R0145"
+   ]
+  },
+  {
+   "payment_id": "https://solo-39.example/claim",
+   "type": "link",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+916862572385"
+   ],
+   "gangs": [
+    "solo-R0168"
+   ]
+  },
+  {
+   "payment_id": "https://solo-88.test/kyc",
+   "type": "link",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+919323718530"
+   ],
+   "gangs": [
+    "solo-R0174"
+   ]
+  },
+  {
+   "payment_id": "https://solo-78.test/kyc",
+   "type": "link",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+919671483757"
+   ],
+   "gangs": [
+    "solo-R0215"
+   ]
+  },
+  {
+   "payment_id": "https://solo-84.example/verify",
+   "type": "link",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+917377391796"
+   ],
+   "gangs": [
+    "solo-R0230"
+   ]
+  },
+  {
+   "payment_id": "https://solo-90.invalid/verify",
+   "type": "link",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+916546999405"
+   ],
+   "gangs": [
+    "solo-R0235"
+   ]
+  },
+  {
+   "payment_id": "https://solo-29.test/kyc",
+   "type": "link",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+918956641306"
+   ],
+   "gangs": [
+    "solo-R0249"
+   ]
+  },
+  {
+   "payment_id": "solo.2908@okfakebank",
+   "type": "upi_id",
+   "action": "share with banks / NPCI",
+   "linked_numbers": [
+    "+918956641306"
+   ],
+   "gangs": [
+    "solo-R0249"
+   ]
+  }
+ ],
+ "do_not_block": [
+  {
+   "number": "+916154444279",
+   "action": "do NOT block: caller-ID spoofed, owner is a victim",
+   "sip_reasons": [
+    "network-asserted identity +916576086288 differs from shown number",
+    "network-asserted identity +918419920120 differs from shown number",
+    "network-asserted identity +919928868990 differs from shown number"
+   ],
+   "decided_by": "fast_lane",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0018",
+    "R0226",
+    "R0247"
+   ]
+  },
+  {
+   "number": "+919402707112",
+   "action": "do NOT block: caller-ID spoofed, owner is a victim",
+   "sip_reasons": [
+    "Indian number arrived via an international gateway"
+   ],
+   "decided_by": "fast_lane",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim"
+   ],
+   "evidence_reports": [
+    "R0025"
+   ]
+  },
+  {
+   "number": "+917577155721",
+   "action": "do NOT block: caller-ID spoofed, owner is a victim",
+   "sip_reasons": [
+    "Indian number arrived via an international gateway"
+   ],
+   "decided_by": "fast_lane",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0043",
+    "R0222",
+    "R0245"
+   ]
+  },
+  {
+   "number": "+918430680538",
+   "action": "do NOT block: caller-ID spoofed, owner is a victim",
+   "sip_reasons": [
+    "Indian number arrived via an international gateway",
+    "network-asserted identity +441074795593 differs from shown number"
+   ],
+   "decided_by": "fast_lane",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0052",
+    "R0162"
+   ]
+  },
+  {
+   "number": "+916320846514",
+   "action": "do NOT block: caller-ID spoofed, owner is a victim",
+   "sip_reasons": [
+    "network-asserted identity +917437003197 differs from shown number",
+    "network-asserted identity +917528069264 differs from shown number",
+    "network-asserted identity +919303550406 differs from shown number"
+   ],
+   "decided_by": "fast_lane",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "reported by 3 different citizens",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0078",
+    "R0093",
+    "R0148"
+   ]
+  },
+  {
+   "number": "+918598773033",
+   "action": "do NOT block: caller-ID spoofed, owner is a victim",
+   "sip_reasons": [
+    "Indian number arrived via an international gateway",
+    "network-asserted identity +13254758326 differs from shown number",
+    "network-asserted identity +441223561781 differs from shown number"
+   ],
+   "decided_by": "fast_lane",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0143",
+    "R0220"
+   ]
+  },
+  {
+   "number": "+918081153072",
+   "action": "do NOT block: caller-ID spoofed, owner is a victim",
+   "sip_reasons": [
+    "Indian number arrived via an international gateway",
+    "network-asserted identity +8550269649970 differs from shown number",
+    "network-asserted identity +8558302282096 differs from shown number"
+   ],
+   "decided_by": "fast_lane",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0169",
+    "R0173"
+   ]
+  },
+  {
+   "number": "+917343840901",
+   "action": "do NOT block: caller-ID spoofed, owner is a victim",
+   "sip_reasons": [
+    "Indian number arrived via an international gateway",
+    "network-asserted identity +11261918817 differs from shown number"
+   ],
+   "decided_by": "fast_lane",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim"
+   ],
+   "evidence_reports": [
+    "R0212",
+    "R0256"
+   ]
+  },
+  {
+   "number": "+916894760830",
+   "action": "do NOT block: caller-ID spoofed, owner is a victim",
+   "sip_reasons": [
+    "Indian number arrived via an international gateway",
+    "network-asserted identity +669911848988 differs from shown number"
+   ],
+   "decided_by": "fast_lane",
+   "reasons": [
+    "caller-ID spoofing detected (SIP headers / international gateway): owner is a victim",
+    "shares a payment ID or link with reports from other numbers in the same gang",
+    "payment ID belongs to an already-confirmed scam SIM (gang memory)"
+   ],
+   "evidence_reports": [
+    "R0260"
+   ]
+  }
+ ]
+}

@@ -3,6 +3,7 @@
 Modes
   baseline_k3        flag a number once it has 3+ reports (simple complaint counting)
   rules_no_net       FraudLens rules (gang graph) without telecom network evidence
+  rules_no_sip       network evidence without the SIP caller-ID check
   rules              FraudLens rules with network evidence (rules alone decide, tier = cap)
   court_no_defender  fast lane + court without the Defender agent
   court              full FraudLens: fast lane + 4-agent court + Rule Checker
@@ -47,6 +48,7 @@ def load():
 def run(mode: str, reports, clues, truth_n, vectors, log_cases: bool = False) -> dict:
     use_net = mode not in ("rules_no_net", "baseline_k3")
     use_memory = mode not in ("baseline_k3", "rules_no_memory")
+    use_sip = mode not in ("rules_no_sip",)
     fg = FraudGraph()
     memory = GangMemory() if use_memory else None
     court = None
@@ -68,7 +70,7 @@ def run(mode: str, reports, clues, truth_n, vectors, log_cases: bool = False) ->
             t = "HIGH" if seen[num] >= 3 else "MEDIUM"
         else:
             prof = fg.number_profile(num)
-            net = network_signals(num) if use_net else {"available": False}
+            net = network_signals(num, use_sip) if use_net else {"available": False}
             stype = c.get("llm_type") or c["keyword_type"]
             mem = memory.lookup(num, prof, net) if memory else None
             ft = policy.features(prof, net, stype, fg._is_official("phone", num), mem)
@@ -76,11 +78,13 @@ def run(mode: str, reports, clues, truth_n, vectors, log_cases: bool = False) ->
             if fast is not None or court is None:
                 t = fast if fast is not None else policy.cap(ft, use_net)
                 how = "fast_lane" if fast is not None else "rules"
+                why = policy.explain(ft, use_net)
             else:
                 n_court += 1
                 d = court.decide(num, rid, ft)
                 t = d["tier"]
                 how = "court"
+                why = list(d["reasons"]) if isinstance(d["reasons"], list) else [str(d["reasons"])]
                 n_human += d["human_review"]
                 n_fail += d["confidence"] == 0.0 and d["trace"][:1] != [] and d["trace"][0].startswith("LLM failure")
                 if log_cases:
@@ -89,7 +93,8 @@ def run(mode: str, reports, clues, truth_n, vectors, log_cases: bool = False) ->
                 memory.record(num, t, rid, prof, net)          # write the verdict back into gang memory
             decisions.append({"report_id": rid, "number": num, "tier": t, "decided_by": how,
                               "gang": prof.get("gang"), "payment_ids": prof.get("own_payment_ids", []),
-                              "imei": net.get("imei") if net.get("available") else None})
+                              "imei": net.get("imei") if net.get("available") else None,
+                              "reasons": why, "evidence_reports": prof.get("evidence_reports", [])})
         tier[num] = t
         if t in policy.BLOCKING and num not in first_flag:
             first_flag[num] = seen[num]
@@ -120,7 +125,7 @@ def run(mode: str, reports, clues, truth_n, vectors, log_cases: bool = False) ->
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    modes = sys.argv[1:] or ["baseline_k3", "rules_no_net", "rules_no_memory", "rules", "court_no_defender", "court"]
+    modes = sys.argv[1:] or ["baseline_k3", "rules_no_net", "rules_no_sip", "rules_no_memory", "rules", "court_no_defender", "court"]
     data = load()
     results = []
     for m in modes:
